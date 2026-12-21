@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 # Reproduction
 
-Each CPU script except `namemodel.py` was rerun on 20 Dec 2026 with the data layout of [README.md](README.md) (official answers from commit `7bb3138`, `--system` a checkout of the release code with `ablation-switches.patch` applied), and its output compared with the numbers of `ANALYSES.md`, `ABLATION.md` and `POSTMORTEM.md` §3 and §6 one level up. Commands run in this folder; create the output folder first (`mkdir -p out`); `out/` is `PART_PM_OUT`. Score pairs are set-3 binary macro-F1 / multi-label exact unless the row says otherwise.
+Each CPU script except `namemodel.py` was rerun on 20 Dec 2026 with the data layout of [README.md](README.md) (official answers from commit `7bb3138`, `--system` a checkout of the release code with `ablation-switches.patch` applied), and its output compared with the numbers of `ANALYSES.md`, `ABLATION.md` and `POSTMORTEM.md` §3 and §6 one level up. Commands run in this folder; create the output folder first (`mkdir -p out`); `out/` is `PART_PM_OUT`. Score pairs are set-3 binary macro-F1 / multi-label exact unless the row says otherwise. `score.py` prints four numbers per set, `set:binary macro-F1/binary accuracy/multi-label exact/multi-label mean F1`; the pairs here are the first and third.
 
 Rows 7 and 8 read the three test files joined: `cat data/test/part_test_set_*_1k.jsonl > out/test.jsonl`.
 
