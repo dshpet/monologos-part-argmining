@@ -1,0 +1,590 @@
+[
+{
+"text": "It was stated by {A} that {X}",
+"kind": null
+},
+{
+"text": "It is recorded that {A} stated {X}",
+"kind": null
+},
+{
+"text": "It has been noted that {A} stated {X}",
+"kind": null
+},
+{
+"text": "It is hereby noted that {A} stated {X}",
+"kind": null
+},
+{
+"text": "It is of record that {A} stated {X}",
+"kind": null
+},
+{
+"text": "It appears from the record that {A} stated {X}",
+"kind": null
+},
+{
+"text": "It is so stipulated that {A} stated {X}",
+"kind": null
+},
+{
+"text": "It is alleged by {A} that {X}",
+"kind": null
+},
+{
+"text": "It is asserted by {A} that {X}",
+"kind": null
+},
+{
+"text": "It is affirmed by {A} that {X}",
+"kind": null
+},
+{
+"text": "It is averred by {A} that {X}",
+"kind": null
+},
+{
+"text": "It is deposed by {A} that {X}",
+"kind": null
+},
+{
+"text": "It is testified by {A} that {X}",
+"kind": null
+},
+{
+"text": "It is sworn by {A} that {X}",
+"kind": null
+},
+{
+"text": "It is declared by {A} that {X}",
+"kind": null
+},
+{
+"text": "It is claimed by {A} that {X}",
+"kind": null
+},
+{
+"text": "It is maintained by {A} that {X}",
+"kind": null
+},
+{
+"text": "It is contended by {A} that {X}",
+"kind": null
+},
+{
+"text": "It is represented by {A} that {X}",
+"kind": null
+},
+{
+"text": "It is submitted by {A} that {X}",
+"kind": null
+},
+{
+"text": "According to {A}, {X}",
+"kind": null
+},
+{
+"text": "Per the testimony of {A}, {X}",
+"kind": null
+},
+{
+"text": "As stated by {A}, {X}",
+"kind": null
+},
+{
+"text": "As recorded by {A}, {X}",
+"kind": null
+},
+{
+"text": "As noted by {A}, {X}",
+"kind": null
+},
+{
+"text": "As affirmed by {A}, {X}",
+"kind": null
+},
+{
+"text": "As deposed by {A}, {X}",
+"kind": null
+},
+{
+"text": "As testified by {A}, {X}",
+"kind": null
+},
+{
+"text": "As sworn by {A}, {X}",
+"kind": null
+},
+{
+"text": "As declared by {A}, {X}",
+"kind": null
+},
+{
+"text": "Deposition of {A}: {X}",
+"kind": null
+},
+{
+"text": "Affidavit of {A}: {X}",
+"kind": null
+},
+{
+"text": "Sworn statement of {A}: {X}",
+"kind": null
+},
+{
+"text": "Declaration of {A}: {X}",
+"kind": null
+},
+{
+"text": "Statement of {A}: {X}",
+"kind": null
+},
+{
+"text": "Testimony of {A}: {X}",
+"kind": null
+},
+{
+"text": "Deposition transcript of {A} shows {X}",
+"kind": null
+},
+{
+"text": "Sworn declaration of {A} states {X}",
+"kind": null
+},
+{
+"text": "Written statement of {A} states {X}",
+"kind": null
+},
+{
+"text": "Oral statement of {A} states {X}",
+"kind": null
+},
+{
+"text": "The court record shows that {A} stated {X}",
+"kind": null
+},
+{
+"text": "The transcript reflects that {A} stated {X}",
+"kind": null
+},
+{
+"text": "The minutes reflect that {A} stated {X}",
+"kind": null
+},
+{
+"text": "The docket shows that {A} stated {X}",
+"kind": null
+},
+{
+"text": "The file reflects that {A} stated {X}",
+"kind": null
+},
+{
+"text": "The record reflects that {A} stated {X}",
+"kind": null
+},
+{
+"text": "The proceedings show that {A} stated {X}",
+"kind": null
+},
+{
+"text": "The evidence shows that {A} stated {X}",
+"kind": null
+},
+{
+"text": "The testimony shows that {A} stated {X}",
+"kind": null
+},
+{
+"text": "The case file shows that {A} stated {X}",
+"kind": null
+},
+{
+"text": "Let the record show that {A} stated {X}",
+"kind": null
+},
+{
+"text": "Let it be noted that {A} stated {X}",
+"kind": null
+},
+{
+"text": "For the record, {A} states {X}",
+"kind": null
+},
+{
+"text": "On the record, {A} states {X}",
+"kind": null
+},
+{
+"text": "Off the record, {A} states {X}",
+"kind": null
+},
+{
+"text": "By stipulation, {A} states {X}",
+"kind": null
+},
+{
+"text": "By agreement, {A} states {X}",
+"kind": null
+},
+{
+"text": "By admission, {A} states {X}",
+"kind": null
+},
+{
+"text": "By declaration, {A} states {X}",
+"kind": null
+},
+{
+"text": "By affidavit, {A} states {X}",
+"kind": null
+},
+{
+"text": "{A}, under oath, states {X}",
+"kind": null
+},
+{
+"text": "{A}, being duly sworn, states {X}",
+"kind": null
+},
+{
+"text": "{A}, having been sworn, states {X}",
+"kind": null
+},
+{
+"text": "{A}, sworn to tell the truth, states {X}",
+"kind": null
+},
+{
+"text": "{A}, under penalty of perjury, states {X}",
+"kind": null
+},
+{
+"text": "{A} deposes and says: {X}",
+"kind": null
+},
+{
+"text": "{A} affirms and states: {X}",
+"kind": null
+},
+{
+"text": "{A} declares under oath: {X}",
+"kind": null
+},
+{
+"text": "{A} testifies as follows: {X}",
+"kind": null
+},
+{
+"text": "{A} states on oath: {X}",
+"kind": null
+},
+{
+"text": "Both {A} and {C} state that {X}",
+"kind": null
+},
+{
+"text": "Jointly, {A} and {C} state that {X}",
+"kind": null
+},
+{
+"text": "Together, {A} and {C} state that {X}",
+"kind": null
+},
+{
+"text": "Each of {A} and {C} states that {X}",
+"kind": null
+},
+{
+"text": "Severally, {A} and {C} state that {X}",
+"kind": null
+},
+{
+"text": "Respectively, {A} and {C} state that {X}",
+"kind": null
+},
+{
+"text": "In concert, {A} and {C} state that {X}",
+"kind": null
+},
+{
+"text": "In unison, {A} and {C} state that {X}",
+"kind": null
+},
+{
+"text": "Concordantly, {A} and {C} state that {X}",
+"kind": null
+},
+{
+"text": "Unanimously, {A} and {C} state that {X}",
+"kind": null
+},
+{
+"text": "{A} stated, '{X}'",
+"kind": null
+},
+{
+"text": "{A} testified, '{X}'",
+"kind": null
+},
+{
+"text": "{A} declared, '{X}'",
+"kind": null
+},
+{
+"text": "{A} affirmed, '{X}'",
+"kind": null
+},
+{
+"text": "{A} asserted, '{X}'",
+"kind": null
+},
+{
+"text": "{A} claimed, '{X}'",
+"kind": null
+},
+{
+"text": "{A} maintained, '{X}'",
+"kind": null
+},
+{
+"text": "{A} contended, '{X}'",
+"kind": null
+},
+{
+"text": "{A} averred, '{X}'",
+"kind": null
+},
+{
+"text": "{A} deposed, '{X}'",
+"kind": null
+},
+{
+"text": "Witness {A} responded: {X}",
+"kind": null
+},
+{
+"text": "Witness {A} answered: {X}",
+"kind": null
+},
+{
+"text": "Witness {A} replied: {X}",
+"kind": null
+},
+{
+"text": "Witness {A} stated: {X}",
+"kind": null
+},
+{
+"text": "Witness {A} testified: {X}",
+"kind": null
+},
+{
+"text": "Witness {A} declared: {X}",
+"kind": null
+},
+{
+"text": "Witness {A} affirmed: {X}",
+"kind": null
+},
+{
+"text": "In testimony, {A} stated {X}",
+"kind": null
+},
+{
+"text": "In deposition, {A} stated {X}",
+"kind": null
+},
+{
+"text": "In affidavit, {A} stated {X}",
+"kind": null
+},
+{
+"text": "In declaration, {A} stated {X}",
+"kind": null
+},
+{
+"text": "In statement, {A} stated {X}",
+"kind": null
+},
+{
+"text": "In pleading, {A} stated {X}",
+"kind": null
+},
+{
+"text": "In motion, {A} stated {X}",
+"kind": null
+},
+{
+"text": "In brief, {A} stated {X}",
+"kind": null
+},
+{
+"text": "In memorandum, {A} stated {X}",
+"kind": null
+},
+{
+"text": "In stipulation, {A} stated {X}",
+"kind": null
+},
+{
+"text": "Subscribed and sworn before me, {A} states {X}",
+"kind": null
+},
+{
+"text": "Certified by me, {A} states {X}",
+"kind": null
+},
+{
+"text": "Notarized by me, {A} states {X}",
+"kind": null
+},
+{
+"text": "Witnessed by me, {A} states {X}",
+"kind": null
+},
+{
+"text": "Acknowledged before me, {A} states {X}",
+"kind": null
+},
+{
+"text": "Sworn to before me, {A} states {X}",
+"kind": null
+},
+{
+"text": "Affirmed before me, {A} states {X}",
+"kind": null
+},
+{
+"text": "Verified before me, {A} states {X}",
+"kind": null
+},
+{
+"text": "Attested before me, {A} states {X}",
+"kind": null
+},
+{
+"text": "Executed before me, {A} states {X}",
+"kind": null
+},
+{
+"text": "I, {A}, being sworn, state that {X}",
+"kind": null
+},
+{
+"text": "I, {A}, under oath, state that {X}",
+"kind": null
+},
+{
+"text": "I, {A}, depose and say that {X}",
+"kind": null
+},
+{
+"text": "I, {A}, affirm that {X}",
+"kind": null
+},
+{
+"text": "I, {A}, declare that {X}",
+"kind": null
+},
+{
+"text": "I, {A}, testify that {X}",
+"kind": null
+},
+{
+"text": "I, {A}, aver that {X}",
+"kind": null
+},
+{
+"text": "I, {A}, assert that {X}",
+"kind": null
+},
+{
+"text": "I, {A}, state that {X}",
+"kind": null
+},
+{
+"text": "I, {A}, swear that {X}",
+"kind": null
+},
+{
+"text": "Page X, line Y: {A} states {X}",
+"kind": null
+},
+{
+"text": "Transcript page X: {A} states {X}",
+"kind": null
+},
+{
+"text": "Deposition page X: {A} states {X}",
+"kind": null
+},
+{
+"text": "Record page X: {A} states {X}",
+"kind": null
+},
+{
+"text": "File page X: {A} states {X}",
+"kind": null
+},
+{
+"text": "Minute book page X: {A} states {X}",
+"kind": null
+},
+{
+"text": "Docket entry X: {A} states {X}",
+"kind": null
+},
+{
+"text": "Case number X: {A} states {X}",
+"kind": null
+},
+{
+"text": "Exhibit X: {A} states {X}",
+"kind": null
+},
+{
+"text": "Document X: {A} states {X}",
+"kind": null
+},
+{
+"text": "Entered into the record: {A} states {X}",
+"kind": null
+},
+{
+"text": "Marked as exhibit: {A} states {X}",
+"kind": null
+},
+{
+"text": "Received in evidence: {A} states {X}",
+"kind": null
+},
+{
+"text": "Admitted into evidence: {A} states {X}",
+"kind": null
+},
+{
+"text": "Stipulated by the parties: {A} states {X}",
+"kind": null
+},
+{
+"text": "Agreed by counsel: {A} states {X}",
+"kind": null
+},
+{
+"text": "Conceded by the parties: {A} states {X}",
+"kind": null
+},
+{
+"text": "Admitted by the parties: {A} states {X}",
+"kind": null
+},
+{
+"text": "Acknowledged by the parties: {A} states {X}",
+"kind": null
+},
+{
+"text": "Noted for the record: {A} states {X}",
+"kind": null
+}
+]

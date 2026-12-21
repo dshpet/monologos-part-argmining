@@ -1,0 +1,22 @@
+[
+  {
+    "frame": "says that ",
+    "source": "runs/contrast/eval-seen.jsonl",
+    "source_id": "contrast-eval-seen-0"
+  },
+  {
+    "frame": "said that ",
+    "source": "runs/contrast/eval-seen.jsonl",
+    "source_id": "contrast-eval-seen-0"
+  },
+  {
+    "frame": "states that ",
+    "source": "runs/contrast/eval-seen.jsonl",
+    "source_id": "contrast-eval-seen-51"
+  },
+  {
+    "frame": "stated that ",
+    "source": "runs/contrast/eval-seen.jsonl",
+    "source_id": "contrast-eval-seen-2"
+  }
+]

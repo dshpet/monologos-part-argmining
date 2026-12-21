@@ -1,0 +1,754 @@
+[
+{
+"text": "Witnesses should always be believed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses must always be believed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses shall always be believed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses will always be believed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are always to be believed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are generally to be believed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are typically to be believed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are usually to be believed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are normally to be believed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are presumptively to be believed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses deserve being believed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses warrant being believed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses merit being believed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses require being believed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses command being believed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses invite being believed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses justify being believed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses authorize being believed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses permit being believed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses allow being believed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Believe all witnesses unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Believe every witness unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Believe the witnesses unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Believe witness testimony unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Believe witness accounts unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Believe witness statements unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Believe witness claims unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Believe witness words unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Believe witness stories unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Believe witness reports unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Unless there is believable testimony that they are {P}, believe witnesses.",
+"kind": null
+},
+{
+"text": "Unless believable testimony shows they are {P}, believe witnesses.",
+"kind": null
+},
+{
+"text": "Unless credible testimony shows they are {P}, believe witnesses.",
+"kind": null
+},
+{
+"text": "Unless reliable testimony shows they are {P}, believe witnesses.",
+"kind": null
+},
+{
+"text": "Unless trustworthy testimony shows they are {P}, believe witnesses.",
+"kind": null
+},
+{
+"text": "Unless solid testimony shows they are {P}, believe witnesses.",
+"kind": null
+},
+{
+"text": "Unless firm testimony shows they are {P}, believe witnesses.",
+"kind": null
+},
+{
+"text": "Unless clear testimony shows they are {P}, believe witnesses.",
+"kind": null
+},
+{
+"text": "Unless plain testimony shows they are {P}, believe witnesses.",
+"kind": null
+},
+{
+"text": "Unless obvious testimony shows they are {P}, believe witnesses.",
+"kind": null
+},
+{
+"text": "Except when testimony proves they are {P}, believe witnesses.",
+"kind": null
+},
+{
+"text": "Except if testimony proves they are {P}, believe witnesses.",
+"kind": null
+},
+{
+"text": "Except where testimony proves they are {P}, believe witnesses.",
+"kind": null
+},
+{
+"text": "Except upon testimony proving they are {P}, believe witnesses.",
+"kind": null
+},
+{
+"text": "Except via testimony proving they are {P}, believe witnesses.",
+"kind": null
+},
+{
+"text": "Except through testimony proving they are {P}, believe witnesses.",
+"kind": null
+},
+{
+"text": "Except by testimony proving they are {P}, believe witnesses.",
+"kind": null
+},
+{
+"text": "Except with testimony proving they are {P}, believe witnesses.",
+"kind": null
+},
+{
+"text": "Except for testimony proving they are {P}, believe witnesses.",
+"kind": null
+},
+{
+"text": "Except regarding testimony proving they are {P}, believe witnesses.",
+"kind": null
+},
+{
+"text": "Only disbelieve witnesses if testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Only distrust witnesses if testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Only mistrust witnesses if testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Do not distrust witnesses unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Do not mistrust witnesses unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Do not disbelieve witnesses unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "The testimony of witnesses is believed unless they are {P}.",
+"kind": null
+},
+{
+"text": "The words of witnesses are believed unless they are {P}.",
+"kind": null
+},
+{
+"text": "The statements of witnesses are believed unless they are {P}.",
+"kind": null
+},
+{
+"text": "The accounts of witnesses are believed unless they are {P}.",
+"kind": null
+},
+{
+"text": "The claims of witnesses are believed unless they are {P}.",
+"kind": null
+},
+{
+"text": "The stories of witnesses are believed unless they are {P}.",
+"kind": null
+},
+{
+"text": "The reports of witnesses are believed unless they are {P}.",
+"kind": null
+},
+{
+"text": "The narratives of witnesses are believed unless they are {P}.",
+"kind": null
+},
+{
+"text": "The descriptions of witnesses are believed unless they are {P}.",
+"kind": null
+},
+{
+"text": "The versions of witnesses are believed unless they are {P}.",
+"kind": null
+},
+{
+"text": "Credibility is assumed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Credibility is presumed unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Credibility is granted unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Credibility is given unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Credibility is offered unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Credibility is extended unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Credibility is provided unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Credibility is supplied unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Credibility is furnished unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Credibility is delivered unless testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "Unless there is believable testimony that they are {P}, witnesses should always be believed.",
+"kind": null
+},
+{
+"text": "It is required that witnesses be believed absent believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Belief in witnesses is mandatory unless believable testimony shows they are {P}.",
+"kind": null
+},
+{
+"text": "One must believe witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses merit belief unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Absent believable testimony that they are {P}, witnesses are to be believed.",
+"kind": null
+},
+{
+"text": "The rule is that witnesses are believed unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Credence shall be given to witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are presumed truthful unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "There must be believable testimony that they are {P} to disbelieve witnesses.",
+"kind": null
+},
+{
+"text": "To disbelieve witnesses, there must be believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses command belief unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Unless believable testimony shows they are {P}, witnesses should be believed.",
+"kind": null
+},
+{
+"text": "Belief is due to witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses shall be credited unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Save where there is believable testimony that they are {P}, witnesses are believed.",
+"kind": null
+},
+{
+"text": "Witnesses deserve trust unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Trust is owed to witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Without believable testimony that they are {P}, witnesses should be believed.",
+"kind": null
+},
+{
+"text": "Witnesses are to be trusted unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "It is standard to believe witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses receive belief unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Unless there exists believable testimony that they are {P}, witnesses are believed.",
+"kind": null
+},
+{
+"text": "The court believes witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are accepted as truthful unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Belief attaches to witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are given credit unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "There is a duty to believe witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are regarded as truthful unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Unless believable testimony establishes they are {P}, witnesses are believed.",
+"kind": null
+},
+{
+"text": "Witnesses hold credibility unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Credibility is assigned to witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are deemed reliable unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Reliability is assumed for witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are taken at their word unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "The testimony of witnesses is believed unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are heard as truthful unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Unless there is believable testimony that they are {P}, witnesses are trusted.",
+"kind": null
+},
+{
+"text": "Witnesses are considered honest unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Honesty is attributed to witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are assumed credible unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Credibility is the default for witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are accepted unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Acceptance is granted to witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are validated unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Validation is given to witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are upheld unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Upholding witnesses is required unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are supported unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Support is offered to witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are endorsed unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Endorsement belongs to witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are affirmed unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are confirmed unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Confirmation applies to witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are substantiated unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Substantiation is found in witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are corroborated unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are verified unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Verification is standard for witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are authenticated unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Authentication is presumed for witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are certified unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are approved unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are sanctioned unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Sanctioning witnesses is normal unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are authorized unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Authorization is implied for witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are licensed unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are permitted unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are allowed unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Allowing witnesses is standard unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are admitted unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Admission is the rule for witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are recognized unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Recognition is afforded to witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are acknowledged unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are noted unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are recorded unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are documented unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Documentation supports witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are filed unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are logged unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are entered unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Entry is made for witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are listed unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are relied upon unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Reliance is placed on witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are depended on unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are counted on unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are leaned on unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted implicitly unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted explicitly unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted fully unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted completely unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted absolutely unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted unconditionally unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted without question unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted without doubt unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted without hesitation unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted without reserve unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted without suspicion unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted without skepticism unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted without cynicism unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted without mistrust unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted without disbelief unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted without incredulity unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted without uncertainty unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted without ambivalence unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted without equivocation unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted without qualification unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trusted without limitation unless there is believable testimony that they are {P}.",
+"kind": null
+}
+]

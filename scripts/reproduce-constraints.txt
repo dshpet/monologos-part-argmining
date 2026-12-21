@@ -1,0 +1,15 @@
+# The stack the submitted run is reproduced on (README, "Reproduce the submitted run"): Python 3.14.10 and torch 2.15.0
+# installed first (the run used the Arch Linux package python-pytorch-rocm 2.15.0, HIP 7.17 on ROCm 10.2; elsewhere the
+# build pytorch.org offers for your platform). Then:
+#   pip install -e ".[nlp]" -c scripts/reproduce-constraints.txt
+torch==2.15.0
+transformers==5.23.0
+tokenizers==0.23.3
+huggingface-hub==2.4.0
+safetensors==0.8.0
+sentencepiece==0.2.3
+protobuf==7.36.2
+numpy==2.5.4
+networkx==3.7
+requests==2.34.2
+spacy==3.8.18

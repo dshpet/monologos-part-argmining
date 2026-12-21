@@ -1,0 +1,145 @@
+{
+ "note": "ladder D05 rows work-m5 fails and work-d05 answers exactly (multi and binary); selected by d05/quick-*",
+ "records": [
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-extreme-ho.jsonl",
+   "id": "gx-u-D05-extreme-9001-17"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-extreme-ho.jsonl",
+   "id": "gx-u-D05-extreme-9001-24"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-extreme-ho.jsonl",
+   "id": "gx-u-D05-extreme-9001-47"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-extreme-ho.jsonl",
+   "id": "gx-u-D05-extreme-9001-49"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-extreme.jsonl",
+   "id": "gx-u-D05-extreme-7001-5"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-extreme.jsonl",
+   "id": "gx-u-D05-extreme-7001-29"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-hard-ho.jsonl",
+   "id": "gx-u-D05-hard-9001-4"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-hard-ho.jsonl",
+   "id": "gx-u-D05-hard-9001-17"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-hard-ho.jsonl",
+   "id": "gx-u-D05-hard-9001-30"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-hard-ho.jsonl",
+   "id": "gx-u-D05-hard-9001-35"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-hard-ho.jsonl",
+   "id": "gx-u-D05-hard-9001-40"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-hard-ho.jsonl",
+   "id": "gx-u-D05-hard-9001-41"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-hard-ho.jsonl",
+   "id": "gx-u-D05-hard-9001-54"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-hard.jsonl",
+   "id": "gx-u-D05-hard-7001-1"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-hard.jsonl",
+   "id": "gx-u-D05-hard-7001-21"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-hard.jsonl",
+   "id": "gx-u-D05-hard-7001-27"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-hard.jsonl",
+   "id": "gx-u-D05-hard-7001-46"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-hard.jsonl",
+   "id": "gx-u-D05-hard-7001-51"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-hard.jsonl",
+   "id": "gx-u-D05-hard-7001-88"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-hard.jsonl",
+   "id": "gx-u-D05-hard-7001-89"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild-ho.jsonl",
+   "id": "gx-u-D05-mild-9001-1"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild-ho.jsonl",
+   "id": "gx-u-D05-mild-9001-3"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild-ho.jsonl",
+   "id": "gx-u-D05-mild-9001-17"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild-ho.jsonl",
+   "id": "gx-u-D05-mild-9001-26"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild-ho.jsonl",
+   "id": "gx-u-D05-mild-9001-36"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild-ho.jsonl",
+   "id": "gx-u-D05-mild-9001-39"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild-ho.jsonl",
+   "id": "gx-u-D05-mild-9001-60"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild-ho.jsonl",
+   "id": "gx-u-D05-mild-9001-92"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild-ho.jsonl",
+   "id": "gx-u-D05-mild-9001-95"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild.jsonl",
+   "id": "gx-u-D05-mild-7001-11"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild.jsonl",
+   "id": "gx-u-D05-mild-7001-33"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild.jsonl",
+   "id": "gx-u-D05-mild-7001-37"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild.jsonl",
+   "id": "gx-u-D05-mild-7001-53"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild.jsonl",
+   "id": "gx-u-D05-mild-7001-75"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild.jsonl",
+   "id": "gx-u-D05-mild-7001-94"
+  }
+ ]
+}

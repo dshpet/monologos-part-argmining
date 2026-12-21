@@ -1,0 +1,198 @@
+[
+{
+"text": "{A} does not claim that {B} is {P}",
+"kind": "neg"
+},
+{
+"text": "{A} never said that {B} is {P}",
+"kind": "neg"
+},
+{
+"text": "{A} does not believe that {B} is {P}",
+"kind": "neg"
+},
+{
+"text": "{A} is not of the opinion that {B} is {P}",
+"kind": "neg"
+},
+{
+"text": "{A} has not stated that {B} is {P}",
+"kind": "neg"
+},
+{
+"text": "{A} would not say that {B} is {P}",
+"kind": "neg"
+},
+{
+"text": "{A} is not claiming that {B} is {P}",
+"kind": "neg"
+},
+{
+"text": "{A} suggests that {B} might be {P}",
+"kind": "hedge"
+},
+{
+"text": "{A} believes that {B} may be {P}",
+"kind": "hedge"
+},
+{
+"text": "{A} thinks that {B} could be {P}",
+"kind": "hedge"
+},
+{
+"text": "{A} suspects that {B} is perhaps {P}",
+"kind": "hedge"
+},
+{
+"text": "{A} hints that {B} is possibly {P}",
+"kind": "hedge"
+},
+{
+"text": "{A} speculates that {B} might be {P}",
+"kind": "hedge"
+},
+{
+"text": "{A} conjectures that {B} may be {P}",
+"kind": "hedge"
+},
+{
+"text": "{A} posits that {B} could be {P}",
+"kind": "hedge"
+},
+{
+"text": "{A} muses that {B} is perhaps {P}",
+"kind": "hedge"
+},
+{
+"text": "{A} wonders whether {B} might be {P}",
+"kind": "hedge"
+},
+{
+"text": "{A} entertains the idea that {B} may be {P}",
+"kind": "hedge"
+},
+{
+"text": "{A} allows that {B} could be {P}",
+"kind": "hedge"
+},
+{
+"text": "{A} grants that {B} might be {P}",
+"kind": "hedge"
+},
+{
+"text": "{A} heard from a third party that {B} is {P}",
+"kind": "hearsay"
+},
+{
+"text": "{A} was told by a bystander that {B} is {P}",
+"kind": "hearsay"
+},
+{
+"text": "{A} passes along the rumor that {B} is {P}",
+"kind": "hearsay"
+},
+{
+"text": "{A} shares gossip that {B} is {P}",
+"kind": "hearsay"
+},
+{
+"text": "{A} asks whether {B} is {P}",
+"kind": "question"
+},
+{
+"text": "{A} questions if {B} is {P}",
+"kind": "question"
+},
+{
+"text": "{A} inquires whether {B} might be {P}",
+"kind": "question"
+},
+{
+"text": "{A} poses the question of whether {B} is {P}",
+"kind": "question"
+},
+{
+"text": "{A} wonders aloud if {B} is {P}",
+"kind": "question"
+},
+{
+"text": "{A} queries whether {B} could be {P}",
+"kind": "question"
+},
+{
+"text": "{A} probes whether {B} is {P}",
+"kind": "question"
+},
+{
+"text": "{A} demands to know if {B} is {P}",
+"kind": "question"
+},
+{
+"text": "{A} requests clarification on whether {B} is {P}",
+"kind": "question"
+},
+{
+"text": "{A} seeks an answer as to whether {B} is {P}",
+"kind": "question"
+},
+{
+"text": "{A} raises the issue of whether {B} is {P}",
+"kind": "question"
+},
+{
+"text": "{A} says that if the evidence holds, {B} is {P}",
+"kind": "cond"
+},
+{
+"text": "{A} puts forward that if the witness is credible, {B} is {P}",
+"kind": "cond"
+},
+{
+"text": "{A} hypothesizes that if the timeline fits, {B} is {P}",
+"kind": "cond"
+},
+{
+"text": "{A} ventures that if the opportunity existed, {B} is {P}",
+"kind": "cond"
+},
+{
+"text": "{A} offers that if circumstances warrant, {B} is {P}",
+"kind": "cond"
+},
+{
+"text": "{A} advances the hypothesis that if the motive is clear, {B} is {P}",
+"kind": "cond"
+},
+{
+"text": "{A} quips that {B} is {P}, as if anyone believed it",
+"kind": "irony"
+},
+{
+"text": "{A} jests that {B} is {P}, clearly not meaning it",
+"kind": "irony"
+},
+{
+"text": "{A} scoffs that {B} is {P}, hardly believing it himself",
+"kind": "irony"
+},
+{
+"text": "{A} snorts that {B} is {P}, as if the very idea were absurd",
+"kind": "irony"
+},
+{
+"text": "{A} formerly stated {B} was {P}, but no longer stands by it",
+"kind": "retract"
+},
+{
+"text": "{A} initially testified {B} was {P}, but has recanted",
+"kind": "retract"
+},
+{
+"text": "{A} at one point said {B} was {P}, but has since recanted",
+"kind": "retract"
+},
+{
+"text": "{A} previously noted that {B} was {P}, but has since retracted",
+"kind": "retract"
+}
+]

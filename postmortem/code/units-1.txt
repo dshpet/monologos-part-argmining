@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: Apache-2.0
+# policy curve on test sets 2-3, then the cache check (rulewords without the cache)
+base test23 P0
+base test23 R2
+base test23 R3
+base test23 R1+CONTRA+WEAK
+rulewords test23 LIT nocache
+rulewords test23 R1 nocache

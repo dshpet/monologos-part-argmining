@@ -1,0 +1,591 @@
+lemma	form	decision	reason	sources	megaveridicality NP-Ved-that-S (class/acceptability)	other VerbNet classes
+acclaim		excluded	no that-clause	framenet:Judgment_communication	-	judgment-33.1-1-1
+accuse		excluded	no that-clause	dataverse:report_verbs;framenet:Judgment_communication;ppdb:asserted;ppdb:said;ppdb:says	-	suspect-81
+acknowledge	acknowledged	that-only	also another VerbNet class	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:claims;ppdb:declared;ppdb:declares;ppdb:said;ppdb:says;verbnet:confess-37.10	commits/6.2	consider-29.9-1
+acknowledge	acknowledges	that-only	also another VerbNet class	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:claims;ppdb:declared;ppdb:declares;ppdb:said;ppdb:says;verbnet:confess-37.10	commits/6.2	consider-29.9-1
+acquaint		excluded	no that-clause	verbnet:tell-37.2	-	
+add	added	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Statement;verbnet:say-37.7-1	commits/4.7	mix-22.1-2,multiply-108
+add	adds	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;framenet:Statement;verbnet:say-37.7-1	commits/4.7	mix-22.1-2,multiply-108
+address	addressed	that-only	also another VerbNet class	framenet:Statement;ppdb:asserts;ppdb:declared	commits/5.5	illustrate-25.3
+address	addresses	noun-guarded	noun form (Wiktionary)	framenet:Statement;ppdb:asserts;ppdb:declared	commits/5.5	illustrate-25.3
+adjudge	adjudged	plain		verbnet:declare-29.4-1	-	
+adjudge	adjudges	plain		verbnet:declare-29.4-1	-	
+admit	admits	that-only	also another VerbNet class	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Reveal_secret;ppdb:declared;verbnet-support:conjecture-29.5;verbnet:confess-37.10	commits/6.4	admit-64.3-1
+admit	admitted	that-only	also another VerbNet class	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Reveal_secret;ppdb:declared;verbnet-support:conjecture-29.5;verbnet:confess-37.10	commits/6.4	admit-64.3-1
+admonish	admonished	that-only	also another VerbNet class	verbnet:advise-37.9-1	-	urge-58.1-1-1
+admonish	admonishes	that-only	also another VerbNet class	verbnet:advise-37.9-1	-	urge-58.1-1-1
+advise	advised	plain		dataverse:report_verbs;framenet:Telling;ppdb:declares;ppdb:says;verbnet:advise-37.9-1;verbnet:say-37.7-1-1	commits/4.8	
+advise	advises	plain		dataverse:report_verbs;framenet:Telling;ppdb:declares;ppdb:says;verbnet:advise-37.9-1;verbnet:say-37.7-1-1	commits/4.8	
+affirm	affirmed	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;framenet:Affirm_or_deny;ppdb:asserted;ppdb:asserts;ppdb:claims;ppdb:declared;ppdb:declares;ppdb:says;verbnet-support:conjecture-29.5	commits/6.67	admire-31.2,indicate-78-1-1
+affirm	affirms	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;framenet:Affirm_or_deny;ppdb:asserted;ppdb:asserts;ppdb:claims;ppdb:declared;ppdb:declares;ppdb:says;verbnet-support:conjecture-29.5	commits/6.67	admire-31.2,indicate-78-1-1
+alert		excluded	no that-clause	dataverse:report_verbs;verbnet:advise-37.9	-	
+allege	alleged	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:claimed;ppdb:claims;ppdb:says;verbnet:say-37.7-1	neither/6.6	
+allege	alleges	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:claimed;ppdb:claims;ppdb:says;verbnet:say-37.7-1	neither/6.6	
+allow		excluded	no that-clause	framenet:Statement	-	admit-64.3,allow-64.1-1,future_having-13.3-1
+announce	announced	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Statement;ppdb:declared;ppdb:declares;verbnet:say-37.7-1-1	commits/6.9	order-58.3,reflexive_appearance-48.1.2
+announce	announces	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Statement;ppdb:declared;ppdb:declares;verbnet:say-37.7-1-1	commits/6.9	order-58.3,reflexive_appearance-48.1.2
+apprise		excluded	no that-clause	framenet:Telling;verbnet:tell-37.2	-	
+argue		excluded	hedge	dataverse:assertives_hooper1975;dataverse:report_verbs;ppdb:asserted;ppdb:asserts;ppdb:declared;ppdb:declares;ppdb:said;ppdb:says;verbnet:chit_chat-37.6-1	neither/6.2	battle-36.4,correspond-36.1.1-1-1,settle-36.1.2-1
+articulate	articulated	noun-guarded	noun form (Wiktionary)	ppdb:asserts;ppdb:declared;ppdb:declares;verbnet:say-37.7-1-1	commits/5.2	
+articulate	articulates	noun-guarded	noun form (Wiktionary)	ppdb:asserts;ppdb:declared;ppdb:declares;verbnet:say-37.7-1-1	commits/5.2	
+ask		excluded	question	dataverse:report_verbs;framenet:Questioning;verbnet:inquire-37.1.2	-	urge-58.1-1-1
+assert	asserted	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;ppdb:claimed;ppdb:claims;ppdb:declared;ppdb:declares;ppdb:said;ppdb:says;ppdb:stated;ppdb:states;verbnet-support:conjecture-29.5	commits/5.9	reflexive_appearance-48.1.2
+assert	asserts	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;ppdb:claimed;ppdb:claims;ppdb:declared;ppdb:declares;ppdb:said;ppdb:says;ppdb:stated;ppdb:states;verbnet-support:conjecture-29.5	commits/5.9	reflexive_appearance-48.1.2
+assume		excluded	hedge	ppdb:asserts;ppdb:says;verbnet:declare-29.4-1	neither/5.8	adopt-93
+assure	assured	noun-guarded	noun form (Wiktionary)	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Telling;ppdb:asserted;ppdb:asserts;ppdb:declared;ppdb:declares;verbnet:advise-37.9	-	ensure-99
+assure	assures	that-only	also another VerbNet class	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Telling;ppdb:asserted;ppdb:asserts;ppdb:declared;ppdb:declares;verbnet:advise-37.9	-	ensure-99
+attack		excluded	no that-clause	framenet:Judgment_communication	-	judgment-33.1-1
+attest	attested	plain		framenet:Affirm_or_deny;framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:stated	commits/6.5	
+attest	attests	plain		framenet:Affirm_or_deny;framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:stated	commits/6.5	
+aver	averred	plain		framenet:Statement	-	
+aver	avers	plain		framenet:Statement	-	
+avow	avowed	plain		framenet:Statement;verbnet:declare-29.4	-	
+avow	avows	plain		framenet:Statement;verbnet:declare-29.4	-	
+babble	babbled	that-only	also another VerbNet class	framenet:Communication_manner;verbnet:manner_speaking-37.3	commits/4.5	sound_emission-43.2
+babble	babbles	noun-guarded	noun form (Wiktionary)	framenet:Communication_manner;verbnet:manner_speaking-37.3	commits/4.5	sound_emission-43.2
+bark	barked	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	commits/4.6	animal_sounds-38,hurt-40.8.3-2,pit-10.7
+bark	barks	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	commits/4.6	animal_sounds-38,hurt-40.8.3-2,pit-10.7
+bawl	bawled	plain		verbnet:manner_speaking-37.3	-	
+bawl	bawls	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	
+be like		excluded	multiword	framenet:Statement;verbnet:say-37.7	-	
+belittle		excluded	no that-clause	framenet:Judgment_communication	-	judgment-33.1-1
+bellow	bellowed	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	commits/4.5	animal_sounds-38,sound_emission-43.2
+bellow	bellows	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	commits/4.5	animal_sounds-38,sound_emission-43.2
+belly-ache		excluded	multiword	framenet:Complaining	-	
+bellyache	bellyached	plain		verbnet:complain-37.8	-	
+bellyache	bellyaches	noun-guarded	noun form (Wiktionary)	verbnet:complain-37.8	-	
+bitch	bitched	plain		framenet:Complaining;verbnet:complain-37.8	commits/5.9	
+bitch	bitches	noun-guarded	noun form (Wiktionary)	framenet:Complaining;verbnet:complain-37.8	commits/5.9	
+blab	blabbed	plain		verbnet:say-37.7-1-1	-	
+blab	blabs	noun-guarded	noun form (Wiktionary)	verbnet:say-37.7-1-1	-	
+blabber		excluded	no that-clause	framenet:Communication_manner;verbnet:say-37.7-1	-	
+blame		excluded	no that-clause	dataverse:report_verbs;framenet:Judgment_communication	-	judgment-33.1
+blare	blared	excluded	person name 'blare' (nltk-names)	verbnet:manner_speaking-37.3	-	sound_emission-43.2
+blare	blares	excluded	person name 'blare' (nltk-names)	verbnet:manner_speaking-37.3	-	sound_emission-43.2
+blast	blasted	that-only	also another VerbNet class	framenet:Judgment_communication	-	hit-18.1,remedy-45.7,sound_emission-43.2
+blast	blasts	noun-guarded	noun form (Wiktionary)	framenet:Judgment_communication	-	hit-18.1,remedy-45.7,sound_emission-43.2
+bleat	bleated	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38
+bleat	bleats	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38
+blubber	blubbered	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	nonverbal_expression-40.2
+blubber	blubbers	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	nonverbal_expression-40.2
+blurt	blurted	plain		verbnet:say-37.7-1-1	-	
+blurt	blurts	noun-guarded	noun form (Wiktionary)	verbnet:say-37.7-1-1	-	
+bluster	blustered	plain		framenet:Communication_manner;verbnet:manner_speaking-37.3	-	
+bluster	blusters	noun-guarded	noun form (Wiktionary)	framenet:Communication_manner;verbnet:manner_speaking-37.3	-	
+boast	boasted	plain		dataverse:report_verbs;ppdb:asserts;verbnet:complain-37.8	commits/6.3	
+boast	boasts	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;ppdb:asserts;verbnet:complain-37.8	commits/6.3	
+boil down		excluded	multiword	verbnet:transfer_mesg-37.1.1	-	
+boom	boomed	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+boom	booms	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+brag	bragged	plain		verbnet:complain-37.8	commits/6.7	
+brag	brags	noun-guarded	noun form (Wiktionary)	verbnet:complain-37.8	commits/6.7	
+bray	brayed	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38
+bray	brays	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38
+brief		excluded	no that-clause	framenet:Telling;verbnet:advise-37.9	-	
+burble	burbled	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	sound_emission-43.2
+burble	burbles	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	sound_emission-43.2
+cackle	cackled	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	commits/4.8	animal_sounds-38,nonverbal_expression-40.2
+cackle	cackles	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	commits/4.8	animal_sounds-38,nonverbal_expression-40.2
+call	called	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38,dub-29.3,get-13.5.1
+call	calls	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38,dub-29.3,get-13.5.1
+carol	carolled	excluded	person name 'carol' (nltk-names)	verbnet:manner_speaking-37.3	-	
+carol	carols	excluded	person name 'carol' (nltk-names)	verbnet:manner_speaking-37.3	-	
+castigate		excluded	no that-clause	framenet:Judgment_communication	-	judgment-33.1-1
+caterwaul	caterwauled	that-only	also another VerbNet class	verbnet:complain-37.8	-	sound_emission-43.2
+caterwaul	caterwauls	noun-guarded	noun form (Wiktionary)	verbnet:complain-37.8	-	sound_emission-43.2
+caution	cautioned	plain		dataverse:report_verbs;framenet:Statement;verbnet:advise-37.9-1	-	
+caution	cautions	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;framenet:Statement;verbnet:advise-37.9-1	-	
+censure		excluded	no that-clause	framenet:Judgment_communication	-	judgment-33.1-1
+challenge	challenged	plain		framenet:Statement	neither/5.1	
+challenge	challenges	noun-guarded	noun form (Wiktionary)	framenet:Statement	neither/5.1	
+chant	chanted	that-only	also another VerbNet class	framenet:Communication_manner;verbnet:manner_speaking-37.3	commits/5.1	performance-26.7
+chant	chants	noun-guarded	noun form (Wiktionary)	framenet:Communication_manner;verbnet:manner_speaking-37.3	commits/5.1	performance-26.7
+charge		excluded	no that-clause	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Judgment_communication	neither/3.2	bill-54.5,confine-92,equip-13.4.2,run-51.3.2
+chat		excluded	no that-clause	verbnet:chit_chat-37.6	-	
+chatter	chattered	that-only	also another VerbNet class	framenet:Communication_manner;verbnet:chit_chat-37.6;verbnet:manner_speaking-37.3	commits/4.9	animal_sounds-38,sound_emission-43.2
+chatter	chatters	noun-guarded	noun form (Wiktionary)	framenet:Communication_manner;verbnet:chit_chat-37.6;verbnet:manner_speaking-37.3	commits/4.9	animal_sounds-38,sound_emission-43.2
+chirp	chirped	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38
+chirp	chirps	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38
+chitchat		excluded	no that-clause	verbnet:chit_chat-37.6	-	
+chortle	chortled	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	nonverbal_expression-40.2
+chortle	chortles	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	nonverbal_expression-40.2
+chuckle	chuckled	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	nonverbal_expression-40.2
+chuckle	chuckles	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	nonverbal_expression-40.2
+cite		excluded	no that-clause	dataverse:report_verbs;framenet:Judgment_communication;ppdb:asserted;ppdb:asserts	-	judgment-33.1-1
+claim		excluded	hedge	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;verbnet:say-37.7-1-1	neither/6.0	
+cluck	clucked	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38
+cluck	clucks	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38
+come clean		excluded	multiword	framenet:Reveal_secret	-	
+come forward		excluded	multiword	framenet:Reveal_secret	-	
+commend		excluded	no that-clause	framenet:Judgment_communication	-	judgment-33.1-1
+comment	commented	plain		dataverse:report_verbs;framenet:Statement;verbnet:lecture-37.11-1-1	commits/6.4	
+comment	comments	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;framenet:Statement;verbnet:lecture-37.11-1-1	commits/6.4	
+communicate	communicated	that-only	also another VerbNet class	framenet:Communication;verbnet:transfer_mesg-37.1.1	commits/5.89	correspond-36.1.1,settle-36.1.2
+communicate	communicates	that-only	also another VerbNet class	framenet:Communication;verbnet:transfer_mesg-37.1.1	commits/5.89	correspond-36.1.1,settle-36.1.2
+complain	complained	plain		dataverse:report_verbs;framenet:Complaining;ppdb:claimed;ppdb:claims;ppdb:says;verbnet:complain-37.8	commits/6.4	
+complain	complains	plain		dataverse:report_verbs;framenet:Complaining;ppdb:claimed;ppdb:claims;ppdb:says;verbnet:complain-37.8	commits/6.4	
+concede	conceded	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Affirm_or_deny;ppdb:declares	commits/5.8	future_having-13.3-1
+concede	concedes	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Affirm_or_deny;ppdb:declares	commits/5.8	future_having-13.3-1
+condemn	condemned	noun-guarded	noun form (Wiktionary)	framenet:Judgment_communication	-	judgment-33.1-1,suspect-81
+condemn	condemns	that-only	also another VerbNet class	framenet:Judgment_communication	-	judgment-33.1-1,suspect-81
+confer		excluded	no that-clause	verbnet:chit_chat-37.6	-	correspond-36.1.1
+confess	confessed	plain		framenet:Reveal_secret;verbnet:confess-37.10;verbnet:declare-29.4;verbnet:say-37.7-1-1	commits/6.1	
+confess	confesses	plain		framenet:Reveal_secret;verbnet:confess-37.10;verbnet:declare-29.4;verbnet:say-37.7-1-1	commits/6.1	
+confide	confided	plain		framenet:Reveal_secret;framenet:Telling;verbnet:say-37.7-1-1	commits/6.0	
+confide	confides	plain		framenet:Reveal_secret;framenet:Telling;verbnet:say-37.7-1-1	commits/6.0	
+confirm	confirmed	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Affirm_or_deny;framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:claims;ppdb:declared;ppdb:declares	commits/7.0	indicate-78-1-1
+confirm	confirms	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Affirm_or_deny;framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:claims;ppdb:declared;ppdb:declares	commits/7.0	indicate-78-1-1
+conjecture	conjectured	plain		framenet:Statement;verbnet-support:conjecture-29.5	neither/6.1	
+conjecture	conjectures	noun-guarded	noun form (Wiktionary)	framenet:Statement;verbnet-support:conjecture-29.5	neither/6.1	
+consult		excluded	question	verbnet:inquire-37.1.2	-	assessment-34.1,meet-36.3-1
+contend	contended	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:declares	neither/5.6	battle-36.4
+contend	contends	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:declares	neither/5.6	battle-36.4
+continue		excluded	no that-clause	verbnet:say-37.7	-	continue-55.3,escape-51.1-1,sustain-55.6
+converse		excluded	no that-clause	verbnet:chit_chat-37.6	-	
+convey	conveyed	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Communication;verbnet:say-37.7-1-1	commits/5.7	send-11.1
+convey	conveys	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Communication;verbnet:say-37.7-1-1	commits/5.7	send-11.1
+coo	cooed	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38
+coo	coos	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38
+corroborate	corroborated	that-only	also another VerbNet class	ppdb:asserted;ppdb:asserts;verbnet:transfer_mesg-37.1.1	commits/5.5	indicate-78
+corroborate	corroborates	that-only	also another VerbNet class	ppdb:asserted;ppdb:asserts;verbnet:transfer_mesg-37.1.1	commits/5.5	indicate-78
+counsel	counselled	plain		verbnet:advise-37.9-1	-	
+counsel	counsels	noun-guarded	noun form (Wiktionary)	verbnet:advise-37.9-1	-	
+crab	crabbed	that-only	also another VerbNet class	verbnet:complain-37.8	-	berry-13.7
+crab	crabs	noun-guarded	noun form (Wiktionary)	verbnet:complain-37.8	-	berry-13.7
+criticize	criticized	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Judgment_communication;ppdb:asserted	-	judgment-33.1-1
+criticize	criticizes	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Judgment_communication;ppdb:asserted	-	judgment-33.1-1
+critique		excluded	no that-clause	framenet:Judgment_communication	-	
+croak	croaked	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38,break_down-45.8,die-42.4-1,disfunction-105.2.2
+croak	croaks	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38,break_down-45.8,die-42.4-1,disfunction-105.2.2
+croon	crooned	plain		verbnet:manner_speaking-37.3	-	
+croon	croons	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	
+cross-examine		excluded	multiword	verbnet:interrogate-37.1.3	-	
+crow	crowed	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38
+crow	crows	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38
+cry	cried	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	commits/5.2	breathe-40.1.2-1,marvel-31.3,nonverbal_expression-40.2,sound_emission-43.2
+cry	cries	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	commits/5.2	breathe-40.1.2-1,marvel-31.3,nonverbal_expression-40.2,sound_emission-43.2
+damn	damned	that-only	also another VerbNet class	framenet:Judgment_communication	-	judgment-33.1-1
+damn	damns	noun-guarded	noun form (Wiktionary)	framenet:Judgment_communication	-	judgment-33.1-1
+debate	debated	that-only	also another VerbNet class	dataverse:report_verbs;verbnet:chit_chat-37.6-1	neither/6.0	battle-36.4-1,correspond-36.1.1-1-1,meet-36.3-2,settle-36.1.2-1
+debate	debates	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;verbnet:chit_chat-37.6-1	neither/6.0	battle-36.4-1,correspond-36.1.1-1-1,meet-36.3-2,settle-36.1.2-1
+declare	declared	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;verbnet:declare-29.4-1-1-1;verbnet:say-37.7-1-1	neither/5.7	order-58.3,reflexive_appearance-48.1.2
+declare	declares	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;verbnet:declare-29.4-1-1-1;verbnet:say-37.7-1-1	neither/5.7	order-58.3,reflexive_appearance-48.1.2
+decry	decried	that-only	also another VerbNet class	framenet:Judgment_communication	-	judgment-33.1-1
+decry	decries	that-only	also another VerbNet class	framenet:Judgment_communication	-	judgment-33.1-1
+demonstrate	demonstrated	that-only	also another VerbNet class	dataverse:report_verbs;ppdb:asserted;ppdb:asserts;ppdb:declared;ppdb:declares;ppdb:stated;ppdb:states;verbnet:transfer_mesg-37.1.1	commits/6.3	indicate-78-1-1
+demonstrate	demonstrates	that-only	also another VerbNet class	dataverse:report_verbs;ppdb:asserted;ppdb:asserts;ppdb:declared;ppdb:declares;ppdb:stated;ppdb:states;verbnet:transfer_mesg-37.1.1	commits/6.3	indicate-78-1-1
+denigrate	denigrated	that-only	also another VerbNet class	framenet:Judgment_communication	-	judgment-33.1-1
+denigrate	denigrates	that-only	also another VerbNet class	framenet:Judgment_communication	-	judgment-33.1-1
+denounce	denounced	that-only	also another VerbNet class	framenet:Judgment_communication	commits/5.8	judgment-33.1-1
+denounce	denounces	that-only	also another VerbNet class	framenet:Judgment_communication	commits/5.8	judgment-33.1-1
+deny		excluded	polarity	dataverse:report_verbs;framenet:Affirm_or_deny;ppdb:declared;verbnet-support:conjecture-29.5	neither/6.44	
+deprecate		excluded	no that-clause	framenet:Judgment_communication	-	judgment-33.1-1
+deride	derided	that-only	also another VerbNet class	framenet:Judgment_communication	-	judgment-33.1-1
+deride	derides	that-only	also another VerbNet class	framenet:Judgment_communication	-	judgment-33.1-1
+describe	described	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:declared;ppdb:declares;ppdb:says	commits/5.8	characterize-29.2-1-1
+describe	describes	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:declared;ppdb:declares;ppdb:says	commits/5.8	characterize-29.2-1-1
+detail	detailed	that-only	also another VerbNet class	framenet:Statement	commits/5.7	characterize-29.2
+detail	details	noun-guarded	noun form (Wiktionary)	framenet:Statement	commits/5.7	characterize-29.2
+dictate	dictated	plain		verbnet:transfer_mesg-37.1.1-1	commits/4.9	
+dictate	dictates	noun-guarded	noun form (Wiktionary)	verbnet:transfer_mesg-37.1.1-1	commits/4.9	
+disclose	disclosed	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Reveal_secret;verbnet:say-37.7-1	commits/5.8	indicate-78-1-1
+disclose	discloses	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Reveal_secret;verbnet:say-37.7-1	commits/5.8	indicate-78-1-1
+discuss	discussed	plain		dataverse:report_verbs;verbnet:chit_chat-37.6-1	commits/6.3	
+discuss	discusses	plain		dataverse:report_verbs;verbnet:chit_chat-37.6-1	commits/6.3	
+disparage	disparaged	that-only	also another VerbNet class	framenet:Judgment_communication	-	judgment-33.1-1,reject-77.2-1
+disparage	disparages	that-only	also another VerbNet class	framenet:Judgment_communication	-	judgment-33.1-1,reject-77.2-1
+divulge	divulged	plain		dataverse:assertives_hooper1975;framenet:Reveal_secret;verbnet:say-37.7-1	commits/6.2	
+divulge	divulges	plain		dataverse:assertives_hooper1975;framenet:Reveal_secret;verbnet:say-37.7-1	commits/6.2	
+drawl	drawled	plain		framenet:Communication_manner;verbnet:manner_speaking-37.3	-	
+drawl	drawls	noun-guarded	noun form (Wiktionary)	framenet:Communication_manner;verbnet:manner_speaking-37.3	-	
+drone	droned	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+drone	drones	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+dump		excluded	no that-clause	framenet:Judgment_communication	-	funnel-9.3-1-1
+dwell		excluded	no that-clause	verbnet:lecture-37.11-2	-	exist-47.1,focus-87.1,lodge-46
+educate		excluded	no that-clause	verbnet:advise-37.9	-	
+elaborate	elaborated	plain		verbnet:lecture-37.11-1-1	commits/5.1	
+elaborate	elaborates	plain		verbnet:lecture-37.11-1-1	commits/5.1	
+elucidate		excluded	hedge	verbnet:transfer_mesg-37.1.1	-	
+encourage	encouraged	that-only	also another VerbNet class	dataverse:report_verbs;verbnet:advise-37.9	-	accept-77.1,amuse-31.1,promote-102,urge-58.1-1-1
+encourage	encourages	that-only	also another VerbNet class	dataverse:report_verbs;verbnet:advise-37.9	-	accept-77.1,amuse-31.1,promote-102,urge-58.1-1-1
+enquire		excluded	question	verbnet:inquire-37.1.2	-	
+exclaim	exclaimed	plain		framenet:Statement;verbnet:say-37.7-1	commits/5.9	
+exclaim	exclaims	noun-guarded	noun form (Wiktionary)	framenet:Statement;verbnet:say-37.7-1	commits/5.9	
+excoriate		excluded	no that-clause	framenet:Judgment_communication	-	
+execrate	execrated	that-only	also another VerbNet class	framenet:Judgment_communication	-	admire-31.2
+execrate	execrates	that-only	also another VerbNet class	framenet:Judgment_communication	-	admire-31.2
+explain	explained	that-only	also another VerbNet class	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:declares;ppdb:says;verbnet:transfer_mesg-37.1.1	commits/6.0	indicate-78-1
+explain	explains	that-only	also another VerbNet class	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:declares;ppdb:says;verbnet:transfer_mesg-37.1.1	commits/6.0	indicate-78-1
+explicate		excluded	no that-clause	verbnet:transfer_mesg-37.1.1	-	
+expose	exposed	that-only	also another VerbNet class	framenet:Reveal_secret	commits/5.78	indicate-78,reflexive_appearance-48.1.2
+expose	exposes	that-only	also another VerbNet class	framenet:Reveal_secret	commits/5.78	indicate-78,reflexive_appearance-48.1.2
+expound		excluded	no that-clause	verbnet:transfer_mesg-37.1.1	-	
+extol		excluded	no that-clause	framenet:Judgment_communication	-	judgment-33.1-1
+fess up		excluded	multiword	framenet:Reveal_secret;verbnet:confess-37.10	-	
+find	finds	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;verbnet:declare-29.4-1-1-2	commits/6.1	discover-84,get-13.5.1
+find	found	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;verbnet:declare-29.4-1-1-2	commits/6.1	discover-84,get-13.5.1
+fink		excluded	no that-clause	framenet:Reporting	-	
+flirt		excluded	no that-clause	verbnet:chit_chat-37.6	-	
+gab	gabbed	plain		verbnet:chit_chat-37.6	commits/4.6	
+gab	gabs	noun-guarded	noun form (Wiktionary)	verbnet:chit_chat-37.6	commits/4.6	
+gabble	gabbled	plain		framenet:Communication_manner;verbnet:manner_speaking-37.3	-	
+gabble	gabbles	plain		framenet:Communication_manner;verbnet:manner_speaking-37.3	-	
+gasp	gasped	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	commits/5.3	nonverbal_expression-40.2
+gasp	gasps	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	commits/5.3	nonverbal_expression-40.2
+gibber	gibbered	plain		framenet:Communication_manner;verbnet:manner_speaking-37.3	-	
+gibber	gibbers	noun-guarded	noun form (Wiktionary)	framenet:Communication_manner;verbnet:manner_speaking-37.3	-	
+gibe		excluded	no that-clause	framenet:Judgment_communication	-	judgment-33.1
+gloat	gloated	that-only	also another VerbNet class	framenet:Statement	commits/6.4	marvel-31.3
+gloat	gloats	noun-guarded	noun form (Wiktionary)	framenet:Statement	commits/6.4	marvel-31.3
+go		excluded	no that-clause	verbnet:say-37.7	-	attend-107.4-2,become-109.1-1,disappearance-48.2-1,escape-51.1-1,function-105.2.1,harmonize-22.6,help-72.1-2,meander-47.7,occur-48.3-2,rummage-35.5
+go like		excluded	multiword	verbnet:say-37.7	-	
+go on		excluded	multiword	verbnet:say-37.7	-	begin-55.1,function-105.2.1,occur-48.3
+gossip	gossiped	plain		verbnet:chit_chat-37.6	neither/5.5	
+gossip	gossips	noun-guarded	noun form (Wiktionary)	verbnet:chit_chat-37.6	neither/5.5	
+grill		excluded	question	framenet:Questioning	-	cooking-45.3,preparing-26.3-2
+gripe	griped	plain		framenet:Complaining;verbnet:complain-37.8	-	
+gripe	gripes	noun-guarded	noun form (Wiktionary)	framenet:Complaining;verbnet:complain-37.8	-	
+groan	groaned	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	commits/5.7	animal_sounds-38,nonverbal_expression-40.2,sound_emission-43.2
+groan	groans	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	commits/5.7	animal_sounds-38,nonverbal_expression-40.2,sound_emission-43.2
+grouch	grouched	plain		verbnet:complain-37.8	-	
+grouch	grouches	noun-guarded	noun form (Wiktionary)	verbnet:complain-37.8	-	
+grouse	groused	that-only	also another VerbNet class	framenet:Complaining;verbnet:complain-37.8	-	berry-13.7
+grouse	grouses	noun-guarded	noun form (Wiktionary)	framenet:Complaining;verbnet:complain-37.8	-	berry-13.7
+growl	growled	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	commits/5.8	animal_sounds-38,nonverbal_expression-40.2,sound_emission-43.2
+growl	growls	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	commits/5.8	animal_sounds-38,nonverbal_expression-40.2,sound_emission-43.2
+grumble	grumbled	plain		framenet:Complaining;verbnet:complain-37.8;verbnet:manner_speaking-37.3	commits/6.5	
+grumble	grumbles	noun-guarded	noun form (Wiktionary)	framenet:Complaining;verbnet:complain-37.8;verbnet:manner_speaking-37.3	commits/6.5	
+grunt	grunted	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	commits/4.4	animal_sounds-38
+grunt	grunts	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	commits/4.4	animal_sounds-38
+gurgle	gurgled	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	sound_emission-43.2
+gurgle	gurgles	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	sound_emission-43.2
+gush	gushed	that-only	also another VerbNet class	verbnet:lecture-37.11-1	commits/6.8	appear-48.1.1,substance_emission-43.4-1
+gush	gushes	noun-guarded	noun form (Wiktionary)	verbnet:lecture-37.11-1	commits/6.8	appear-48.1.1,substance_emission-43.4-1
+hail		excluded	no that-clause	framenet:Judgment_communication;ppdb:claimed	-	admit-64.3,characterize-29.2,judgment-33.1-1-1,weather-57
+harangue		excluded	no that-clause	framenet:Judgment_communication	-	
+hazard	hazarded	that-only	also another VerbNet class	framenet:Statement	-	risk-94-1
+hazard	hazards	noun-guarded	noun form (Wiktionary)	framenet:Statement	-	risk-94-1
+hint	hinted	plain		dataverse:assertives_hooper1975;dataverse:report_verbs;verbnet:say-37.7-1-2	neither/5.8	
+hint	hints	noun-guarded	noun form (Wiktionary)	dataverse:assertives_hooper1975;dataverse:report_verbs;verbnet:say-37.7-1-2	neither/5.8	
+hiss	hissed	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+hiss	hisses	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+holler	hollered	plain		verbnet:manner_speaking-37.3	commits/5.7	
+holler	hollers	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	commits/5.7	
+hoot	hooted	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	neither/4.3	animal_sounds-38,sound_emission-43.2
+hoot	hoots	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	neither/4.3	animal_sounds-38,sound_emission-43.2
+howl	howled	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	commits/4.1	animal_sounds-38,nonverbal_expression-40.2,sound_emission-43.2,weather-57
+howl	howls	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	commits/4.1	animal_sounds-38,nonverbal_expression-40.2,sound_emission-43.2,weather-57
+hum	hummed	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	bulge-47.5.3,performance-26.7-1,sound_emission-43.2,tingle-40.8.2
+hum	hums	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	bulge-47.5.3,performance-26.7-1,sound_emission-43.2,tingle-40.8.2
+illustrate		excluded	no that-clause	dataverse:report_verbs;ppdb:asserts;ppdb:declared;ppdb:declares;ppdb:stated;ppdb:states;verbnet:transfer_mesg-37.1.1	-	illustrate-25.3
+indicate	indicated	that-only	also another VerbNet class	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Communication;ppdb:asserted;ppdb:asserts;ppdb:declared;ppdb:declares;ppdb:says;ppdb:stated;ppdb:states	commits/6.33	indicate-78-1
+indicate	indicates	that-only	also another VerbNet class	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Communication;ppdb:asserted;ppdb:asserts;ppdb:declared;ppdb:declares;ppdb:says;ppdb:stated;ppdb:states	commits/6.33	indicate-78-1
+inform	informed	plain		dataverse:report_verbs;framenet:Reporting;framenet:Telling;verbnet:tell-37.2	-	
+inform	informs	plain		dataverse:report_verbs;framenet:Reporting;framenet:Telling;verbnet:tell-37.2	-	
+inquire		excluded	question	framenet:Questioning;verbnet:inquire-37.1.2	-	
+insinuate	insinuated	plain		verbnet:say-37.7-1	neither/6.6	
+insinuate	insinuates	plain		verbnet:say-37.7-1	neither/6.6	
+insist	insisted	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;verbnet:say-37.7-1	commits/6.5	
+insist	insists	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;verbnet:say-37.7-1	commits/6.5	
+instruct	instructed	plain		dataverse:report_verbs;verbnet:advise-37.9-1	-	
+instruct	instructs	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;verbnet:advise-37.9-1	-	
+interject	interjected	plain		verbnet:say-37.7-1-1	-	
+interject	interjects	plain		verbnet:say-37.7-1-1	-	
+interpose	interposed	plain		verbnet:say-37.7-1-1	-	
+interpose	interposes	plain		verbnet:say-37.7-1-1	-	
+interrogate		excluded	question	framenet:Questioning;verbnet:interrogate-37.1.3	-	
+interview		excluded	question	dataverse:report_verbs;verbnet:interrogate-37.1.3	-	
+intimate		excluded	no that-clause	dataverse:assertives_hooper1975;verbnet:say-37.7-1	-	
+jabber	jabbered	plain		framenet:Communication_manner;verbnet:manner_speaking-37.3	-	
+jabber	jabbers	noun-guarded	noun form (Wiktionary)	framenet:Communication_manner;verbnet:manner_speaking-37.3	-	
+jest	jested	plain		verbnet:chit_chat-37.6	neither/5.7	
+jest	jests	noun-guarded	noun form (Wiktionary)	verbnet:chit_chat-37.6	neither/5.7	
+joke	joked	plain		verbnet:chit_chat-37.6	neither/5.8	
+joke	jokes	noun-guarded	noun form (Wiktionary)	verbnet:chit_chat-37.6	neither/5.8	
+judge	judged	that-only	also another VerbNet class	verbnet:declare-29.4-1-1-2	neither/5.3	captain-29.8,estimate-34.2-1,judgment-33.1-1-1
+judge	judges	noun-guarded	noun form (Wiktionary)	verbnet:declare-29.4-1-1-2	neither/5.3	captain-29.8,estimate-34.2-1,judgment-33.1-1-1
+justify		excluded	no that-clause	dataverse:report_verbs;verbnet:transfer_mesg-37.1.1	-	
+keen	keened	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	sound_emission-43.2
+keen	keens	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	sound_emission-43.2
+kvetch	kvetched	plain		verbnet:complain-37.8	-	
+kvetch	kvetches	noun-guarded	noun form (Wiktionary)	verbnet:complain-37.8	-	
+lament	lamented	that-only	also another VerbNet class	framenet:Complaining	-	admire-31.2
+lament	laments	noun-guarded	noun form (Wiktionary)	framenet:Complaining	-	admire-31.2
+laud		excluded	no that-clause	framenet:Judgment_communication	-	judgment-33.1-1-1
+leak	leaked	that-only	also another VerbNet class	framenet:Reveal_secret;verbnet:say-37.7-1	commits/6.3	substance_emission-43.4-1
+leak	leaks	noun-guarded	noun form (Wiktionary)	framenet:Reveal_secret;verbnet:say-37.7-1	commits/6.3	substance_emission-43.4-1
+lecture	lectured	plain		verbnet:lecture-37.11-1	commits/6.0	
+lecture	lectures	noun-guarded	noun form (Wiktionary)	verbnet:lecture-37.11-1	commits/6.0	
+let know		excluded	multiword	framenet:Telling	-	
+let on		excluded	multiword	framenet:Reveal_secret	-	
+let slip		excluded	multiword	framenet:Reveal_secret	-	
+lilt	lilted	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	sound_emission-43.2
+lilt	lilts	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	sound_emission-43.2
+lisp	lisped	plain		framenet:Communication_manner;verbnet:manner_speaking-37.3	-	
+lisp	lisps	noun-guarded	noun form (Wiktionary)	framenet:Communication_manner;verbnet:manner_speaking-37.3	-	
+maintain	maintained	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;verbnet:declare-29.4-1	commits/5.4	sustain-55.6
+maintain	maintains	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;verbnet:declare-29.4-1	commits/5.4	sustain-55.6
+mention	mentioned	plain		dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;verbnet:say-37.7-1-1	commits/6.5	
+mention	mentions	noun-guarded	noun form (Wiktionary)	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;verbnet:say-37.7-1-1	commits/6.5	
+mewl	mewled	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	sound_emission-43.2
+mewl	mewls	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	sound_emission-43.2
+moan	moaned	that-only	also another VerbNet class	framenet:Complaining;verbnet:complain-37.8;verbnet:manner_speaking-37.3	commits/5.8	animal_sounds-38,nonverbal_expression-40.2,sound_emission-43.2
+moan	moans	noun-guarded	noun form (Wiktionary)	framenet:Complaining;verbnet:complain-37.8;verbnet:manner_speaking-37.3	commits/5.8	animal_sounds-38,nonverbal_expression-40.2,sound_emission-43.2
+mock		excluded	no that-clause	framenet:Judgment_communication	-	judgment-33.1-1
+moralize		excluded	no that-clause	verbnet:lecture-37.11-1	-	
+mouth	mouthed	plain		framenet:Communication_manner	-	
+mouth	mouths	noun-guarded	noun form (Wiktionary)	framenet:Communication_manner	-	
+mumble	mumbled	plain		framenet:Communication_manner;verbnet:manner_speaking-37.3	commits/5.6	
+mumble	mumbles	noun-guarded	noun form (Wiktionary)	framenet:Communication_manner;verbnet:manner_speaking-37.3	commits/5.6	
+murmur	murmured	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	commits/5.8	sound_emission-43.2
+murmur	murmurs	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	commits/5.8	sound_emission-43.2
+mutter	muttered	plain		framenet:Communication_manner;verbnet:manner_speaking-37.3	commits/6.5	
+mutter	mutters	noun-guarded	noun form (Wiktionary)	framenet:Communication_manner;verbnet:manner_speaking-37.3	commits/6.5	
+narrate	narrated	plain		verbnet:transfer_mesg-37.1.1	commits/5.2	
+narrate	narrates	plain		verbnet:transfer_mesg-37.1.1	commits/5.2	
+nasal		excluded	not a verb (Wiktionary)	verbnet:manner_speaking-37.3	-	
+natter	nattered	plain		framenet:Communication_manner;verbnet:manner_speaking-37.3	-	
+natter	natters	noun-guarded	noun form (Wiktionary)	framenet:Communication_manner;verbnet:manner_speaking-37.3	-	
+note	noted	known	already in speech_patterns.SPEECH_BASE	dataverse:report_verbs;framenet:Statement;verbnet:say-37.7-1-1	commits/6.6	sight-30.2
+note	notes	known	already in speech_patterns.SPEECH_BASE	dataverse:report_verbs;framenet:Statement;verbnet:say-37.7-1-1	commits/6.6	sight-30.2
+notify	notified	plain		framenet:Telling;verbnet:advise-37.9;verbnet:tell-37.2	-	
+notify	notifies	plain		framenet:Telling;verbnet:advise-37.9;verbnet:tell-37.2	-	
+object	objected	plain		verbnet:complain-37.8	-	
+object	objects	noun-guarded	noun form (Wiktionary)	verbnet:complain-37.8	-	
+observe	observed	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Statement;verbnet:say-37.7-1-1	commits/6.5	investigate-35.4,sight-30.2
+observe	observes	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;framenet:Statement;verbnet:say-37.7-1-1	commits/6.5	investigate-35.4,sight-30.2
+outline		excluded	no that-clause	verbnet:transfer_mesg-37.1.1	-	
+palaver		excluded	no that-clause	verbnet:chit_chat-37.6	-	compel-59.1
+pant	panted	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	hiccup-40.1.1
+pant	pants	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	hiccup-40.1.1
+peach		excluded	no that-clause	framenet:Reporting	-	
+pin		excluded	no that-clause	framenet:Judgment_communication	-	tape-22.4
+piss and moan		excluded	multiword	framenet:Complaining	-	
+pontificate		excluded	no that-clause	verbnet:lecture-37.11-1	-	
+pose		excluded	no that-clause	verbnet:transfer_mesg-37.1.1	-	masquerade-29.6-2,reflexive_appearance-48.1.2
+pout	pouted	that-only	also another VerbNet class	framenet:Statement	commits/5.5	nonverbal_expression-40.2
+pout	pouts	noun-guarded	noun form (Wiktionary)	framenet:Statement	commits/5.5	nonverbal_expression-40.2
+praise	praised	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Judgment_communication	commits/4.5	characterize-29.2,judgment-33.1-1-1
+praise	praises	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;framenet:Judgment_communication	commits/4.5	characterize-29.2,judgment-33.1-1-1
+prattle	prattled	plain		framenet:Communication_manner;verbnet:manner_speaking-37.3	-	
+prattle	prattles	plain		framenet:Communication_manner;verbnet:manner_speaking-37.3	-	
+preach	preached	plain		framenet:Statement;ppdb:declares;verbnet:lecture-37.11-1;verbnet:transfer_mesg-37.1.1	commits/6.5	
+preach	preaches	plain		framenet:Statement;ppdb:declares;verbnet:lecture-37.11-1;verbnet:transfer_mesg-37.1.1	commits/6.5	
+proclaim	proclaimed	that-only	also another VerbNet class	framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:claimed;ppdb:claims;ppdb:declared;ppdb:declares;verbnet:confess-37.10;verbnet:declare-29.4-2;verbnet:say-37.7-1-1	neither/6.0	appoint-29.1
+proclaim	proclaims	that-only	also another VerbNet class	framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:claimed;ppdb:claims;ppdb:declared;ppdb:declares;verbnet:confess-37.10;verbnet:declare-29.4-2;verbnet:say-37.7-1-1	neither/6.0	appoint-29.1
+profess	professed	plain		framenet:Statement;ppdb:asserts;verbnet:declare-29.4-1-1-3	-	
+profess	professes	plain		framenet:Statement;ppdb:asserts;verbnet:declare-29.4-1-1-3	-	
+promulgate		excluded	not a verb (Wiktionary)	verbnet:say-37.7-1	-	
+pronounce	pronounced	that-only	also another VerbNet class	framenet:Statement	-	dub-29.3,pronounce-29.3.1
+pronounce	pronounces	that-only	also another VerbNet class	framenet:Statement	-	dub-29.3,pronounce-29.3.1
+propose		excluded	hedge	dataverse:report_verbs;framenet:Statement;ppdb:asserts;verbnet:say-37.7-1-1	neither/5.7	reflexive_appearance-48.1.2,wish-62
+prove	proved	that-only	also another VerbNet class	dataverse:report_verbs;ppdb:asserted;ppdb:asserts;verbnet:declare-29.4-1-1	commits/6.3	deduce-97.2,indicate-78-1-1
+prove	proves	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;ppdb:asserted;ppdb:asserts;verbnet:declare-29.4-1-1	commits/6.3	deduce-97.2,indicate-78-1-1
+pry		excluded	question	verbnet:inquire-37.1.2	-	remove-10.1,split-23.2
+purpose	purposed	plain		verbnet:say-37.7-1-1-1	-	
+purpose	purposes	noun-guarded	noun form (Wiktionary)	verbnet:say-37.7-1-1-1	-	
+purr	purred	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+purr	purrs	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+quaver	quavered	plain		verbnet:manner_speaking-37.3	-	
+quaver	quavers	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	
+query		excluded	question	framenet:Questioning	-	
+question		excluded	question	dataverse:report_verbs;framenet:Questioning;verbnet:interrogate-37.1.3	neither/5.6	
+quiz		excluded	question	framenet:Questioning	-	investigate-35.4
+quote		excluded	no that-clause	dataverse:report_verbs;verbnet:transfer_mesg-37.1.1-1	-	
+rage	raged	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	entity_specific_modes_being-47.2,marvel-31.3
+rage	rages	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	entity_specific_modes_being-47.2,marvel-31.3
+rant	ranted	plain		framenet:Communication_manner;verbnet:lecture-37.11-1;verbnet:manner_speaking-37.3	commits/5.2	
+rant	rants	noun-guarded	noun form (Wiktionary)	framenet:Communication_manner;verbnet:lecture-37.11-1;verbnet:manner_speaking-37.3	commits/5.2	
+rap		excluded	no that-clause	verbnet:chit_chat-37.6	-	bump-18.4-1,hit-18.1-1,performance-26.7,sound_emission-43.2
+rasp	rasped	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	sound_emission-43.2
+rasp	rasps	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	sound_emission-43.2
+rat		excluded	no that-clause	framenet:Reporting	-	
+rat out		excluded	multiword	framenet:Reporting	-	
+rave	raved	plain		framenet:Communication_manner;framenet:Judgment_communication;verbnet:lecture-37.11-1	neither/5.5	
+rave	raves	noun-guarded	noun form (Wiktionary)	framenet:Communication_manner;framenet:Judgment_communication;verbnet:lecture-37.11-1	neither/5.5	
+read		excluded	hearsay	dataverse:report_verbs;verbnet:transfer_mesg-37.1.1-1	commits/6.5	comprehend-87.2-1,learn-14-1,learn-14-2-1,register-54.1-1-1
+reaffirm	reaffirmed	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Affirm_or_deny;framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:declared;ppdb:declares	commits/6.4	admire-31.2,indicate-78-1-1
+reaffirm	reaffirms	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Affirm_or_deny;framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:declared;ppdb:declares	commits/6.4	admire-31.2,indicate-78-1-1
+recap	recapped	plain		verbnet:transfer_mesg-37.1.1	commits/5.3	
+recap	recaps	noun-guarded	noun form (Wiktionary)	verbnet:transfer_mesg-37.1.1	commits/5.3	
+recite		excluded	no that-clause	verbnet:transfer_mesg-37.1.1	-	performance-26.7-1
+recommend	recommended	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;verbnet:say-37.7-1-1-1	-	judgment-33.1-1,reflexive_appearance-48.1.2
+recommend	recommends	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;verbnet:say-37.7-1-1-1	-	judgment-33.1-1,reflexive_appearance-48.1.2
+recount	recounted	plain		framenet:Statement;verbnet:say-37.7-1-1	-	
+recount	recounts	noun-guarded	noun form (Wiktionary)	framenet:Statement;verbnet:say-37.7-1-1	-	
+recriminate		excluded	no that-clause	framenet:Judgment_communication	-	
+refute		excluded	no that-clause	dataverse:report_verbs;framenet:Affirm_or_deny;framenet:Statement	-	
+reiterate	reiterated	plain		dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:declared;ppdb:declares;ppdb:said;ppdb:says;ppdb:stated;ppdb:states;verbnet:say-37.7-1-1	commits/6.6	
+reiterate	reiterates	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:declared;ppdb:declares;ppdb:said;ppdb:says;ppdb:stated;ppdb:states;verbnet:say-37.7-1-1	commits/6.6	
+relate	related	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Statement;verbnet:say-37.7-1-1	commits/4.6	involve-107.1,relate-86.2-2
+relate	relates	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Statement;verbnet:say-37.7-1-1	commits/4.6	involve-107.1,relate-86.2-2
+relay	relayed	plain		verbnet:transfer_mesg-37.1.1	-	
+relay	relays	noun-guarded	noun form (Wiktionary)	verbnet:transfer_mesg-37.1.1	-	
+remark	remarked	plain		dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;verbnet:lecture-37.11-1;verbnet:say-37.7-1-1	commits/5.8	
+remark	remarks	noun-guarded	noun form (Wiktionary)	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;verbnet:lecture-37.11-1;verbnet:say-37.7-1-1	commits/5.8	
+remind		excluded	no that-clause	dataverse:report_verbs;verbnet:tell-37.2	-	
+remonstrate		excluded	no that-clause	framenet:Judgment_communication	-	meet-36.3-1
+repeat	repeated	that-only	also another VerbNet class	dataverse:report_verbs;ppdb:asserted;ppdb:asserts;verbnet:say-37.7-1-1	commits/5.4	rehearse-26.8,stop-55.4-1
+repeat	repeats	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;ppdb:asserted;ppdb:asserts;verbnet:say-37.7-1-1	commits/5.4	rehearse-26.8,stop-55.4-1
+reply	replied	that-only	also another VerbNet class	dataverse:assertives_hooper1975;dataverse:report_verbs;verbnet:say-37.7-1	commits/6.2	respond-113
+reply	replies	noun-guarded	noun form (Wiktionary)	dataverse:assertives_hooper1975;dataverse:report_verbs;verbnet:say-37.7-1	commits/6.2	respond-113
+report	reported	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Reporting;framenet:Statement;ppdb:asserted;ppdb:asserts;verbnet:say-37.7-1-1	commits/6.5	characterize-29.2-1-2,consider-29.9-1-1,prosecute-33.2,subordinate-95.2.1
+report	reports	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Reporting;framenet:Statement;ppdb:asserted;ppdb:asserts;verbnet:say-37.7-1-1	commits/6.5	characterize-29.2-1-2,consider-29.9-1-1,prosecute-33.2,subordinate-95.2.1
+reprehend		excluded	no that-clause	framenet:Judgment_communication	-	
+respond	responded	that-only	also another VerbNet class	dataverse:report_verbs;verbnet:say-37.7-1	commits/6.4	respond-113
+respond	responds	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;verbnet:say-37.7-1	commits/6.4	respond-113
+retort	retorted	plain		verbnet:say-37.7-1	neither/5.3	
+retort	retorts	noun-guarded	noun form (Wiktionary)	verbnet:say-37.7-1	neither/5.3	
+reveal	revealed	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Reveal_secret;ppdb:declared;ppdb:declares;verbnet:confess-37.10;verbnet:say-37.7-1-1	commits/6.4	characterize-29.2-1-2,indicate-78-1-1,reflexive_appearance-48.1.2
+reveal	reveals	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;framenet:Reveal_secret;ppdb:declared;ppdb:declares;verbnet:confess-37.10;verbnet:say-37.7-1-1	commits/6.4	characterize-29.2-1-2,indicate-78-1-1,reflexive_appearance-48.1.2
+rhapsodize		excluded	no that-clause	verbnet:lecture-37.11-1	-	
+ridicule	ridiculed	that-only	also another VerbNet class	framenet:Judgment_communication	-	judgment-33.1-1
+ridicule	ridicules	noun-guarded	noun form (Wiktionary)	framenet:Judgment_communication	-	judgment-33.1-1
+rip		excluded	no that-clause	framenet:Judgment_communication	-	break-45.1,cut-21.1-1,split-23.2
+roar	roared	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38,run-51.3.2,sound_emission-43.2,weather-57
+roar	roars	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38,run-51.3.2,sound_emission-43.2,weather-57
+rumble	rumbled	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+rumble	rumbles	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+say	said	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Communication;framenet:Statement;ppdb:asserted;ppdb:asserts;verbnet:say-37.7-1-1	neither/6.1	indicate-78-1,pronounce-29.3.1
+say	says	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Communication;framenet:Statement;ppdb:asserted;ppdb:asserts;verbnet:say-37.7-1-1	neither/6.1	indicate-78-1,pronounce-29.3.1
+schmooze		excluded	no that-clause	verbnet:chit_chat-37.6	-	
+scoff	scoffed	that-only	also another VerbNet class	framenet:Judgment_communication	commits/6.2	nonverbal_expression-40.2
+scoff	scoffs	noun-guarded	noun form (Wiktionary)	framenet:Judgment_communication	commits/6.2	nonverbal_expression-40.2
+scream	screamed	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	neither/5.5	sound_emission-43.2
+scream	screams	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	neither/5.5	sound_emission-43.2
+screech	screeched	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+screech	screeches	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+share	shared	plain		framenet:Communication	commits/6.0	
+share	shares	noun-guarded	noun form (Wiktionary)	framenet:Communication	commits/6.0	
+shout	shouted	plain		framenet:Communication_manner;verbnet:manner_speaking-37.3	commits/6.3	
+shout	shouts	noun-guarded	noun form (Wiktionary)	framenet:Communication_manner;verbnet:manner_speaking-37.3	commits/6.3	
+show	showed	that-only	also another VerbNet class	dataverse:report_verbs;verbnet:transfer_mesg-37.1.1-1-1	commits/6.0	crane-40.3.2,indicate-78-1-1,reflexive_appearance-48.1.2
+show	shows	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;verbnet:transfer_mesg-37.1.1-1-1	commits/6.0	crane-40.3.2,indicate-78-1-1,reflexive_appearance-48.1.2
+shriek	shrieked	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	commits/5.2	sound_emission-43.2
+shriek	shrieks	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	commits/5.2	sound_emission-43.2
+sibilate	sibilated	plain		verbnet:manner_speaking-37.3	-	
+sibilate	sibilates	plain		verbnet:manner_speaking-37.3	-	
+sigh	sighed	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	commits/5.3	nonverbal_expression-40.2
+sigh	sighs	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	commits/5.3	nonverbal_expression-40.2
+signal	signaled	plain		dataverse:report_verbs;framenet:Communication	commits/6.7	
+signal	signals	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;framenet:Communication	commits/6.7	
+simper	simpered	that-only	also another VerbNet class	framenet:Communication_manner;verbnet:manner_speaking-37.3	-	nonverbal_expression-40.2
+simper	simpers	noun-guarded	noun form (Wiktionary)	framenet:Communication_manner;verbnet:manner_speaking-37.3	-	nonverbal_expression-40.2
+sing	sang	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;framenet:Communication_manner;verbnet:manner_speaking-37.3	commits/6.2	performance-26.7-1,sound_emission-43.2
+sing	sings	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;framenet:Communication_manner;verbnet:manner_speaking-37.3	commits/6.2	performance-26.7-1,sound_emission-43.2
+slam		excluded	no that-clause	dataverse:report_verbs;framenet:Judgment_communication	-	bump-18.4-1,spank-18.3,throw-17.1-1
+slur		excluded	no that-clause	framenet:Communication_manner	-	
+smatter	smattered	plain		verbnet:manner_speaking-37.3	-	
+smatter	smatters	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	
+smile	smiled	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	nonverbal_expression-40.2
+smile	smiles	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	nonverbal_expression-40.2
+smirk		excluded	no that-clause	framenet:Statement	-	nonverbal_expression-40.2
+snap	snapped	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	commits/5.0	break-45.1,crane-40.3.2,sound_emission-43.2,split-23.2
+snap	snaps	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	commits/5.0	break-45.1,crane-40.3.2,sound_emission-43.2,split-23.2
+snarl	snarled	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38
+snarl	snarls	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38
+sniff		excluded	no that-clause	verbnet:transfer_mesg-37.1.1	-	nonverbal_expression-40.2,peer-30.3,sight-30.2
+snitch	snitched	plain		framenet:Reporting;verbnet:transfer_mesg-37.1.1	commits/6.1	
+snitch	snitches	noun-guarded	noun form (Wiktionary)	framenet:Reporting;verbnet:transfer_mesg-37.1.1	commits/6.1	
+snivel	snivelled	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	nonverbal_expression-40.2
+snivel	snivels	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	nonverbal_expression-40.2
+snuffle	snuffled	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	hiccup-40.1.1
+snuffle	snuffles	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	hiccup-40.1.1
+speak		excluded	no that-clause	framenet:Statement;ppdb:says;verbnet:lecture-37.11-1;verbnet:talk-37.5	-	
+speak out		excluded	multiword	verbnet:lecture-37.11-1	-	
+speak up		excluded	multiword	verbnet:lecture-37.11-1	-	
+spill beans		excluded	multiword	framenet:Reveal_secret	-	
+splutter	spluttered	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	sound_emission-43.2
+splutter	splutters	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	sound_emission-43.2
+squall	squalled	plain		verbnet:manner_speaking-37.3	-	
+squall	squalls	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	
+squawk	squawked	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+squawk	squawks	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+squeak	squeaked	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+squeak	squeaks	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+squeal	squealed	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	commits/5.3	animal_sounds-38,sound_emission-43.2
+squeal	squeals	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	commits/5.3	animal_sounds-38,sound_emission-43.2
+stammer	stammered	plain		framenet:Communication_manner;verbnet:manner_speaking-37.3	commits/4.7	
+stammer	stammers	noun-guarded	noun form (Wiktionary)	framenet:Communication_manner;verbnet:manner_speaking-37.3	commits/4.7	
+state	stated	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;verbnet:say-37.7-1-1	commits/5.9	
+state	states	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;verbnet:say-37.7-1-1	commits/5.9	
+stemmer		excluded	not a verb (Wiktionary)	verbnet:manner_speaking-37.3	-	
+stutter	stuttered	plain		framenet:Communication_manner;verbnet:manner_speaking-37.3	commits/5.1	
+stutter	stutters	noun-guarded	noun form (Wiktionary)	framenet:Communication_manner;verbnet:manner_speaking-37.3	commits/5.1	
+suggest		excluded	hedge	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;ppdb:said;ppdb:says;ppdb:states;verbnet:say-37.7-1-1-1	neither/6.6	indicate-78-1-1,reflexive_appearance-48.1.2
+sum up		excluded	multiword	verbnet:transfer_mesg-37.1.1	-	
+summarize	summarized	plain		ppdb:asserts;verbnet:transfer_mesg-37.1.1	commits/5.8	
+summarize	summarizes	plain		ppdb:asserts;verbnet:transfer_mesg-37.1.1	commits/5.8	
+talk	talked	that-only	also another VerbNet class	framenet:Statement;verbnet:lecture-37.11-1;verbnet:talk-37.5	-	lure-59.3
+talk	talks	noun-guarded	noun form (Wiktionary)	framenet:Statement;verbnet:lecture-37.11-1;verbnet:talk-37.5	-	lure-59.3
+teach		excluded	no that-clause	dataverse:report_verbs;verbnet:transfer_mesg-37.1.1-1-1	-	
+tell	tells	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;framenet:Statement;framenet:Telling;ppdb:said;verbnet:transfer_mesg-37.1.1-1-1	-	see-30.1
+tell	told	that-only	also another VerbNet class	dataverse:report_verbs;framenet:Statement;framenet:Telling;ppdb:said;verbnet:transfer_mesg-37.1.1-1-1	-	see-30.1
+tell (on)		excluded	multiword	framenet:Reporting	-	
+testify	testified	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;dataverse:report_verbs;ppdb:asserted;ppdb:asserts;ppdb:declares;ppdb:said;ppdb:says;verbnet:lecture-37.11-1	commits/6.3	
+testify	testifies	known	already in speech_patterns.SPEECH_BASE	dataverse:assertives_hooper1975;dataverse:report_verbs;ppdb:asserted;ppdb:asserts;ppdb:declares;ppdb:said;ppdb:says;verbnet:lecture-37.11-1	commits/6.3	
+theorize	theorized	plain		dataverse:assertives_hooper1975;verbnet:lecture-37.11-1	neither/6.8	
+theorize	theorizes	plain		dataverse:assertives_hooper1975;verbnet:lecture-37.11-1	neither/6.8	
+thunder	thundered	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2,weather-57
+thunder	thunders	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2,weather-57
+tisk		excluded	not a verb (Wiktionary)	verbnet:manner_speaking-37.3	-	
+tout		excluded	no that-clause	framenet:Judgment_communication	-	
+trill	trilled	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+trill	trills	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+trumpet	trumpeted	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+trumpet	trumpets	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+twang	twanged	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	sound_emission-43.2
+twang	twangs	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	sound_emission-43.2
+twitter	twittered	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38
+twitter	twitters	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38
+update	updated	plain		verbnet:tell-37.2	commits/5.67	
+update	updates	noun-guarded	noun form (Wiktionary)	verbnet:tell-37.2	commits/5.67	
+utter	uttered	plain		verbnet:say-37.7-1	commits/5.4	
+utter	utters	noun-guarded	noun form (Wiktionary)	verbnet:say-37.7-1	commits/5.4	
+venture	ventured	that-only	also another VerbNet class	framenet:Statement;verbnet:say-37.7-1	-	risk-94
+venture	ventures	noun-guarded	noun form (Wiktionary)	framenet:Statement;verbnet:say-37.7-1	-	risk-94
+verify	verified	noun-guarded	noun form (Wiktionary)	dataverse:assertives_hooper1975;verbnet:transfer_mesg-37.1.1	commits/6.8	indicate-78-1-1,patent-101
+verify	verifies	that-only	also another VerbNet class	dataverse:assertives_hooper1975;verbnet:transfer_mesg-37.1.1	commits/6.8	indicate-78-1-1,patent-101
+vocalize		excluded	no that-clause	verbnet:say-37.7-1	-	performance-26.7
+vociferate	vociferated	plain		verbnet:manner_speaking-37.3	-	
+vociferate	vociferates	plain		verbnet:manner_speaking-37.3	-	
+voice	voiced	plain		dataverse:report_verbs;verbnet:say-37.7-1	commits/5.8	
+voice	voices	noun-guarded	noun form (Wiktionary)	dataverse:report_verbs;verbnet:say-37.7-1	commits/5.8	
+volunteer	volunteered	that-only	also another VerbNet class	verbnet:say-37.7-1-1	neither/4.0	captain-29.8,volunteer-95.4-1
+volunteer	volunteers	noun-guarded	noun form (Wiktionary)	verbnet:say-37.7-1-1	neither/4.0	captain-29.8,volunteer-95.4-1
+wail	wailed	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+wail	wails	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38,sound_emission-43.2
+warble	warbled	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38
+warble	warbles	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38
+warn	warned	plain		dataverse:report_verbs;verbnet:advise-37.9-1	commits/5.1	
+warn	warns	plain		dataverse:report_verbs;verbnet:advise-37.9-1	commits/5.1	
+wheeze	wheezed	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38,hiccup-40.1.1,sound_emission-43.2
+wheeze	wheezes	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38,hiccup-40.1.1,sound_emission-43.2
+whimper	whimpered	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	commits/5.5	animal_sounds-38
+whimper	whimpers	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	commits/5.5	animal_sounds-38
+whine	whined	that-only	also another VerbNet class	framenet:Complaining;verbnet:complain-37.8;verbnet:manner_speaking-37.3	commits/5.9	animal_sounds-38,sound_emission-43.2
+whine	whines	noun-guarded	noun form (Wiktionary)	framenet:Complaining;verbnet:complain-37.8;verbnet:manner_speaking-37.3	commits/5.9	animal_sounds-38,sound_emission-43.2
+whinge	whinged	plain		framenet:Complaining	-	
+whinge	whinges	noun-guarded	noun form (Wiktionary)	framenet:Complaining	-	
+whisper	whispered	that-only	also another VerbNet class	framenet:Communication_manner;verbnet:manner_speaking-37.3	commits/6.1	sound_emission-43.2
+whisper	whispers	noun-guarded	noun form (Wiktionary)	framenet:Communication_manner;verbnet:manner_speaking-37.3	commits/6.1	sound_emission-43.2
+whistle	whistled	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38,nonverbal_expression-40.2,performance-26.7-1,sound_emission-43.2
+whistle	whistles	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38,nonverbal_expression-40.2,performance-26.7-1,sound_emission-43.2
+whoop	whooped	plain		verbnet:manner_speaking-37.3	-	
+whoop	whoops	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	
+witter	wittered	plain		verbnet:manner_speaking-37.3	-	
+witter	witters	plain		verbnet:manner_speaking-37.3	-	
+write	writes	noun-guarded	noun form (Wiktionary)	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;verbnet:lecture-37.11-1;verbnet:say-37.7-1;verbnet:transfer_mesg-37.1.1-1-1	commits/6.0	create-26.4-1,scribble-25.2-1
+write	wrote	that-only	also another VerbNet class	dataverse:assertives_hooper1975;dataverse:report_verbs;framenet:Statement;ppdb:asserted;ppdb:asserts;verbnet:lecture-37.11-1;verbnet:say-37.7-1;verbnet:transfer_mesg-37.1.1-1-1	commits/6.0	create-26.4-1,scribble-25.2-1
+write in		excluded	multiword	verbnet:transfer_mesg-37.1.1	-	
+yak		excluded	no that-clause	verbnet:chit_chat-37.6	-	
+yammer	yammered	plain		verbnet:manner_speaking-37.3	-	
+yammer	yammers	plain		verbnet:manner_speaking-37.3	-	
+yap	yapped	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38
+yap	yaps	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38
+yell	yelled	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	commits/6.0	animal_sounds-38
+yell	yells	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	commits/6.0	animal_sounds-38
+yelp	yelped	that-only	also another VerbNet class	verbnet:manner_speaking-37.3	-	animal_sounds-38
+yelp	yelps	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	animal_sounds-38
+yodel	yodeled	plain		verbnet:manner_speaking-37.3	-	
+yodel	yodels	noun-guarded	noun form (Wiktionary)	verbnet:manner_speaking-37.3	-	

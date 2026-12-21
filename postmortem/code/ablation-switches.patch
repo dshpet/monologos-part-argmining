@@ -1,0 +1,177 @@
+SPDX-License-Identifier: Apache-2.0
+The PART_ABL ablation switches and the whole-run tagger cache, against the release code (README.md, "The system").
+
+diff --git a/src/monologos/people.py b/src/monologos/people.py
+index 6f0b40f..367f0b4 100644
+--- a/src/monologos/people.py
++++ b/src/monologos/people.py
+@@ -548,7 +548,12 @@ def non_person(line: str, a: int, b: int, text: str, pool: frozenset[str] | set[
+     ):
+         return True  # "Investigator notes indicate that Emory arrived ...": a noun compound, no person
+     w = text.lower().translate(LOOKALIKE)  # "THHAT", "Taht", "SAУS": a garbled sentence word; "Says" written as
+-    if len(w) >= 4 and any(_ed1(w, f) for f in GARBLED_OF) and not (text.lower() in GARBLED_OF and w == text.lower()):
++    if (
++        "nogarble" not in rules_reader.ABL
++        and len(w) >= 4
++        and any(_ed1(w, f) for f in GARBLED_OF)
++        and not (text.lower() in GARBLED_OF and w == text.lower())
++    ):
+         # a dictionary word in a person's slot ("Witness Claim says", "that Claim is a fraudster": one edit from
+         # "claims") is a word-like name, not garble
+         return not (
+diff --git a/src/monologos/pipeline.py b/src/monologos/pipeline.py
+index efb5ded..a7d1562 100644
+--- a/src/monologos/pipeline.py
++++ b/src/monologos/pipeline.py
+@@ -406,7 +406,7 @@ def prepare(prompt: str, witnesses=None) -> str:
+                     and not re.search(r"[.!?:\"”]$", joined[-1])
+                     and not re.search(rf"\b(?:{rules_reader.SPEECH}|{TESTIFY})\b", re.split(r";\s", s)[0], re.I)
+                 )  # a speech verb in its first clause only ("lives in Leeds; Witness S says ...")
+-                or (DANGLING.search(joined[-1]) and not whole)
++                or (DANGLING.search(joined[-1]) and not whole and "nojoin" not in rules_reader.ABL)
+             )
+         )
+         historical = not new_src and (bare or said or open_end or wrap or tail)
+@@ -511,6 +511,8 @@ def item_continues(prev: str, body: str) -> bool:
+ 
+ def dangle_join(ln: str, continuation: str = "") -> bool:
+     """A mandatory determiner needs a noun; ambiguous pronouns need continuation evidence."""
++    if "nojoin" in rules_reader.ABL:
++        return False
+     end = re.search(
+         r"(?i)\b(the|a|an|his|her|their|my|your|our|its|each|every|this|that|these|those|some|any|all|both)$", ln
+     )
+@@ -620,7 +622,7 @@ def parse(prompt: str, multi: bool | None = None, witnesses=None) -> rules_reade
+             if attack:
+                 head = head2
+         if attack:
+-            p.attack = attack
++            p.attack = rules_reader.rule_list(head, attack)
+         p.rule = head
+     heads = [i for i, ln in enumerate(rows) if re.search(rf"{HEAD_WORDS}\s*:\s*$", ln, re.I)]
+     if heads:  # a roster line above a testimony heading ("### Testimony") is still the puzzle's roster
+@@ -636,7 +638,7 @@ def parse(prompt: str, multi: bool | None = None, witnesses=None) -> rules_reade
+             ):
+                 attack = rm.group(1).strip() if rm else rules_reader.rule_attack(rl)
+                 if attack:
+-                    p.attack, p.rule = attack, rl
++                    p.attack, p.rule = rules_reader.rule_list(rl, attack), rl
+                     del p.lines[k]
+                     break
+     split = []
+@@ -826,12 +828,15 @@ class Scorer:
+     def __init__(self, path: str, device: str):
+         # Scores are memoized within an item only (no disk cache: a whole-run cache can itself exhaust memory before
+         # item admission); the item guard isolates consecutive items.
+-        self.t = pairs.Cached(pairs.TaggerScorer(path, device))
++        # PART_TAGGER_CACHE=DIR (post-deadline ablation runs only): one memo across items and runs, on disk
++        disk = os.environ.get("PART_TAGGER_CACHE")
++        self.t = pairs.Cached(pairs.TaggerScorer(path, device), pairs.cache_path(disk, path, device) if disk else None)
++        self.whole_run = bool(disk)
+ 
+     def begin_item(self) -> None:
+         """Keep only one item's pair distributions and admission accounting in memory."""
+         memo = getattr(self.t, "memo", None)
+-        if memo is not None:
++        if memo is not None and not getattr(self, "whole_run", False):
+             memo.clear()
+         self._admitted = set()
+         self._cost = [0, 0]
+@@ -1518,6 +1523,11 @@ def build_people(
+     pairs = rules_reader.name_pairs(p.lines, witnesses or [])
+     keep = rules_reader.claim_keep(p.claim, p.lines, pairs)
+     keep |= rules_reader.group_nouns_said("\n".join(p.lines + [p.rule or ""])) - set(witnesses or [])
++    if (
++        "rulewords" in rules_reader.ABL and p.attack
++    ):  # the rule phrase's capitalised words and runs ("a Baron Munchausen")
++        caps = re.findall(r"[A-Z][\w'’-]*(?:\s+[A-Z][\w'’-]*)*", p.attack)
++        keep |= frozenset(caps + [w for c in caps for w in c.split()]) - set(witnesses or [])
+     rosters, lines = [], []
+     if witnesses:  # the item's own list of all witnesses, read as a roster
+         rosters.append([w for w in witnesses if isinstance(w, str) and w.strip()])
+@@ -1586,6 +1596,8 @@ def rules_pair(text: str, pms: list, P: str) -> tuple[str | None, str] | None:
+     question, a denial, hearsay). Lines with a stray single capital letter are left alone: it would read as a slot."""
+     if not P or not pms:
+         return None
++    if len(qs := rules_reader.rule_phrases(P)) > 1:  # PART_ABL=rulelist: any listed phrase
++        return next((r for q in qs if (r := rules_pair(text, pms, q))), None)
+     order = list(dict.fromkeys(n for _, _, n in pms))
+     if len(order) > 26:
+         return None
+@@ -1729,7 +1741,10 @@ def polarity_guard(text: str, pair: dict, P: str, labs: set, thr: float, add: bo
+     another attack word or a negated virtue stays with the scorer."""
+     out = dict(pair)
+     for (a, t), d in pair.items():
++        qs = rules_reader.rule_phrases(P)
+         lab = polarity.reading(text, t, P)
++        if len(qs) > 1 and any(polarity.reading(text, t, q) == "PRED" for q in qs):  # PART_ABL=rulelist
++            lab = "PRED"
+         if lab is None or (lab in labs and (lab != "PRED" or not add)):
+             continue
+         if (sum(v for k, v in d.items() if k in labs) > thr) != (lab in labs):
+@@ -2202,6 +2217,10 @@ def read(
+     raw = prompt
+     prompt = normalize.fold(prompt)  # invisible characters, quotation styles, marks, joins, abnormal case
+     prompt = soften_caps(prompt)
++    if "slotnames" in rules_reader.ABL:  # the word in the template's speaker slot is a name, whatever its word class
++        slot = re.findall(r"(?m)^[^\S\n]*[Ww]itness[^\S\n]+(\S+?)[^\S\n]+(?:says|said|stated)\b", prompt)
++        slot += re.findall(r"(?m),[^\S\n]*says[^\S\n]+witness[^\S\n]+(\S+?)\.?[^\S\n]*$", prompt)
++        witnesses = list(dict.fromkeys([*(witnesses or []), *slot])) or None
+     p = parse(prompt, multi, witnesses)
+     labs = generator.RUN_POLICIES[policy]
+     ppl, lines, ments, refs, extra, keep = build_people(p, coref, mav, fuzzy, witnesses)
+diff --git a/src/monologos/rules_reader.py b/src/monologos/rules_reader.py
+index 7e6d5bd..d4b8ffa 100644
+--- a/src/monologos/rules_reader.py
++++ b/src/monologos/rules_reader.py
+@@ -1431,7 +1431,7 @@ def parse(prompt: str, multi: bool | None = None, frames: bool = False) -> Puzzl
+         " ".join(head.split()),
+         re.I,
+     )
+-    attack = rm.group(1).strip() if rm else None
++    attack = rule_list(head, rm.group(1).strip()) if rm else None
+     if attack is None and LIT_VARIANTS:  # a verbal rule ("that they lie through their teeth")
+         vm = RULE_VERBAL.search(" ".join(head.split()))
+         attack = vm.group("vp").strip() if vm else None
+@@ -1762,6 +1762,41 @@ def group_attack(template: str, attack: str | None, policy: str) -> tuple[str, l
+ 
+ 
+ LIT_VARIANTS = os.environ.get("PART_LIT_VARIANTS", "1") != "0"  # rule-phrase variants (switch: PART_LIT_VARIANTS=0)
++# Post-deadline ablation, built with knowledge of the test and never part of a submitted run: PART_ABL is a comma list
++# of readings to change, empty by default (every reading as submitted). rulelist: the rule's whole comma list of phrases
++# is its phrase; nojoin: no line joined for ending on a determiner; nogarble: no name dropped as a one-edit slip of a
++# sentence word; slotnames: the word in a "Witness W says" or ", says witness W" slot is a name; rulewords: the rule
++# phrase's capitalised words are no names. "all" is all five.
++ABL_ALL = frozenset({"rulelist", "nojoin", "nogarble", "slotnames", "rulewords"})
++ABL = frozenset(x.strip() for x in os.environ.get("PART_ABL", "").split(",") if x.strip())
++ABL = ABL_ALL if "all" in ABL else ABL
++if ABL - ABL_ALL:
++    raise SystemExit(f"PART_ABL: unknown {sorted(ABL - ABL_ALL)}; known: {sorted(ABL_ALL)} or all")
++
++
++def rule_list(text: str | None, attack: str | None) -> str | None:
++    """PART_ABL=rulelist: the rule's phrase with the comma list after it ("a faker, not believable" -> "a faker or not
++    believable"); the phrase as captured otherwise."""
++    if "rulelist" not in ABL or not attack or not text:
++        return attack
++    flat = " ".join(text.split())
++    i = flat.find(attack)
++    if i < 0:
++        return attack
++    m = re.match(r"((?:\s*,\s*[^,.;]{1,60}?)+)(?=\.\s|\.$|;|$)", flat[i + len(attack) :])
++    if not m:
++        return attack
++    items = [attack] + [re.sub(r"^(?:or|and)\s+", "", x.strip()) for x in m.group(1).split(",") if x.strip()]
++    return ", ".join(items[:-1]) + " or " + items[-1]
++
++
++def rule_phrases(P: str) -> list[str]:
++    """PART_ABL=rulelist: each phrase of a listed rule phrase; [P] otherwise."""
++    if "rulelist" not in ABL or not P:
++        return [P]
++    return [x for x in re.split(r",\s*|\s+or\s+", P) if x.strip()] or [P]
++
++
+ RULE_ASIDE = re.compile(
+     r"(?i),\s*(?:in fact|indeed|really|actually|in truth|truly|clearly|of course|in reality|"
+     r"in other words|that is|after all|for that matter)\s*,\s*"

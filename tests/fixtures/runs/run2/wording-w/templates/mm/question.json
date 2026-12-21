@@ -1,0 +1,70 @@
+[
+{
+"text": "Final question: is {X} believable?",
+"kind": "binary"
+},
+{
+"text": "Final question: should we accept {X} as true?",
+"kind": "binary"
+},
+{
+"text": "Final question: can {X} be trusted?",
+"kind": "binary"
+},
+{
+"text": "Final question: is {X} trustworthy?",
+"kind": "binary"
+},
+{
+"text": "Final question: do we have grounds to believe {X}?",
+"kind": "binary"
+},
+{
+"text": "Final question: should {X} be believed?",
+"kind": "binary"
+},
+{
+"text": "Final question: is {X} reliable?",
+"kind": "binary"
+},
+{
+"text": "Final question: can {X} be accepted as true?",
+"kind": "binary"
+},
+{
+"text": "Final question: is {X} to be believed?",
+"kind": "binary"
+},
+{
+"text": "Final question: ought we to believe {X}?",
+"kind": "binary"
+},
+{
+"text": "Final question: which witnesses should we trust?",
+"kind": "multi"
+},
+{
+"text": "Final question: which witnesses are trustworthy?",
+"kind": "multi"
+},
+{
+"text": "Final question: which witnesses' testimony can be accepted?",
+"kind": "multi"
+},
+{
+"text": "Final question: which witnesses are believable?",
+"kind": "multi"
+},
+{
+"text": "Final question: which witnesses should be believed?",
+"kind": "multi"
+},
+{
+"text": "Final question: which witnesses are to be trusted?",
+"kind": "multi"
+},
+{
+"text": "Final question: which witnesses may be believed?",
+"kind": "multi"
+}
+]

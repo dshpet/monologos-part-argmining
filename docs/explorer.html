@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ladder puzzles as Monologos read them: the text, the attack graph it extracted, the solver's rounds and its answer next to the gold.">
+<title>Explorer · Monologos</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:,">
+<style>
+:root { --page: 72rem; }
+.ex { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 1rem; align-items: start; }
+@media (max-width: 860px) { .ex { grid-template-columns: 1fr; } }
+.ex pre { max-height: 34rem; overflow: auto; }
+#g { width: 100%; height: auto; max-height: 34rem; }
+.names span { display: inline-block; margin: .1rem .25rem .1rem 0; font-size: .85rem; }
+.miss { text-decoration: underline wavy var(--attack); }
+</style>
+</head>
+<body>
+<nav><b>Monologos</b><a href="index.html">How it works</a><a href="problem-space.html">Problem space</a><a href="explorer.html" aria-current="page">Explorer</a><a href="https://github.com/dshpet/monologos-part-argmining">Code</a></nav>
+<main>
+<header style="display:grid;gap:.6rem">
+<span class="eyebrow">Ladder puzzles and the system's output</span>
+<h1>Puzzle explorer</h1>
+<p class="lede">Ladder puzzles as Monologos read them: the text, the attack graph it extracted, the solver's rounds,
+and its answer next to the gold (correct) one. Some are chosen among its errors, so you can see where reading fails.</p>
+</header>
+
+<div class="row">
+<label>Level <select id="lv"></select></label>
+<label>Puzzle <select id="pz"></select></label>
+<label><input type="checkbox" id="showgold"> gold graph</label>
+<button id="prev" disabled>Back</button><button id="next" disabled>Next round</button><span id="rnd" class="note" aria-live="polite"></span>
+</div>
+
+<div class="ex">
+<div class="card"><pre class="puzzle" id="text"></pre></div>
+<div class="card" style="display:grid;gap:.6rem">
+<svg id="g" role="img" aria-label="Attack graph read from the puzzle"></svg>
+<div id="ans"></div>
+</div>
+</div>
+<p class="note" id="foot"></p>
+</main>
+<footer>Graphs are drawn attackers above targets. Green: believed; red dashed: defeated; grey: undecided.
+Data: <code>scripts/site/build_data.py</code>.</footer>
+
+<script type="module">
+import { groundedRounds, drawGraph } from "./assets/graph.js";
+let data = [];
+try { data = await (await fetch("data/explorer.json")).json(); }
+catch { document.querySelector("main").insertAdjacentHTML("afterbegin", '<p class="note">The explorer data (data/explorer.json) could not be loaded; serve docs/ over HTTP, for example <code>python -m http.server -d docs</code>.</p>'); }
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const levels = [...new Set(data.map((d) => d.level))];
+$("lv").innerHTML = levels.map((l) => `<option>${esc(l)}</option>`).join("");
+let cur = null, rounds = [], k = 0;
+
+function fillPuzzles() {
+  const items = data.filter((d) => d.level === $("lv").value);
+  $("pz").innerHTML = items.map((d, i) => `<option value="${data.indexOf(d)}">${d.right ? "✓" : "✗"} ${esc(d.id)}</option>`).join("");
+  pick();
+}
+function graphOf(d) {
+  const gold = $("showgold").checked;
+  const attacks = gold ? d.gold_attacks : d.read.attacks;
+  const nodes = [...new Set([...(gold ? d.gold_speakers : d.read.speakers), ...attacks.flat()])];
+  return { nodes, attacks };
+}
+function pick() {
+  cur = data[+$("pz").value];
+  $("text").textContent = cur.prompt;
+  const { nodes, attacks } = graphOf(cur);
+  rounds = groundedRounds(nodes, attacks);
+  k = rounds.length;
+  draw();
+}
+function draw() {
+  const { nodes, attacks } = graphOf(cur);
+  $("g").dataset.label = $("showgold").checked ? "Gold attack graph" : "Attack graph read from the puzzle";
+  drawGraph($("g"), nodes, attacks, k ? rounds[k - 1].state : new Map(), { minWidth: 420 });
+  $("rnd").textContent = `round ${k} / ${rounds.length}`;
+  $("prev").disabled = k === 0; $("next").disabled = k === rounds.length;
+  const gold = new Set(cur.gold.map((x) => x.toLowerCase())), pred = new Set(cur.pred.map((x) => x.toLowerCase()));
+  const chip = (x, bad) => `<span class="${bad ? "miss" : ""}">${esc(x)}</span>`;
+  $("ans").innerHTML =
+    `<p><b>Monologos</b> <span class="${cur.right ? "yes" : "bad"}">${cur.right ? "exactly right" : "differs from gold"}</span></p>` +
+    `<p class="names">${cur.pred.map((x) => chip(x, !gold.has(x.toLowerCase()))).join("") || "<i>nobody</i>"}</p>` +
+    `<p><b>Gold</b></p><p class="names">${cur.gold.map((x) => chip(x, !pred.has(x.toLowerCase()))).join("") || "<i>nobody</i>"}</p>`;
+  $("foot").textContent = `${cur.id} · level ${cur.level} · wording by ${cur.family}` +
+    (cur.source === "gate" ? " · answered by the certified exact router" : "") +
+    ($("showgold").checked ? " · showing the gold attack graph" : " · showing the graph Monologos read");
+}
+$("lv").onchange = fillPuzzles; $("pz").onchange = pick; $("showgold").onchange = pick;
+$("next").onclick = () => { if (cur) { k++; draw(); } }; $("prev").onclick = () => { if (cur) { k--; draw(); } };
+if (data.length) fillPuzzles();
+</script>
+</body>
+</html>

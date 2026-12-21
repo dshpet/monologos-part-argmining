@@ -1,0 +1,30 @@
+[
+  {
+    "set": "r3b-qwen36-L3",
+    "source": "runs/taggers2/r5/eval/r3b-qwen36-L3.jsonl",
+    "id": "g3-qwen36-L3-530-213",
+    "statement_index": 119,
+    "statement_sha256": "72f4949fb00e3f2c764e22c5070e4b9eb6e4e41438e572e4655032f05057fdea"
+  },
+  {
+    "set": "r5-qwen36-L1",
+    "source": "runs/taggers2/r5/eval/r5-qwen36-L1.jsonl",
+    "id": "g3-qwen36-L1-54030-234",
+    "statement_index": 41,
+    "statement_sha256": "59604704cc4e3fa9b4a79edda8f95ea100f1792e61c03020eb237974dc4192dd"
+  },
+  {
+    "set": "r5-qwen36-L3",
+    "source": "runs/taggers2/r5/eval/r5-qwen36-L3.jsonl",
+    "id": "g3-qwen36-L3-54030-49",
+    "statement_index": 78,
+    "statement_sha256": "64d767d1cb4aec992c9bd031d3361b527cdac081ec7d7ff2c158e2930aa6165a"
+  },
+  {
+    "set": "r5-qwen36-L3",
+    "source": "runs/taggers2/r5/eval/r5-qwen36-L3.jsonl",
+    "id": "g3-qwen36-L3-54030-160",
+    "statement_index": 18,
+    "statement_sha256": "0b5e228fd3b9ab558a14b23142213854e66c14c0d6e7a7712e82df03baf89958"
+  }
+]

@@ -1,0 +1,314 @@
+[
+{
+"text": "Witness {A} states that {B} is not {P}",
+"kind": "neg"
+},
+{
+"text": "Witness {A} claims {B} seems {P}",
+"kind": "hedge"
+},
+{
+"text": "Witness {A} says {B} might be {P}",
+"kind": "modal"
+},
+{
+"text": "Witness {A} writes if {B} is {P}",
+"kind": "question"
+},
+{
+"text": "Defendant {A} claims {B} appears {P}",
+"kind": "hedge"
+},
+{
+"text": "Defendant {A} says {B} could be {P}",
+"kind": "modal"
+},
+{
+"text": "Defendant {A} notes rumors say {B} {P}",
+"kind": "hearsay"
+},
+{
+"text": "Defendant {A} writes whether {B} is {P}",
+"kind": "question"
+},
+{
+"text": "Defendant {A} swears if {B} proves {P}",
+"kind": "cond"
+},
+{
+"text": "Plaintiff {A} states {B} never {P}",
+"kind": "neg"
+},
+{
+"text": "Plaintiff {A} says {B} may be {P}",
+"kind": "modal"
+},
+{
+"text": "Plaintiff {A} swears unless {B} is {P}",
+"kind": "cond"
+},
+{
+"text": "Judge {A} states {B} is no {P}",
+"kind": "neg"
+},
+{
+"text": "Clerk {A} states {B} not being {P}",
+"kind": "neg"
+},
+{
+"text": "Clerk {A} notes gossip says {B} {P}",
+"kind": "hearsay"
+},
+{
+"text": "Agent {A} says {B} would be {P}",
+"kind": "modal"
+},
+{
+"text": "Officer {A} states {B} without {P}",
+"kind": "neg"
+},
+{
+"text": "Lawyer {A} swears if {B} seems {P}",
+"kind": "cond"
+},
+{
+"text": "Juror {A} says {B} might seem {P}",
+"kind": "modal"
+},
+{
+"text": "Sheriff {A} says {B} could seem {P}",
+"kind": "modal"
+},
+{
+"text": "Deputy {A} says {B} may seem {P}",
+"kind": "modal"
+},
+{
+"text": "Marshal {A} says {B} will seem {P}",
+"kind": "modal"
+},
+{
+"text": "Deponent {A} claims {B} seems {P}",
+"kind": "hedge"
+},
+{
+"text": "Witness {A} suggests {B} might be {P}",
+"kind": "modal"
+},
+{
+"text": "Record shows {A} heard {B} is {P}",
+"kind": "hearsay"
+},
+{
+"text": "Under oath {A}, if {B} were {P}",
+"kind": "cond"
+},
+{
+"text": "On {B}, {A} withdrew claim {B} is {P}",
+"kind": "retract"
+},
+{
+"text": "Via {A}, {B} appears somewhat {P}",
+"kind": "hedge"
+},
+{
+"text": "From {A}, {B} could be {P}",
+"kind": "modal"
+},
+{
+"text": "If {B} is {P}, asks {A}",
+"kind": "question"
+},
+{
+"text": "Whether {B} is {P}, {A} doubts",
+"kind": "object"
+},
+{
+"text": "Because {A} stated {B} not {P}",
+"kind": "neg"
+},
+{
+"text": "Unless {B} proves {P}, {A} waits",
+"kind": "hedge"
+},
+{
+"text": "Although {A} alleges {B} may be {P}",
+"kind": "modal"
+},
+{
+"text": "Seeing {A} wrote, if {B} is {P}",
+"kind": "cond"
+},
+{
+"text": "Checking {A} records, {B} is not {P}",
+"kind": "neg"
+},
+{
+"text": "Verifying {A} claims, {B} seems {P}",
+"kind": "hedge"
+},
+{
+"text": "Confirming {A} words, {B} might be {P}",
+"kind": "modal"
+},
+{
+"text": "Accepting {A} terms, if {B} is {P}",
+"kind": "cond"
+},
+{
+"text": "Considering {B} status, {A} withdrew {P}",
+"kind": "retract"
+},
+{
+"text": "Near {B} residence, {A} heard {P}",
+"kind": "hearsay"
+},
+{
+"text": "Above {B} paygrade, {A} retracted {P}",
+"kind": "retract"
+},
+{
+"text": "After {A} left, {B} might be {P}",
+"kind": "modal"
+},
+{
+"text": "Whilst {A} waited, if {B} is {P}",
+"kind": "cond"
+},
+{
+"text": "Towards {B} goal, {A} withdrew {P}",
+"kind": "retract"
+},
+{
+"text": "Upon {A} request, {B} appears {P}",
+"kind": "hedge"
+},
+{
+"text": "Over {A} objection, {B} could be {P}",
+"kind": "modal"
+},
+{
+"text": "Without {A} knowledge, if {B} is {P}",
+"kind": "cond"
+},
+{
+"text": "In {A} opinion, {B} is not {P}",
+"kind": "neg"
+},
+{
+"text": "At {A} urging, {B} seems {P}",
+"kind": "hedge"
+},
+{
+"text": "On {A} behalf, {B} might be {P}",
+"kind": "modal"
+},
+{
+"text": "If {A} recalls, if {B} is {P}",
+"kind": "cond"
+},
+{
+"text": "How {A} knew, {B} is not {P}",
+"kind": "neg"
+},
+{
+"text": "Can {A} confirm, {B} appears {P}",
+"kind": "hedge"
+},
+{
+"text": "Did {A} state, {B} could be {P}",
+"kind": "modal"
+},
+{
+"text": "May {A} suggest, is {B} {P}",
+"kind": "question"
+},
+{
+"text": "Must {A} declare, if {B} is {P}",
+"kind": "cond"
+},
+{
+"text": "Have {A} documents, {B} is not {P}",
+"kind": "neg"
+},
+{
+"text": "Has {A} verified, {B} seems {P}",
+"kind": "hedge"
+},
+{
+"text": "Had {A} witnessed, {B} might be {P}",
+"kind": "modal"
+},
+{
+"text": "Been {A} asked, is {B} {P}",
+"kind": "question"
+},
+{
+"text": "Having {A} stated, if {B} is {P}",
+"kind": "cond"
+},
+{
+"text": "Was {A} present, {B} is not {P}",
+"kind": "neg"
+},
+{
+"text": "Were {A} questions, {B} appears {P}",
+"kind": "hedge"
+},
+{
+"text": "Are {A} claims, {B} could be {P}",
+"kind": "modal"
+},
+{
+"text": "Not {A} stating, if {B} is {P}",
+"kind": "cond"
+},
+{
+"text": "Yet {A} insists, {B} is not {P}",
+"kind": "neg"
+},
+{
+"text": "Now {A} testifies, {B} seems {P}",
+"kind": "hedge"
+},
+{
+"text": "Then {A} spoke, {B} might be {P}",
+"kind": "modal"
+},
+{
+"text": "Thus {A} concludes, if {B} is {P}",
+"kind": "cond"
+},
+{
+"text": "First {A} declared, {B} is not {P}",
+"kind": "neg"
+},
+{
+"text": "Next {A} explained, {B} appears {P}",
+"kind": "hedge"
+},
+{
+"text": "Finally {A} swore, {B} could be {P}",
+"kind": "modal"
+},
+{
+"text": "Subsequently {A} wrote, if {B} is {P}",
+"kind": "cond"
+},
+{
+"text": "Obviously {A} knows, {B} is not {P}",
+"kind": "neg"
+},
+{
+"text": "Possibly {A} heard, {B} seems {P}",
+"kind": "hedge"
+},
+{
+"text": "Probably {A} saw, {B} might be {P}",
+"kind": "modal"
+},
+{
+"text": "Certainly {A} said, if {B} is {P}",
+"kind": "cond"
+}
+]

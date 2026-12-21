@@ -1,0 +1,570 @@
+[
+{
+"text": "Under oath, {A} states that {B} is not {P}.",
+"kind": "neg"
+},
+{
+"text": "No affidavit by {A} asserts that {B} is {P}.",
+"kind": "neg"
+},
+{
+"text": "On the record, {A} answers that {B} is not {P}.",
+"kind": "neg"
+},
+{
+"text": "The court minutes note that {A} never called {B} {P}.",
+"kind": "neg"
+},
+{
+"text": "By sworn correction, {A} specifies that {B} is not {P}.",
+"kind": "neg"
+},
+{
+"text": "For the avoidance of doubt, {A} testifies that {B} is not {P}.",
+"kind": "neg"
+},
+{
+"text": "The exhibit contains {A}'s explicit statement that {B} is not {P}.",
+"kind": "neg"
+},
+{
+"text": "Contrary to the index notation, {A} states under oath that {B} is not {P}.",
+"kind": "neg"
+},
+{
+"text": "According to the minutes, {A} would not go beyond saying that {B} looked {P}.",
+"kind": "hedge"
+},
+{
+"text": "The deposition summary portrays {A} as uncertain whether {B} is {P}.",
+"kind": "hedge"
+},
+{
+"text": "Without adopting the description, {A} writes that {B} seemed {P} at the time.",
+"kind": "hedge"
+},
+{
+"text": "The witness statement has {A} calling {B} apparently {P}, with no firmer finding.",
+"kind": "hedge"
+},
+{
+"text": "The sworn submission by {A} concedes only that {B} might be {P}.",
+"kind": "modal"
+},
+{
+"text": "In a provisional affidavit, {A} states that {B} may be {P}.",
+"kind": "modal"
+},
+{
+"text": "The deposition allows that {B} could be {P}, but {A} offers no conclusion.",
+"kind": "modal"
+},
+{
+"text": "According to {A}'s declaration, {B} might conceivably be {P}.",
+"kind": "modal"
+},
+{
+"text": "The minutes record {A}'s concession that {B} may possibly be {P}.",
+"kind": "modal"
+},
+{
+"text": "A sealed statement from {A} says that {B} could conceivably be {P}.",
+"kind": "modal"
+},
+{
+"text": "Perhaps {B} is {P}, writes {A} in a sworn note expressly framed as speculation.",
+"kind": "modal"
+},
+{
+"text": "The conditional-sounding deposition has {A} saying that {B} might be {P}.",
+"kind": "modal"
+},
+{
+"text": "In a speculative addendum, {A} allows that {B} may be {P}.",
+"kind": "modal"
+},
+{
+"text": "The court filing quotes {A} as saying that {B} could be {P}, without adopting that possibility.",
+"kind": "modal"
+},
+{
+"text": "No firmer conclusion than ‘{B} might be {P}’ appears in {A}'s sworn memorandum.",
+"kind": "modal"
+},
+{
+"text": "On the face of the record, {A} says only that {B} may be {P}.",
+"kind": "modal"
+},
+{
+"text": "The affidavit's final paragraph has {A} speculating that {B} could be {P}.",
+"kind": "modal"
+},
+{
+"text": "By way of possibility rather than assertion, {A} writes that {B} might be {P}.",
+"kind": "modal"
+},
+{
+"text": "The recorded answer from {A} is that {B} may well be {P}, though no finding is made.",
+"kind": "modal"
+},
+{
+"text": "The affidavit attributes to an unidentified deponent, not {A}, the assertion that {B} is {P}.",
+"kind": "hearsay"
+},
+{
+"text": "A sworn transmittal from {A} encloses another person's statement that {B} is {P}, without endorsement.",
+"kind": "hearsay"
+},
+{
+"text": "During the deposition, {A} asks whether {B} is {P}.",
+"kind": "question"
+},
+{
+"text": "The court record frames {A}'s inquiry as whether {B} is {P}.",
+"kind": "question"
+},
+{
+"text": "A sworn questionnaire records {A}'s question whether {B} is {P}.",
+"kind": "question"
+},
+{
+"text": "The transcript preserves {A}'s question whether {B} is {P}.",
+"kind": "question"
+},
+{
+"text": "Under cross-examination, {A} is asked whether {B} might be {P}.",
+"kind": "question"
+},
+{
+"text": "The minutes formulate, without answering, {A}'s query whether {B} is {P}.",
+"kind": "question"
+},
+{
+"text": "Before the notary, {A} requests a ruling on whether {B} should be called {P}.",
+"kind": "question"
+},
+{
+"text": "The deposition poses {A}'s unresolved question of whether {B} is {P}.",
+"kind": "question"
+},
+{
+"text": "In the written interrogatory, {A} asks the registrar to determine whether {B} is {P}.",
+"kind": "question"
+},
+{
+"text": "A marginal note by {A} queries whether {B} should be described as {P}.",
+"kind": "question"
+},
+{
+"text": "The affidavit ends with {A} asking whether anyone established that {B} is {P}.",
+"kind": "question"
+},
+{
+"text": "For determination by the court, {A} frames whether {B} is {P} as an open question.",
+"kind": "question"
+},
+{
+"text": "The sworn inquiry from {A} asks if the evidence supports calling {B} {P}.",
+"kind": "question"
+},
+{
+"text": "Left unanswered in the transcript is {A}'s question whether {B} is {P}.",
+"kind": "question"
+},
+{
+"text": "The clerk's minutes record {A} asking, but not answering, whether {B} is {P}.",
+"kind": "question"
+},
+{
+"text": "In a conditional affidavit, {A} states that {B} would be {P} if the signature were forged.",
+"kind": "cond"
+},
+{
+"text": "The deposition limits {A}'s claim: {B} is {P} only if the timestamp is authentic.",
+"kind": "cond"
+},
+{
+"text": "If the court admits the letter, {A} would describe {B} as {P}.",
+"kind": "cond"
+},
+{
+"text": "The conditional declaration from {A} says that {B} would be {P} only upon proof of notice.",
+"kind": "cond"
+},
+{
+"text": "Only if the seal is genuine does {A}'s affidavit support describing {B} as {P}.",
+"kind": "cond"
+},
+{
+"text": "Under the stated hypothesis, {A} says that {B} would be {P}.",
+"kind": "cond"
+},
+{
+"text": "Provided that jurisdiction is established, {A} will depose that {B} is {P}.",
+"kind": "cond"
+},
+{
+"text": "The proposed testimony by {A} would call {B} {P} if, and only if, the alibi fails.",
+"kind": "cond"
+},
+{
+"text": "The record makes clear that {A} would call {B} {P} only after an adverse inference is drawn.",
+"kind": "cond"
+},
+{
+"text": "The transcript marks as ironic {A}'s remark that {B} is {P}.",
+"kind": "irony"
+},
+{
+"text": "The affidavit quotes {A}'s obviously ironic description of {B} as {P}.",
+"kind": "irony"
+},
+{
+"text": "The deposition flags {A}'s statement that {B} is {P} with the notation ‘sarcastic’.",
+"kind": "irony"
+},
+{
+"text": "A dryly ironic passage has {A} assuring the registrar that {B} is {P}.",
+"kind": "irony"
+},
+{
+"text": "The minutes characterize as sarcastic and nonliteral {A}'s description of {B} as {P}.",
+"kind": "irony"
+},
+{
+"text": "The court reporter's parenthetical identifies {A}'s assertion that {B} is {P} as ironic.",
+"kind": "irony"
+},
+{
+"text": "For purposes of the inventory, {A} calls the storage box {P}, not {B}.",
+"kind": "object"
+},
+{
+"text": "In sworn testimony, {A} identifies {B} but reserves {P} for counsel, who gave no evidence.",
+"kind": "nonwit"
+},
+{
+"text": "Minutes of testimony show {A} mentioning {B} and describing only the observer, who was not sworn, as {P}.",
+"kind": "nonwit"
+},
+{
+"text": "The deposition appendix has {A} naming {B} and applying {P} solely to a party who never testified.",
+"kind": "nonwit"
+},
+{
+"text": "The official minutes assign {P} to an unsworn assistant, not to {B}, in the passage concerning {A}.",
+"kind": "nonwit"
+},
+{
+"text": "The sealed index prepared by {A} places {B} beside the heading {P}-related materials, without describing anyone.",
+"kind": "longer"
+},
+{
+"text": "In a terminological footnote, {A} links {B} to the phrase {P}-ness in the abstract, not as a personal description.",
+"kind": "longer"
+},
+{
+"text": "Within a lexical appendix, {A} places {B} beside the coined term {P}-ism, with no predication.",
+"kind": "longer"
+},
+{
+"text": "The affidavit previously sworn by {A} no longer stands as an assertion that {B} is {P}, having been withdrawn.",
+"kind": "retract"
+},
+{
+"text": "No longer maintained by {A} is the sworn suggestion that {B} was {P}.",
+"kind": "retract"
+},
+{
+"text": "No, {B} is not {P}, {A} insists.",
+"kind": "neg"
+},
+{
+"text": "“{B} is not {P},” {A} states flatly.",
+"kind": "neg"
+},
+{
+"text": "It is not {B} who is {P}, {A} clarifies.",
+"kind": "neg"
+},
+{
+"text": "Without hesitation, {A} says {B} is anything but {P}.",
+"kind": "neg"
+},
+{
+"text": "That {B} might be {P} is a possibility {A} rules out.",
+"kind": "neg"
+},
+{
+"text": "Not {P}, says {A} of {B}, but something else entirely.",
+"kind": "neg"
+},
+{
+"text": "By no means does {A} consider {B} {P}.",
+"kind": "neg"
+},
+{
+"text": "{A} suggests that {B} may be {P}.",
+"kind": "hedge"
+},
+{
+"text": "Perhaps {B} is {P}, {A} ventures.",
+"kind": "hedge"
+},
+{
+"text": "Witness {A} regards {B} as possibly {P}.",
+"kind": "hedge"
+},
+{
+"text": "“{B} seems {P},” {A} says cautiously.",
+"kind": "hedge"
+},
+{
+"text": "The impression {A} offers is that {B} might be {P}.",
+"kind": "hedge"
+},
+{
+"text": "{B} is perhaps {P}, though {A} refuses to commit.",
+"kind": "hedge"
+},
+{
+"text": "It seems to {A} that {B} could be {P}.",
+"kind": "hedge"
+},
+{
+"text": "Reportedly {B} is {P}, but {A} offers no confirmation.",
+"kind": "hedge"
+},
+{
+"text": "With visible hesitation, {A} calls {B} “possibly {P}”.",
+"kind": "hedge"
+},
+{
+"text": "As {A} tentatively puts it, {B} may well be {P}.",
+"kind": "hedge"
+},
+{
+"text": "{A} allows that {B} might be {P}.",
+"kind": "modal"
+},
+{
+"text": "The possibility that {B} could be {P} is acknowledged by {A}.",
+"kind": "modal"
+},
+{
+"text": "Witness {A} concedes that {B} may be {P}.",
+"kind": "modal"
+},
+{
+"text": "“{B} might be {P},” {A} says without deciding.",
+"kind": "modal"
+},
+{
+"text": "{B} may prove {P}, {A} acknowledges.",
+"kind": "modal"
+},
+{
+"text": "{A} does no more than concede that {B} could be {P}.",
+"kind": "modal"
+},
+{
+"text": "The most {A} will grant is that {B} might be {P}.",
+"kind": "modal"
+},
+{
+"text": "For all {A} knows, {B} could be {P}.",
+"kind": "modal"
+},
+{
+"text": "A bare possibility is voiced by {A}: {B} may be {P}.",
+"kind": "modal"
+},
+{
+"text": "According to the clerk, as relayed by {A}, {B} is {P}.",
+"kind": "hearsay"
+},
+{
+"text": "The rumor repeated by {A} has {B} as {P}, but its author is a spectator.",
+"kind": "hearsay"
+},
+{
+"text": "What {A} heard from the bailiff is that {B} might be {P}.",
+"kind": "hearsay"
+},
+{
+"text": "A reporter, not {A}, originated the description of {B} as {P}, which {A} merely quotes.",
+"kind": "hearsay"
+},
+{
+"text": "Through {A}, the courtroom hears a juror's secondhand description of {B} as {P}.",
+"kind": "hearsay"
+},
+{
+"text": "{A} asks whether {B} is {P}.",
+"kind": "question"
+},
+{
+"text": "Whether {B} is {P} is what {A} asks.",
+"kind": "question"
+},
+{
+"text": "Could {B} be {P}, {A} inquires?",
+"kind": "question"
+},
+{
+"text": "{A} asks, “Is {B} {P}?”",
+"kind": "question"
+},
+{
+"text": "The question posed by {A} is whether {B} might be {P}.",
+"kind": "question"
+},
+{
+"text": "In a whisper, {A} wonders if {B} is {P}.",
+"kind": "question"
+},
+{
+"text": "What if {B} were {P}, {A} asks the jury?",
+"kind": "question"
+},
+{
+"text": "{A}'s only question concerns {B}: “{P} or not?”",
+"kind": "question"
+},
+{
+"text": "If {B} is {P}, {A} asks, who benefits?",
+"kind": "question"
+},
+{
+"text": "To the jury, {A} puts it plainly: “Is {B} {P}?”",
+"kind": "question"
+},
+{
+"text": "How could {B} be {P}, {A} demands to know?",
+"kind": "question"
+},
+{
+"text": "Not even {A} can resist asking, “Was {B} ever {P}?”",
+"kind": "question"
+},
+{
+"text": "“Would {B} count as {P} under this definition?” {A} asks.",
+"kind": "question"
+},
+{
+"text": "{A} says {B} would be {P} if the lights had failed.",
+"kind": "cond"
+},
+{
+"text": "If the timestamp is wrong, {A} concedes, {B} could be {P}.",
+"kind": "cond"
+},
+{
+"text": "Only if the key was copied would {A} call {B} {P}.",
+"kind": "cond"
+},
+{
+"text": "{A} would describe {B} as {P}, provided the tape is authentic.",
+"kind": "cond"
+},
+{
+"text": "Provided the tape is authentic, {A}'s description of {B} as {P} would follow.",
+"kind": "cond"
+},
+{
+"text": "Unless the log is corrected, {A} might regard {B} as {P}.",
+"kind": "cond"
+},
+{
+"text": "Were the window open, {A} says, {B} might seem {P}.",
+"kind": "cond"
+},
+{
+"text": "Should the witness recant, {A} would then consider {B} {P}.",
+"kind": "cond"
+},
+{
+"text": "A finding that {B} is {P} would require, in {A}'s view, a forged signature.",
+"kind": "cond"
+},
+{
+"text": "The condition {A} attaches is stark: if the bell rang twice, {B} would be {P}.",
+"kind": "cond"
+},
+{
+"text": "With a valid alibi withdrawn, {A} says, {B} would become {P} in that scenario.",
+"kind": "cond"
+},
+{
+"text": "Suppose the clock stopped; under that supposition, {A} would call {B} {P}.",
+"kind": "cond"
+},
+{
+"text": "As if {B} could be {P}, {A} mutters with a grin.",
+"kind": "irony"
+},
+{
+"text": "It is the signature, not anything about {B}, that {A} calls {P}.",
+"kind": "object"
+},
+{
+"text": "For the lock, {A} uses the term {P}; for {B}, no description is offered.",
+"kind": "object"
+},
+{
+"text": "“{P} fits the video,” {A} explains, “and {B} appears in one frame.”",
+"kind": "object"
+},
+{
+"text": "“The bailiff was {P},” {A} says, adding that {B} never left the gallery.",
+"kind": "nonwit"
+},
+{
+"text": "The interpreter is the person whom {A} calls {P}, while {B} receives no such label.",
+"kind": "nonwit"
+},
+{
+"text": "A spectator, not {B}, is described as {P} in {A}'s remarks.",
+"kind": "nonwit"
+},
+{
+"text": "The guard seems {P} in {A}'s story, but {B} is only standing beside the guard.",
+"kind": "nonwit"
+},
+{
+"text": "{A}'s phrase “the mediator was {P}” concerns the mediator, not {B}.",
+"kind": "nonwit"
+},
+{
+"text": "{A} writes “{P}-like” beside a doodle of {B}, without explaining the coinage.",
+"kind": "longer"
+},
+{
+"text": "The compound “{P}-tinged” appears in {A}'s notes, whereas {B} appears only in the index.",
+"kind": "longer"
+},
+{
+"text": "{A} reads aloud the expression “hardly {P}” and then asks for {B}'s address.",
+"kind": "longer"
+},
+{
+"text": "“Not {P} at all” is {A}'s wording, though {B} is the subject of the next paragraph.",
+"kind": "longer"
+},
+{
+"text": "Within the longer wording “never remotely {P},” {A} buries any reference to {B}'s conduct.",
+"kind": "longer"
+},
+{
+"text": "No longer does {A} stand by the description of {B} as {P}.",
+"kind": "retract"
+},
+{
+"text": "After a pause, {A} abandons the previous suggestion that {B} might be {P}.",
+"kind": "retract"
+},
+{
+"text": "That old description of {B} as {P} no longer represents {A}'s testimony.",
+"kind": "retract"
+}
+]

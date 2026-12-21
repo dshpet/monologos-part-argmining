@@ -1,0 +1,26 @@
+[
+  {
+    "id": "g3-gemma4-L4-53630-252",
+    "source": "runs/taggers2/r5/eval/r5-gemma4-L4.jsonl"
+  },
+  {
+    "id": "g3-deepseek-L4-14357-72",
+    "source": "runs/taggers2/r5/eval/r5-held-deepseek-L4.jsonl"
+  },
+  {
+    "id": "g3-llama4-L4-14357-40",
+    "source": "runs/taggers2/r5/eval/r5-held-llama4-L4.jsonl"
+  },
+  {
+    "id": "g3-llama4-L4-14357-124",
+    "source": "runs/taggers2/r5/eval/r5-held-llama4-L4.jsonl"
+  },
+  {
+    "id": "g3-llama4-L4-14357-125",
+    "source": "runs/taggers2/r5/eval/r5-held-llama4-L4.jsonl"
+  },
+  {
+    "id": "g3-minimax-L4-54230-179",
+    "source": "runs/taggers2/r5/eval/r5-minimax-L4.jsonl"
+  }
+]

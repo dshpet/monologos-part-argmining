@@ -1,0 +1,1174 @@
+[
+{
+"text": "{A} says that {X}",
+"kind": null
+},
+{
+"text": "{A} states that {X}",
+"kind": null
+},
+{
+"text": "{A} testifies that {X}",
+"kind": null
+},
+{
+"text": "{A} declares that {X}",
+"kind": null
+},
+{
+"text": "{A} affirms that {X}",
+"kind": null
+},
+{
+"text": "{A} asserts that {X}",
+"kind": null
+},
+{
+"text": "{A} maintains that {X}",
+"kind": null
+},
+{
+"text": "{A} attests that {X}",
+"kind": null
+},
+{
+"text": "{A} avers that {X}",
+"kind": null
+},
+{
+"text": "{A} confirms that {X}",
+"kind": null
+},
+{
+"text": "{A} says: “{X}”",
+"kind": null
+},
+{
+"text": "{A} states: “{X}”",
+"kind": null
+},
+{
+"text": "{A} testifies: “{X}”",
+"kind": null
+},
+{
+"text": "{A} declares: “{X}”",
+"kind": null
+},
+{
+"text": "{A} affirms: “{X}”",
+"kind": null
+},
+{
+"text": "{A} asserts: “{X}”",
+"kind": null
+},
+{
+"text": "{A} announces: “{X}”",
+"kind": null
+},
+{
+"text": "{A} remarks: “{X}”",
+"kind": null
+},
+{
+"text": "{A} observes: “{X}”",
+"kind": null
+},
+{
+"text": "{A} concludes: “{X}”",
+"kind": null
+},
+{
+"text": "“{X},” {A} says.",
+"kind": null
+},
+{
+"text": "“{X},” {A} states.",
+"kind": null
+},
+{
+"text": "“{X},” {A} testifies.",
+"kind": null
+},
+{
+"text": "“{X},” {A} declares.",
+"kind": null
+},
+{
+"text": "“{X},” {A} affirms.",
+"kind": null
+},
+{
+"text": "“{X},” {A} asserts.",
+"kind": null
+},
+{
+"text": "“{X},” {A} attests.",
+"kind": null
+},
+{
+"text": "“{X},” {A} avers.",
+"kind": null
+},
+{
+"text": "“{X},” {A} maintains.",
+"kind": null
+},
+{
+"text": "“{X},” {A} confirms.",
+"kind": null
+},
+{
+"text": "According to {A}, {X}",
+"kind": null
+},
+{
+"text": "Per {A}'s testimony, {X}",
+"kind": null
+},
+{
+"text": "On {A}'s account, {X}",
+"kind": null
+},
+{
+"text": "In {A}'s telling, {X}",
+"kind": null
+},
+{
+"text": "By {A}'s own account, {X}",
+"kind": null
+},
+{
+"text": "From {A}'s statement comes the assertion that {X}",
+"kind": null
+},
+{
+"text": "As {A} puts it, {X}",
+"kind": null
+},
+{
+"text": "As {A} testifies, {X}",
+"kind": null
+},
+{
+"text": "As {A} states under oath, {X}",
+"kind": null
+},
+{
+"text": "In the words of {A}, “{X}”",
+"kind": null
+},
+{
+"text": "It is stated by {A} that {X}",
+"kind": null
+},
+{
+"text": "{A}'s sworn testimony is that {X}",
+"kind": null
+},
+{
+"text": "The assertion from {A} is that {X}",
+"kind": null
+},
+{
+"text": "The statement by {A} reads: “{X}”",
+"kind": null
+},
+{
+"text": "The testimony of {A} is that {X}",
+"kind": null
+},
+{
+"text": "The position stated by {A} is that {X}",
+"kind": null
+},
+{
+"text": "The declaration signed by {A} reads: “{X}”",
+"kind": null
+},
+{
+"text": "The affidavit sworn by {A} states that {X}",
+"kind": null
+},
+{
+"text": "The deposition given by {A} contains the statement that {X}",
+"kind": null
+},
+{
+"text": "A statement issued by {A} reads: “{X}”",
+"kind": null
+},
+{
+"text": "In a signed statement, {A} declares that {X}",
+"kind": null
+},
+{
+"text": "In a sworn affidavit, {A} states that {X}",
+"kind": null
+},
+{
+"text": "In a written declaration, {A} affirms that {X}",
+"kind": null
+},
+{
+"text": "In the interview transcript, {A} says: “{X}”",
+"kind": null
+},
+{
+"text": "In the deposition transcript, {A} testifies that {X}",
+"kind": null
+},
+{
+"text": "In the hearing record, {A} states: “{X}”",
+"kind": null
+},
+{
+"text": "In writing, {A} states: “{X}”",
+"kind": null
+},
+{
+"text": "Under oath, {A} testifies that {X}",
+"kind": null
+},
+{
+"text": "Under penalty of perjury, {A} declares that {X}",
+"kind": null
+},
+{
+"text": "For the record, {A} states that {X}",
+"kind": null
+},
+{
+"text": "Witness {A} says that {X}",
+"kind": null
+},
+{
+"text": "Witness {A} states: “{X}”",
+"kind": null
+},
+{
+"text": "Deponent {A} testifies that {X}",
+"kind": null
+},
+{
+"text": "Affiant {A} swears that {X}",
+"kind": null
+},
+{
+"text": "Declarant {A} states under penalty of perjury that {X}",
+"kind": null
+},
+{
+"text": "Speaker {A} asserts: “{X}”",
+"kind": null
+},
+{
+"text": "Testifying under oath, {A} says that {X}",
+"kind": null
+},
+{
+"text": "Speaking for the record, {A} states that {X}",
+"kind": null
+},
+{
+"text": "Addressing the court, {A} declares that {X}",
+"kind": null
+},
+{
+"text": "Responding in the interview, {A} states that {X}",
+"kind": null
+},
+{
+"text": "{A} states for the record that {X}",
+"kind": null
+},
+{
+"text": "{A} testifies under oath that {X}",
+"kind": null
+},
+{
+"text": "{A} declares in writing that {X}",
+"kind": null
+},
+{
+"text": "{A} affirms in the affidavit that {X}",
+"kind": null
+},
+{
+"text": "{A} states in the deposition that {X}",
+"kind": null
+},
+{
+"text": "{A} says in the interview that {X}",
+"kind": null
+},
+{
+"text": "{A} testifies at the hearing that {X}",
+"kind": null
+},
+{
+"text": "{A} declares on the record that {X}",
+"kind": null
+},
+{
+"text": "{A} states without qualification that {X}",
+"kind": null
+},
+{
+"text": "{A} affirms unequivocally that {X}",
+"kind": null
+},
+{
+"text": "{A} puts it plainly: “{X}”",
+"kind": null
+},
+{
+"text": "{A} writes it down: “{X}”",
+"kind": null
+},
+{
+"text": "{A} offers this statement: “{X}”",
+"kind": null
+},
+{
+"text": "{A} gives this testimony: “{X}”",
+"kind": null
+},
+{
+"text": "{A} makes this declaration: “{X}”",
+"kind": null
+},
+{
+"text": "{A} enters this statement into the record: “{X}”",
+"kind": null
+},
+{
+"text": "{A} sets out the position thus: “{X}”",
+"kind": null
+},
+{
+"text": "{A} reduces the statement to writing: “{X}”",
+"kind": null
+},
+{
+"text": "{A} voices the assertion directly: “{X}”",
+"kind": null
+},
+{
+"text": "{A} delivers the testimony as follows: “{X}”",
+"kind": null
+},
+{
+"text": "What {A} states is that {X}",
+"kind": null
+},
+{
+"text": "What {A} declares is that {X}",
+"kind": null
+},
+{
+"text": "What {A} affirms under oath is that {X}",
+"kind": null
+},
+{
+"text": "It is {A} who states that {X}",
+"kind": null
+},
+{
+"text": "It was {A} who testified that {X}",
+"kind": null
+},
+{
+"text": "Central to the record is {A}'s statement that {X}",
+"kind": null
+},
+{
+"text": "On the record stands {A}'s declaration that {X}",
+"kind": null
+},
+{
+"text": "Into the record goes {A}'s statement that {X}",
+"kind": null
+},
+{
+"text": "From {A} comes the declaration that {X}",
+"kind": null
+},
+{
+"text": "This testimony comes from {A}: “{X}”",
+"kind": null
+},
+{
+"text": "Transcript line — {A}: “{X}”",
+"kind": null
+},
+{
+"text": "Interview excerpt — {A}: “{X}”",
+"kind": null
+},
+{
+"text": "Deposition excerpt — {A}: “{X}”",
+"kind": null
+},
+{
+"text": "Hearing transcript — {A}: “{X}”",
+"kind": null
+},
+{
+"text": "Witness statement, {A}: “{X}”",
+"kind": null
+},
+{
+"text": "Signed declaration, {A}: “{X}”",
+"kind": null
+},
+{
+"text": "Sworn affidavit, {A}: “{X}”",
+"kind": null
+},
+{
+"text": "Recorded interview, {A}: “{X}”",
+"kind": null
+},
+{
+"text": "Courtroom exchange, {A}: “{X}”",
+"kind": null
+},
+{
+"text": "Official record, {A}: “{X}”",
+"kind": null
+},
+{
+"text": "{A} and {C} both state that {X}",
+"kind": null
+},
+{
+"text": "Jointly, {A} and {C} declare that {X}",
+"kind": null
+},
+{
+"text": "Together, {A} and {C} affirm that {X}",
+"kind": null
+},
+{
+"text": "Both {A} and {C} testify that {X}",
+"kind": null
+},
+{
+"text": "In a joint statement, {A} and {C} state that {X}",
+"kind": null
+},
+{
+"text": "The joint statement by {A} and {C} reads: “{X}”",
+"kind": null
+},
+{
+"text": "A declaration signed by {A} and {C} states that {X}",
+"kind": null
+},
+{
+"text": "Testifying together, {A} and {C} say: “{X}”",
+"kind": null
+},
+{
+"text": "Speaking as one, {A} and {C} assert: “{X}”",
+"kind": null
+},
+{
+"text": "According to both {A} and {C}, {X}",
+"kind": null
+},
+{
+"text": "{A}'s statement reads: “{X}”",
+"kind": null
+},
+{
+"text": "{A}'s testimony runs as follows: “{X}”",
+"kind": null
+},
+{
+"text": "{A}'s declaration is explicit: {X}",
+"kind": null
+},
+{
+"text": "{A}'s affidavit contains the assertion that {X}",
+"kind": null
+},
+{
+"text": "{A}'s deposition includes the testimony that {X}",
+"kind": null
+},
+{
+"text": "{A}'s signed statement sets out the position that {X}",
+"kind": null
+},
+{
+"text": "{A}'s written evidence states that {X}",
+"kind": null
+},
+{
+"text": "{A}'s sworn evidence includes the statement that {X}",
+"kind": null
+},
+{
+"text": "{A}'s recorded words are: “{X}”",
+"kind": null
+},
+{
+"text": "{A}'s own formulation is: “{X}”",
+"kind": null
+},
+{
+"text": "That {X} is the statement made by {A}",
+"kind": null
+},
+{
+"text": "“{X}” — this is {A}'s sworn testimony.",
+"kind": null
+},
+{
+"text": "“{X}” is precisely what {A} declares.",
+"kind": null
+},
+{
+"text": "“{X}” forms the substance of {A}'s testimony.",
+"kind": null
+},
+{
+"text": "The record contains {A}'s assertion that {X}",
+"kind": null
+},
+{
+"text": "The record preserves {A}'s statement: “{X}”",
+"kind": null
+},
+{
+"text": "The transcript records {A} stating that {X}",
+"kind": null
+},
+{
+"text": "The minutes record {A} as declaring that {X}",
+"kind": null
+},
+{
+"text": "The evidence includes {A}'s signed declaration that {X}",
+"kind": null
+},
+{
+"text": "The file contains a statement by {A}: “{X}”",
+"kind": null
+},
+{
+"text": "Here is {A}'s statement for the record: “{X}”",
+"kind": null
+},
+{
+"text": "Delivered as testimony by {A} is the statement: “{X}”",
+"kind": null
+},
+{
+"text": "Signed by {A}, the declaration reads: “{X}”",
+"kind": null
+},
+{
+"text": "Given in deposition by {A}, the answer is: “{X}”",
+"kind": null
+},
+{
+"text": "Affirmed by {A} is the position that {X}",
+"kind": null
+},
+{
+"text": "Spoken under oath by {A}, these words enter the record: “{X}”",
+"kind": null
+},
+{
+"text": "Entered into the record is {A}'s assertion that {X}",
+"kind": null
+},
+{
+"text": "Stated under oath by {A}, the account reads: “{X}”",
+"kind": null
+},
+{
+"text": "Formalized in a declaration, {A}'s statement reads: “{X}”",
+"kind": null
+},
+{
+"text": "Given without qualification by {A}, the testimony is that {X}",
+"kind": null
+},
+{
+"text": "According to the sworn statement of {A}, {X}",
+"kind": null
+},
+{
+"text": "According to testimony given by {A}, {X}",
+"kind": null
+},
+{
+"text": "According to a deposition signed by {A}, {X}",
+"kind": null
+},
+{
+"text": "According to an affidavit executed by {A}, {X}",
+"kind": null
+},
+{
+"text": "According to minutes of testimony by {A}, {X}",
+"kind": null
+},
+{
+"text": "On sworn examination, {A} stated: {X}",
+"kind": null
+},
+{
+"text": "Under oath, {A} affirmed: {X}",
+"kind": null
+},
+{
+"text": "Upon being sworn, {A} testified: {X}",
+"kind": null
+},
+{
+"text": "In a signed declaration, {A} stated: {X}",
+"kind": null
+},
+{
+"text": "In an affidavit, {A} declared: {X}",
+"kind": null
+},
+{
+"text": "In the deposition, {A} testified: {X}",
+"kind": null
+},
+{
+"text": "In written testimony, {A} asserted: {X}",
+"kind": null
+},
+{
+"text": "By sworn declaration, {A} affirmed: {X}",
+"kind": null
+},
+{
+"text": "Through counsel, {A} submitted the statement: {X}",
+"kind": null
+},
+{
+"text": "{X}, according to the sworn statement of {A}",
+"kind": null
+},
+{
+"text": "{X}, as {A} stated under oath",
+"kind": null
+},
+{
+"text": "{X}, as recorded in the deposition of {A}",
+"kind": null
+},
+{
+"text": "“{X}” was the sworn testimony of {A}",
+"kind": null
+},
+{
+"text": "“{X}” was affirmed in writing by {A}",
+"kind": null
+},
+{
+"text": "“{X}” was entered into the record on the statement of {A}",
+"kind": null
+},
+{
+"text": "“{X}” was given in the deposition of {A}",
+"kind": null
+},
+{
+"text": "“{X}” was attested by {A}",
+"kind": null
+},
+{
+"text": "“{X}” stands as the signed declaration of {A}",
+"kind": null
+},
+{
+"text": "“{X}” appears in the affidavit sworn by {A}",
+"kind": null
+},
+{
+"text": "“{X}” is recorded as testimony given by {A}",
+"kind": null
+},
+{
+"text": "“{X}” is set out in the written statement of {A}",
+"kind": null
+},
+{
+"text": "“{X}” forms the substance of the declaration signed by {A}",
+"kind": null
+},
+{
+"text": "“{X}” was jointly affirmed by {A} and {C}",
+"kind": null
+},
+{
+"text": "“{X}” was stated for the record by {A}",
+"kind": null
+},
+{
+"text": "{A} affirms in writing: {X}",
+"kind": null
+},
+{
+"text": "{A} testifies as follows: {X}",
+"kind": null
+},
+{
+"text": "{A} deposes that {X}",
+"kind": null
+},
+{
+"text": "{A} declares in the affidavit: {X}",
+"kind": null
+},
+{
+"text": "{A} attests in a signed statement: {X}",
+"kind": null
+},
+{
+"text": "{A} swears to the following statement: {X}",
+"kind": null
+},
+{
+"text": "{A} provides sworn testimony: {X}",
+"kind": null
+},
+{
+"text": "{A} gives the following deposition testimony: {X}",
+"kind": null
+},
+{
+"text": "{A} signs a declaration stating: {X}",
+"kind": null
+},
+{
+"text": "{A} executes an affidavit stating: {X}",
+"kind": null
+},
+{
+"text": "{A} makes this sworn statement: {X}",
+"kind": null
+},
+{
+"text": "{A} offers the following testimony: {X}",
+"kind": null
+},
+{
+"text": "{A} dictates for the minutes: {X}",
+"kind": null
+},
+{
+"text": "{A} confirms on the record: {X}",
+"kind": null
+},
+{
+"text": "{A} certifies in writing: {X}",
+"kind": null
+},
+{
+"text": "{A} states for the record: {X}",
+"kind": null
+},
+{
+"text": "{A} testifies under oath: {X}",
+"kind": null
+},
+{
+"text": "{A} affirms by affidavit: {X}",
+"kind": null
+},
+{
+"text": "{A}, under oath, states: {X}",
+"kind": null
+},
+{
+"text": "{A}, in a signed declaration, affirms: {X}",
+"kind": null
+},
+{
+"text": "{A}, in the deposition transcript, testifies: {X}",
+"kind": null
+},
+{
+"text": "{A}, for the record, states: {X}",
+"kind": null
+},
+{
+"text": "{A}, by sworn affidavit, declares: {X}",
+"kind": null
+},
+{
+"text": "{A}, in writing, attests: {X}",
+"kind": null
+},
+{
+"text": "{A}, upon examination, testifies: {X}",
+"kind": null
+},
+{
+"text": "{A}, as recorded in the minutes, states: {X}",
+"kind": null
+},
+{
+"text": "{A}, in testimony entered into evidence, asserts: {X}",
+"kind": null
+},
+{
+"text": "{A}, by signed statement, confirms: {X}",
+"kind": null
+},
+{
+"text": "Witness {A} affirms in the deposition: {X}",
+"kind": null
+},
+{
+"text": "Witness {A} gives sworn evidence: {X}",
+"kind": null
+},
+{
+"text": "Witness {A} enters the following statement: {X}",
+"kind": null
+},
+{
+"text": "Deponent {A} states under oath: {X}",
+"kind": null
+},
+{
+"text": "Deponent {A} affirms the following: {X}",
+"kind": null
+},
+{
+"text": "Deponent {A} signs the statement: {X}",
+"kind": null
+},
+{
+"text": "Deponent {A} gives this deposition testimony: {X}",
+"kind": null
+},
+{
+"text": "Affiant {A} declares in writing: {X}",
+"kind": null
+},
+{
+"text": "Affiant {A} swears to the statement: {X}",
+"kind": null
+},
+{
+"text": "Affiant {A} attests as follows: {X}",
+"kind": null
+},
+{
+"text": "Affiant {A} states in the executed affidavit: {X}",
+"kind": null
+},
+{
+"text": "Declarant {A} certifies the following statement: {X}",
+"kind": null
+},
+{
+"text": "Declarant {A} declares under penalty of perjury: {X}",
+"kind": null
+},
+{
+"text": "Declarant {A} affirms for the record: {X}",
+"kind": null
+},
+{
+"text": "Declarant {A} provides this written testimony: {X}",
+"kind": null
+},
+{
+"text": "The witness {A} states on oath: {X}",
+"kind": null
+},
+{
+"text": "The deponent {A} testifies as follows: {X}",
+"kind": null
+},
+{
+"text": "The affiant {A} declares: {X}",
+"kind": null
+},
+{
+"text": "The declarant {A} attests: {X}",
+"kind": null
+},
+{
+"text": "The sworn witness {A} states: {X}",
+"kind": null
+},
+{
+"text": "The deponent under examination, {A}, affirms: {X}",
+"kind": null
+},
+{
+"text": "The declarant signing below, {A}, certifies: {X}",
+"kind": null
+},
+{
+"text": "The court record states that {A} testified as follows: {X}",
+"kind": null
+},
+{
+"text": "The deposition transcript records {A} as stating: {X}",
+"kind": null
+},
+{
+"text": "The affidavit filed by {A} states: {X}",
+"kind": null
+},
+{
+"text": "The minutes attribute to {A} the statement: {X}",
+"kind": null
+},
+{
+"text": "The hearing transcript shows {A} stating under oath: {X}",
+"kind": null
+},
+{
+"text": "The sworn statement filed by {A} reads: {X}",
+"kind": null
+},
+{
+"text": "The written testimony submitted by {A} states: {X}",
+"kind": null
+},
+{
+"text": "The examination record quotes {A} as follows: {X}",
+"kind": null
+},
+{
+"text": "The official transcript records testimony from {A}: {X}",
+"kind": null
+},
+{
+"text": "Court minutes record {A} as affirming: {X}",
+"kind": null
+},
+{
+"text": "Deposition testimony from {A} reads: {X}",
+"kind": null
+},
+{
+"text": "Affidavit text over the signature of {A} states: {X}",
+"kind": null
+},
+{
+"text": "Hearing minutes quote {A} as stating: {X}",
+"kind": null
+},
+{
+"text": "Transcript notation: {A}, under oath, states: {X}",
+"kind": null
+},
+{
+"text": "Record entry: {A} gives sworn testimony: {X}",
+"kind": null
+},
+{
+"text": "Filed declaration: {A} attests as follows: {X}",
+"kind": null
+},
+{
+"text": "Executed affidavit: {A} declares as follows: {X}",
+"kind": null
+},
+{
+"text": "Signed deposition: {A} testifies as follows: {X}",
+"kind": null
+},
+{
+"text": "Sworn examination: {A} states for the record: {X}",
+"kind": null
+},
+{
+"text": "It is recorded that {A} stated under oath: {X}",
+"kind": null
+},
+{
+"text": "It is attested by {A} that {X}",
+"kind": null
+},
+{
+"text": "It is affirmed in the deposition of {A} that {X}",
+"kind": null
+},
+{
+"text": "It is stated in the declaration signed by {A} that {X}",
+"kind": null
+},
+{
+"text": "The statement entered into evidence as the testimony of {A} reads: {X}",
+"kind": null
+},
+{
+"text": "The statement sworn to by {A} in the affidavit reads: {X}",
+"kind": null
+},
+{
+"text": "It was stated under oath by {A} that {X}",
+"kind": null
+},
+{
+"text": "It was certified in writing by {A} that {X}",
+"kind": null
+},
+{
+"text": "The statement was made under oath by {A}: {X}",
+"kind": null
+},
+{
+"text": "The testimony was given by {A} as follows: {X}",
+"kind": null
+},
+{
+"text": "The declaration was executed by {A} with the statement: {X}",
+"kind": null
+},
+{
+"text": "The affidavit was sworn by {A} and states: {X}",
+"kind": null
+},
+{
+"text": "The deposition was given by {A} and contains the statement: {X}",
+"kind": null
+},
+{
+"text": "The assertion was entered into the record by {A}: {X}",
+"kind": null
+},
+{
+"text": "The evidence was given on oath by {A}: {X}",
+"kind": null
+},
+{
+"text": "Under sworn examination, {A} stated: “{X}”",
+"kind": null
+},
+{
+"text": "Within the deposition, {A} affirmed: “{X}”",
+"kind": null
+},
+{
+"text": "Within the signed affidavit, {A} declared: “{X}”",
+"kind": null
+},
+{
+"text": "During examination, {A} testified: “{X}”",
+"kind": null
+},
+{
+"text": "In a written attestation, {A} stated: “{X}”",
+"kind": null
+},
+{
+"text": "In the executed declaration, {A} made the sworn statement: “{X}”",
+"kind": null
+},
+{
+"text": "“{X}” is reproduced in the statement signed by {A}",
+"kind": null
+},
+{
+"text": "“{X}” occurs in the testimony given by {A}",
+"kind": null
+},
+{
+"text": "“{X}” is the deposition testimony of {A}",
+"kind": null
+},
+{
+"text": "“{X}” was filed as the sworn statement of {A}",
+"kind": null
+},
+{
+"text": "“{X}” constitutes the joint statement of {A} and {C}",
+"kind": null
+},
+{
+"text": "“{X}” was recorded as the testimony of {A}",
+"kind": null
+},
+{
+"text": "“{X}” is jointly affirmed by {A} and {C}",
+"kind": null
+},
+{
+"text": "“{X}” is attested in the affidavit of {A}",
+"kind": null
+},
+{
+"text": "“{X}” stands in the record as the declaration of {A}",
+"kind": null
+},
+{
+"text": "{A} and {C} jointly state for the record: {X}",
+"kind": null
+},
+{
+"text": "Jointly, {A} and {C} affirm under oath: {X}",
+"kind": null
+},
+{
+"text": "In a joint declaration, {A} and {C} state: {X}",
+"kind": null
+},
+{
+"text": "The joint affidavit of {A} and {C} states: {X}",
+"kind": null
+},
+{
+"text": "A joint statement signed by {A} and {C} reads: {X}",
+"kind": null
+},
+{
+"text": "Both {A} and {C} testify under oath: {X}",
+"kind": null
+},
+{
+"text": "Together, {A} and {C} depose as follows: {X}",
+"kind": null
+},
+{
+"text": "{A}, joined by {C}, affirms the joint statement: {X}",
+"kind": null
+},
+{
+"text": "Filed jointly by {A} and {C}, the declaration states: {X}",
+"kind": null
+},
+{
+"text": "Sworn jointly by {A} and {C}, the affidavit reads: {X}",
+"kind": null
+},
+{
+"text": "For the record, {A} gives the following sworn statement: {X}",
+"kind": null
+},
+{
+"text": "By way of deposition, {A} states: {X}",
+"kind": null
+},
+{
+"text": "Under penalty of perjury, {A} declares: {X}",
+"kind": null
+},
+{
+"text": "As entered in the minutes, the testimony of {A} reads: {X}",
+"kind": null
+},
+{
+"text": "On the signed statement of {A}, the record sets out: {X}",
+"kind": null
+}
+]

@@ -1,0 +1,54 @@
+[
+{
+"text": "Final question: is {X} believable?",
+"kind": "binary"
+},
+{
+"text": "Final question: can {X} be trusted?",
+"kind": "binary"
+},
+{
+"text": "Final question: do we accept {X}?",
+"kind": "binary"
+},
+{
+"text": "Final question: is it true that {X}?",
+"kind": "binary"
+},
+{
+"text": "Final question: should we believe {X}?",
+"kind": "binary"
+},
+{
+"text": "Final question: do we trust {X}?",
+"kind": "binary"
+},
+{
+"text": "Final question: is {X} to be believed?",
+"kind": "binary"
+},
+{
+"text": "Final question: do we accept {X} as true?",
+"kind": "binary"
+},
+{
+"text": "Final question: should we trust {X}?",
+"kind": "binary"
+},
+{
+"text": "Final question: is {X} trustworthy?",
+"kind": "binary"
+},
+{
+"text": "Final question: do we believe {X}?",
+"kind": "binary"
+},
+{
+"text": "Final question: should {X} be accepted?",
+"kind": "binary"
+},
+{
+"text": "Final question: which witnesses are trustworthy?",
+"kind": "multi"
+}
+]

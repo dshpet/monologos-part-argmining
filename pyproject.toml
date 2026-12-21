@@ -1,0 +1,79 @@
+[project]
+name = "monologos"
+version = "0.1.0"
+description = "Monologos: witness-testimony puzzles of the PART 2027 shared task (ArgMining 2027), read into an attack graph by a trained pair tagger and answered exactly by its grounded extension."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "THIRD_PARTY.md"]
+authors = [{ name = "Dmytro Shpetnyi" }]
+requires-python = ">=3.14"  # the package and the hash-pinned assets/routergate use 3.14 syntax (PEP 758)
+dependencies = [
+    "torch>=2.9",  # the first torch with Python 3.14 wheels
+    "transformers>=5.0",
+    "huggingface-hub>=1.0",  # model downloads; its `hf` CLI fetches the tagger and the training pools
+    "numpy>=2.0",
+    "networkx>=3.4",
+    "requests>=2.32",
+]
+
+keywords = ["argumentation", "argument mining", "abstract argumentation", "grounded semantics", "shared task"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Natural Language :: English",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.urls]
+Repository = "https://github.com/dshpet/monologos-part-argmining"
+Documentation = "https://github.com/dshpet/monologos-part-argmining/tree/main/docs"
+Tagger = "https://huggingface.co/dshpet/monologos-part-tagger"
+Data = "https://huggingface.co/datasets/dshpet/monologos-part-data"
+Lexicon = "https://huggingface.co/datasets/dshpet/argmining-part-attack-lexicon"
+"Shared task" = "https://argpart.github.io/"
+
+[project.optional-dependencies]
+# spaCy's small English model refines one noun-phrase check of the reader; the submitted runs had it installed
+nlp = [
+    "spacy>=3.8",
+    "en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl",
+]
+# the ladder generators and lexicon tools (scipy: the uniformity check of ladder.graphs)
+ladder = ["covertable>=3.2", "lemminflect>=0.2.3", "wn>=1.1", "scipy>=1.15"]
+coref = ["maverick-coref>=1.0"]  # --coref maverick|combo|agree
+# the test suite and every extra its tests and fixtures import
+test = ["monologos[nlp,ladder]", "pytest>=8", "pytest-xdist>=3.6", "hypothesis>=6.120"]
+# the tests and the formatter the code is checked with (CI runs ruff check and ruff format --check)
+dev = ["monologos[test]", "ruff==0.17.6"]
+
+[project.scripts]
+monologos = "monologos.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.metadata]
+allow-direct-references = true  # the nlp extra installs the spaCy model from its release URL
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/monologos"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
+
+[tool.ruff]
+line-length = 120
+target-version = "py314"
+extend-exclude = ["tests/fixtures", "src/monologos/assets"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E731", "E741", "B905", "B008", "E501", "B023"]  # ruff format sets code width (long regexes and puzzle text stay whole); B023: closures here run within their own iteration
+
+[tool.ruff.lint.per-file-ignores]
+"src/monologos/assets/**" = ["ALL"]
+"tests/**" = ["E402"]  # tests put tests/ on sys.path before importing their shared paths

@@ -1,0 +1,1182 @@
+[
+{
+"text": "{A} states that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} says that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} claims that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} asserts that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} declares that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} affirms that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} testifies that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} swears that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} maintains that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} insists that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} confirms that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} notes that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} remarks that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} observes that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} indicates that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} reports that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} mentions that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} discloses that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} reveals that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} expresses that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} voices that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} utters that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} speaks that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} tells that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} informs that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} advises that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} notifies that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} assures that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} guarantees that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} promises that {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} claims {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} asserts {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} declares {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} affirms {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} testifies {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} swears {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} maintains {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} insists {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} confirms {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} notes {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} remarks {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} observes {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} indicates {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} reports {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} mentions {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} discloses {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} reveals {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} expresses {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} voices {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} utters {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} speaks {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} tells {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} informs {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} advises {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} notifies {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} assures {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} guarantees {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} promises {B} is {P}",
+"kind": null
+},
+{
+"text": "Witness {A} pledges {B} is {P}",
+"kind": null
+},
+{
+"text": "{B} was labeled {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was termed {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was called {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was named {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was tagged {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was branded {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was classified {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was categorized {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was defined {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was depicted {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was portrayed {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was characterized {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was identified {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was recognized {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was acknowledged {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was certified {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was validated {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was verified {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was confirmed {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was established {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was proven {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was shown {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was demonstrated {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was presented {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was offered {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was provided {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was supplied {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was furnished {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was delivered {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was transmitted {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was conveyed {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was communicated {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was expressed {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was voiced {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} was uttered {P} by {A}",
+"kind": null
+},
+{
+"text": "In court {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In testimony {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In writing {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In person {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In summary {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In detail {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In full {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In part {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In essence {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In fact {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In truth {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In reality {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In practice {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In theory {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In principle {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In open {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In closed {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In public {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In private {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In record {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In file {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In document {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In report {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In memo {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In note {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In letter {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In email {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In fax {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In brief {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In motion {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "In petition {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The witness {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The declarant {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The affiant {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The speaker {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The testifier {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The informant {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The reporter {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The noter {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The observer {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The indicator {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The confirmer {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The verifier {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The validator {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The certifier {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The identifier {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The recognizer {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The acknowledger {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The establisher {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The prover {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The shower {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The demonstrator {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The presenter {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The offerer {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The provider {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The supplier {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The furnisher {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The deliverer {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The sender {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The transmitter {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The communicator {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The expresser {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The voicer {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "The utterer {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} contends that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} alleges that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} verifies that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} certifies that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} acknowledges that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} admits that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} pronounces that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} decrees that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} rules that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} finds that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} holds that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} comments that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} specifies that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} identifies that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} designates that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} categorizes that {B} is {P}",
+"kind": null
+},
+{
+"text": "It is stated by {A} that {B} is {P}",
+"kind": null
+},
+{
+"text": "It is claimed by {A} that {B} is {P}",
+"kind": null
+},
+{
+"text": "It is asserted by {A} that {B} is {P}",
+"kind": null
+},
+{
+"text": "It is testified by {A} that {B} is {P}",
+"kind": null
+},
+{
+"text": "It is declared by {A} that {B} is {P}",
+"kind": null
+},
+{
+"text": "It is affirmed by {A} that {B} is {P}",
+"kind": null
+},
+{
+"text": "It is sworn by {A} that {B} is {P}",
+"kind": null
+},
+{
+"text": "It is maintained by {A} that {B} is {P}",
+"kind": null
+},
+{
+"text": "It is contended by {A} that {B} is {P}",
+"kind": null
+},
+{
+"text": "It is alleged by {A} that {B} is {P}",
+"kind": null
+},
+{
+"text": "The record shows {A} stating {B} is {P}",
+"kind": null
+},
+{
+"text": "The transcript reads {A} stating {B} is {P}",
+"kind": null
+},
+{
+"text": "The evidence indicates {A} stating {B} is {P}",
+"kind": null
+},
+{
+"text": "The document states {A} stating {B} is {P}",
+"kind": null
+},
+{
+"text": "The filing claims {A} stating {B} is {P}",
+"kind": null
+},
+{
+"text": "The pleading asserts {A} stating {B} is {P}",
+"kind": null
+},
+{
+"text": "The affidavit notes {A} stating {B} is {P}",
+"kind": null
+},
+{
+"text": "The deposition lists {A} stating {B} is {P}",
+"kind": null
+},
+{
+"text": "The statement confirms {A} stating {B} is {P}",
+"kind": null
+},
+{
+"text": "The testimony verifies {A} stating {B} is {P}",
+"kind": null
+},
+{
+"text": "According to {A}, {B} is {P}",
+"kind": null
+},
+{
+"text": "Per {A}'s statement, {B} is {P}",
+"kind": null
+},
+{
+"text": "Per {A}'s testimony, {B} is {P}",
+"kind": null
+},
+{
+"text": "Per {A}'s affidavit, {B} is {P}",
+"kind": null
+},
+{
+"text": "Per {A}'s deposition, {B} is {P}",
+"kind": null
+},
+{
+"text": "In {A}'s statement, {B} is {P}",
+"kind": null
+},
+{
+"text": "In {A}'s testimony, {B} is {P}",
+"kind": null
+},
+{
+"text": "In {A}'s affidavit, {B} is {P}",
+"kind": null
+},
+{
+"text": "In {A}'s deposition, {B} is {P}",
+"kind": null
+},
+{
+"text": "In {A}'s view, {B} is {P}",
+"kind": null
+},
+{
+"text": "In {A}'s opinion, {B} is {P}",
+"kind": null
+},
+{
+"text": "In {A}'s judgment, {B} is {P}",
+"kind": null
+},
+{
+"text": "In {A}'s assessment, {B} is {P}",
+"kind": null
+},
+{
+"text": "In {A}'s estimation, {B} is {P}",
+"kind": null
+},
+{
+"text": "In {A}'s declaration, {B} is {P}",
+"kind": null
+},
+{
+"text": "In {A}'s submission, {B} is {P}",
+"kind": null
+},
+{
+"text": "In {A}'s pleading, {B} is {P}",
+"kind": null
+},
+{
+"text": "In {A}'s filing, {B} is {P}",
+"kind": null
+},
+{
+"text": "As stated by {A}, {B} is {P}",
+"kind": null
+},
+{
+"text": "As claimed by {A}, {B} is {P}",
+"kind": null
+},
+{
+"text": "As asserted by {A}, {B} is {P}",
+"kind": null
+},
+{
+"text": "As testified by {A}, {B} is {P}",
+"kind": null
+},
+{
+"text": "As declared by {A}, {B} is {P}",
+"kind": null
+},
+{
+"text": "As affirmed by {A}, {B} is {P}",
+"kind": null
+},
+{
+"text": "As sworn by {A}, {B} is {P}",
+"kind": null
+},
+{
+"text": "As maintained by {A}, {B} is {P}",
+"kind": null
+},
+{
+"text": "As contended by {A}, {B} is {P}",
+"kind": null
+},
+{
+"text": "As alleged by {A}, {B} is {P}",
+"kind": null
+},
+{
+"text": "As reported by {A}, {B} is {P}",
+"kind": null
+},
+{
+"text": "As noted by {A}, {B} is {P}",
+"kind": null
+},
+{
+"text": "{A}'s statement indicates {B} is {P}",
+"kind": null
+},
+{
+"text": "{A}'s testimony indicates {B} is {P}",
+"kind": null
+},
+{
+"text": "{A}'s affidavit indicates {B} is {P}",
+"kind": null
+},
+{
+"text": "{A}'s deposition indicates {B} is {P}",
+"kind": null
+},
+{
+"text": "{A}'s declaration indicates {B} is {P}",
+"kind": null
+},
+{
+"text": "{A}'s assertion indicates {B} is {P}",
+"kind": null
+},
+{
+"text": "{A}'s claim indicates {B} is {P}",
+"kind": null
+},
+{
+"text": "{A}'s allegation indicates {B} is {P}",
+"kind": null
+},
+{
+"text": "{A}'s report indicates {B} is {P}",
+"kind": null
+},
+{
+"text": "{A}'s note indicates {B} is {P}",
+"kind": null
+},
+{
+"text": "{A}'s statement identifies {B} as {P}",
+"kind": null
+},
+{
+"text": "{A}'s testimony identifies {B} as {P}",
+"kind": null
+},
+{
+"text": "{A}'s affidavit identifies {B} as {P}",
+"kind": null
+},
+{
+"text": "{A}'s deposition identifies {B} as {P}",
+"kind": null
+},
+{
+"text": "{A}'s declaration identifies {B} as {P}",
+"kind": null
+},
+{
+"text": "{A}'s assertion identifies {B} as {P}",
+"kind": null
+},
+{
+"text": "{A}'s claim identifies {B} as {P}",
+"kind": null
+},
+{
+"text": "{A}'s allegation identifies {B} as {P}",
+"kind": null
+},
+{
+"text": "{A}'s report identifies {B} as {P}",
+"kind": null
+},
+{
+"text": "{A}'s note identifies {B} as {P}",
+"kind": null
+},
+{
+"text": "Under oath, {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "Under penalty, {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "Under scrutiny, {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "Upon examination, {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "Upon inquiry, {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "Upon request, {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "During testimony, {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "During deposition, {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "During proceedings, {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "During hearings, {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "Within the record, {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "Within the transcript, {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "Within the affidavit, {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "Within the deposition, {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "Within the statement, {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "From the witness, {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "From the declarant, {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "From the affiant, {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "From the deponent, {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "From the testifier, {A} states {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} called {B} {P}",
+"kind": null
+},
+{
+"text": "{A} labeled {B} {P}",
+"kind": null
+},
+{
+"text": "{A} termed {B} {P}",
+"kind": null
+},
+{
+"text": "{A} named {B} {P}",
+"kind": null
+},
+{
+"text": "{A} tagged {B} {P}",
+"kind": null
+},
+{
+"text": "{A} branded {B} {P}",
+"kind": null
+},
+{
+"text": "{A} marked {B} {P}",
+"kind": null
+},
+{
+"text": "{A} classified {B} {P}",
+"kind": null
+},
+{
+"text": "{A} categorized {B} {P}",
+"kind": null
+},
+{
+"text": "{A} designated {B} {P}",
+"kind": null
+},
+{
+"text": "{A} described {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} depicted {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} portrayed {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} characterized {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} defined {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} identified {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} recognized {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} acknowledged {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} accepted {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} confirmed {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} verified {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} certified {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} validated {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} substantiated {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} corroborated {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} established {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} proved {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} demonstrated {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} illustrated {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} exemplified {B} as {P}",
+"kind": null
+}
+]

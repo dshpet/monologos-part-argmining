@@ -1,0 +1,838 @@
+[
+{
+"text": "Witnesses shall be believed unless there exists believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "All witnesses are to be credited unless credible evidence shows them to be {P}.",
+"kind": null
+},
+{
+"text": "A witness should be believed, save where believable testimony brands them {P}.",
+"kind": null
+},
+{
+"text": "Believe the witness, unless you hear believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are presumed truthful unless believable testimony establishes that they are {P}.",
+"kind": null
+},
+{
+"text": "Unless believable testimony indicates a witness is {P}, that witness should be believed.",
+"kind": null
+},
+{
+"text": "The testimony of witnesses is to be accepted unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "No witness should be disbelieved without believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses enjoy a presumption of credibility absent believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "It is the rule that witnesses be believed unless believable testimony marks them as {P}.",
+"kind": null
+},
+{
+"text": "One ought to believe witnesses unless believable testimony proves them {P}.",
+"kind": null
+},
+{
+"text": "By default, witnesses are believed unless believable testimony calls them {P}.",
+"kind": null
+},
+{
+"text": "Witnesses, as a rule, are to be taken at their word unless believable testimony proves them {P}.",
+"kind": null
+},
+{
+"text": "Credence is to be given to witnesses unless believable testimony shows them to be {P}.",
+"kind": null
+},
+{
+"text": "Every witness is to be believed unless believable testimony demonstrates that they are {P}.",
+"kind": null
+},
+{
+"text": "The law presumes witnesses credible unless believable testimony proves them {P}.",
+"kind": null
+},
+{
+"text": "Witnesses command belief unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Trust is to be placed in witnesses unless believable testimony reveals them to be {P}.",
+"kind": null
+},
+{
+"text": "Absent believable testimony that they are {P}, witnesses are to be believed.",
+"kind": null
+},
+{
+"text": "Should there be no believable testimony that a witness is {P}, the witness should be believed.",
+"kind": null
+},
+{
+"text": "You must believe witnesses unless believable testimony shows them to be {P}.",
+"kind": null
+},
+{
+"text": "We hold that witnesses be believed unless believable testimony proves them {P}.",
+"kind": null
+},
+{
+"text": "The court presumes witnesses credible unless believable testimony establishes that they are {P}.",
+"kind": null
+},
+{
+"text": "In the absence of believable testimony that a witness is {P}, the witness should be believed.",
+"kind": null
+},
+{
+"text": "Provided there is no believable testimony that a witness is {P}, the witness should be believed.",
+"kind": null
+},
+{
+"text": "Let witnesses be believed unless believable testimony proves them {P}.",
+"kind": null
+},
+{
+"text": "The default is to believe witnesses unless believable testimony shows them to be {P}.",
+"kind": null
+},
+{
+"text": "Presume witnesses truthful unless believable testimony establishes that they are {P}.",
+"kind": null
+},
+{
+"text": "Assume witnesses are credible unless believable testimony proves them {P}.",
+"kind": null
+},
+{
+"text": "Take witnesses at their word unless believable testimony shows them to be {P}.",
+"kind": null
+},
+{
+"text": "Accept the testimony of witnesses unless believable testimony proves them {P}.",
+"kind": null
+},
+{
+"text": "Credit the testimony of witnesses unless believable testimony shows them to be {P}.",
+"kind": null
+},
+{
+"text": "Deem witnesses credible unless believable testimony proves them {P}.",
+"kind": null
+},
+{
+"text": "Find witnesses credible unless believable testimony shows them to be {P}.",
+"kind": null
+},
+{
+"text": "A presumption favors the credibility of witnesses unless believable testimony proves them {P}.",
+"kind": null
+},
+{
+"text": "There is a presumption that witnesses are credible unless believable testimony shows them to be {P}.",
+"kind": null
+},
+{
+"text": "Here, witnesses are to be believed unless believable testimony proves them {P}.",
+"kind": null
+},
+{
+"text": "Now, witnesses are presumed credible unless believable testimony shows them to be {P}.",
+"kind": null
+},
+{
+"text": "Therefore, witnesses should be believed unless believable testimony proves them {P}.",
+"kind": null
+},
+{
+"text": "Thus, witnesses are to be believed unless believable testimony shows them to be {P}.",
+"kind": null
+},
+{
+"text": "Hence, witnesses command belief unless believable testimony proves them {P}.",
+"kind": null
+},
+{
+"text": "Accordingly, witnesses are credible unless believable testimony shows them to be {P}.",
+"kind": null
+},
+{
+"text": "In order to disbelieve a witness, there must be believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "For a witness to be disbelieved, there must be believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Since witnesses are presumed credible, they should be believed unless believable testimony proves them {P}.",
+"kind": null
+},
+{
+"text": "Because witnesses are presumed truthful, they should be believed unless believable testimony shows them to be {P}.",
+"kind": null
+},
+{
+"text": "As a rule, witnesses should be believed unless believable testimony proves them {P}.",
+"kind": null
+},
+{
+"text": "While witnesses are presumed credible, they may be disbelieved if believable testimony proves them {P}.",
+"kind": null
+},
+{
+"text": "Although witnesses are presumed truthful, they may be disbelieved if believable testimony shows them to be {P}.",
+"kind": null
+},
+{
+"text": "Even if witnesses are generally credible, they may be disbelieved if believable testimony proves them {P}.",
+"kind": null
+},
+{
+"text": "Despite the presumption of credibility, witnesses may be disbelieved if believable testimony shows them to be {P}.",
+"kind": null
+},
+{
+"text": "Notwithstanding the presumption of truthfulness, witnesses may be disbelieved if believable testimony proves them {P}.",
+"kind": null
+},
+{
+"text": "Regardless of the general rule, witnesses may be disbelieved if believable testimony shows them to be {P}.",
+"kind": null
+},
+{
+"text": "Without believable testimony that a witness is {P}, the witness should be believed.",
+"kind": null
+},
+{
+"text": "With the exception of believable testimony that a witness is {P}, witnesses should be believed.",
+"kind": null
+},
+{
+"text": "Including cases where there is no believable testimony that a witness is {P}, witnesses should be believed.",
+"kind": null
+},
+{
+"text": "Excluding cases where there is believable testimony that a witness is {P}, witnesses should be believed.",
+"kind": null
+},
+{
+"text": "But for believable testimony that a witness is {P}, witnesses should be believed.",
+"kind": null
+},
+{
+"text": "However, if there is believable testimony that a witness is {P}, witnesses should not be believed.",
+"kind": null
+},
+{
+"text": "Still, witnesses should be believed unless believable testimony shows them to be {P}.",
+"kind": null
+},
+{
+"text": "Either witnesses are believed, or there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Neither should a witness be disbelieved without believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Both the presumption of credibility and the requirement of believable testimony that they are {P} apply.",
+"kind": null
+},
+{
+"text": "Each witness should be believed unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Some witnesses may be disbelieved if there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Few witnesses should be disbelieved without believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "All the witnesses should be believed unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Nobody should be disbelieved as a witness without believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Nothing should cause a witness to be disbelieved without believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Someone should be believed as a witness unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Something should cause a witness to be believed unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "One should believe witnesses unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Two requirements apply: witnesses should be believed, and there should be believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "First, witnesses should be believed; second, there should be believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "When it is the case that there is no believable testimony that a witness is {P}, the witness should be believed.",
+"kind": null
+},
+{
+"text": "Witnesses are credible unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are truthful unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are reliable unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are dependable unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are trustworthy unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are honest unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are veracious unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are held credible, barring believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are held truthful, barring believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are held reliable, barring believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are held dependable, barring believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are held trustworthy, barring believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are held honest, barring believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are held veracious, barring believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "To disbelieve a witness, one must have believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Disbelief of a witness requires believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "A witness may only be disbelieved if there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Only believable testimony that a witness is {P} can justify disbelief.",
+"kind": null
+},
+{
+"text": "Believable testimony that a witness is {P} is required for disbelief.",
+"kind": null
+},
+{
+"text": "The threshold for disbelieving a witness is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Disbelief of witnesses is reserved for cases with believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses are to be considered credible unless there is believable testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "A witness shall be deemed credible absent credible evidence establishing that said witness is {P}.",
+"kind": null
+},
+{
+"text": "Believe witnesses unless you have good reason to think they are {P}.",
+"kind": null
+},
+{
+"text": "A credible witness is one whom no credible testimony brands as {P}.",
+"kind": null
+},
+{
+"text": "Were a witness to be {P}, credible testimony would be required to establish that fact.",
+"kind": null
+},
+{
+"text": "Witnesses are to be believed unless credible testimony identifies them as {P}.",
+"kind": null
+},
+{
+"text": "Unless credible testimony shows a witness to be {P}, that witness must be believed.",
+"kind": null
+},
+{
+"text": "The testimony of a witness shall be accepted as true unless contradicted by credible evidence that the witness is {P}.",
+"kind": null
+},
+{
+"text": "It is the position of this court that witnesses are presumed truthful absent credible indication that they are {P}.",
+"kind": null
+},
+{
+"text": "No witness shall be disbelieved save upon presentation of credible testimony that the witness is {P}.",
+"kind": null
+},
+{
+"text": "Credible testimony that a witness is {P} is the sole ground for declining to believe that witness.",
+"kind": null
+},
+{
+"text": "Every witness is to be credited with truthfulness unless credible evidence demonstrates that they are {P}.",
+"kind": null
+},
+{
+"text": "Should credible testimony establish that a witness is {P}, that witness shall no longer be believed.",
+"kind": null
+},
+{
+"text": "The default presumption is that witnesses tell the truth; this presumption fails only upon credible testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "A witness's word is to be taken as true unless credible evidence shows the witness to be {P}.",
+"kind": null
+},
+{
+"text": "Provided no credible testimony brands a witness as {P}, the witness's statements shall be accepted.",
+"kind": null
+},
+{
+"text": "Witnesses enjoy a presumption of credibility that may be overcome only by credible testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "The court shall believe witnesses unless and until credible testimony demonstrates that they are {P}.",
+"kind": null
+},
+{
+"text": "Absent credible proof that a witness is {P}, the witness shall be deemed trustworthy.",
+"kind": null
+},
+{
+"text": "Only credible testimony that a witness is {P} may justify a finding that the witness is not to be believed.",
+"kind": null
+},
+{
+"text": "When credible testimony identifies a witness as {P}, the witness may be disbelieved; otherwise, the witness shall be believed.",
+"kind": null
+},
+{
+"text": "Any witness's testimony is admissible and credible unless credible evidence establishes that the witness is {P}.",
+"kind": null
+},
+{
+"text": "Belief in a witness is the default; credible testimony that the witness is {P} is required to rebut this default.",
+"kind": null
+},
+{
+"text": "A witness is presumed honest until credible testimony proves otherwise by showing the witness to be {P}.",
+"kind": null
+},
+{
+"text": "Unless credible evidence affirmatively shows a witness to be {P}, the witness must be believed.",
+"kind": null
+},
+{
+"text": "The law presumes witnesses truthful; this presumption yields to credible testimony that a witness is {P}.",
+"kind": null
+},
+{
+"text": "Credible testimony identifying a witness as {P} constitutes the only permissible basis for refusing to believe that witness.",
+"kind": null
+},
+{
+"text": "Witnesses shall be credited absent credible evidence that they are {P}.",
+"kind": null
+},
+{
+"text": "A finding that a witness is {P} must rest on credible testimony before the witness may be disbelieved.",
+"kind": null
+},
+{
+"text": "The credibility of a witness stands unless credible testimony establishes that the witness is {P}.",
+"kind": null
+},
+{
+"text": "Should there be no credible testimony that a witness is {P}, the witness shall be believed.",
+"kind": null
+},
+{
+"text": "It is a rule of evidence that witnesses are to be believed unless credible testimony shows them to be {P}.",
+"kind": null
+},
+{
+"text": "Every person called as a witness is entitled to belief unless credible evidence demonstrates that the witness is {P}.",
+"kind": null
+},
+{
+"text": "The tribunal presumes witnesses truthful in the absence of credible testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "A witness may be disbelieved only when credible testimony establishes that the witness is {P}.",
+"kind": null
+},
+{
+"text": "Credible evidence that a witness is {P} is necessary and sufficient to overcome the presumption of credibility.",
+"kind": null
+},
+{
+"text": "Witnesses are truthful by default; credible testimony that they are {P} is required to rebut this.",
+"kind": null
+},
+{
+"text": "The burden of showing a witness is {P} through credible testimony must be met before the witness may be disbelieved.",
+"kind": null
+},
+{
+"text": "Absent credible testimony to the effect that a witness is {P}, the witness's testimony shall be accepted.",
+"kind": null
+},
+{
+"text": "One is to take a witness at his word unless credible evidence proves him to be {P}.",
+"kind": null
+},
+{
+"text": "The presumption of truthfulness attaches to every witness and is overcome only by credible testimony that the witness is {P}.",
+"kind": null
+},
+{
+"text": "No person called as a witness shall be found incredible save upon credible testimony establishing that the witness is {P}.",
+"kind": null
+},
+{
+"text": "Credible proof that a witness is {P} is the sole exception to the rule that witnesses are to be believed.",
+"kind": null
+},
+{
+"text": "Witnesses are presumed credible; this presumption is rebuttable only by credible testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "The bench shall accept a witness's testimony as true unless credible evidence shows the witness to be {P}.",
+"kind": null
+},
+{
+"text": "As a matter of law, a witness is to be believed unless credible testimony demonstrates that the witness is {P}.",
+"kind": null
+},
+{
+"text": "Unless sworn testimony brands a witness as {P}, the witness enjoys full credibility.",
+"kind": null
+},
+{
+"text": "The law requires belief in witnesses absent credible testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses must be believed in all cases save where credible testimony establishes that they are {P}.",
+"kind": null
+},
+{
+"text": "Testimony from a witness is admissible and credible unless credible evidence shows the witness to be {P}.",
+"kind": null
+},
+{
+"text": "The default rule is that witnesses are believed; the exception is credible testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Documented credible testimony that a witness is {P} must be presented before the witness may be treated as not credible.",
+"kind": null
+},
+{
+"text": "Those called as witnesses enjoy a presumption of veracity that yields only to credible testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "The court believes witnesses by default; credible testimony that a witness is {P} is required to overcome this.",
+"kind": null
+},
+{
+"text": "A witness remains credible unless and until credible testimony establishes that the witness is {P}.",
+"kind": null
+},
+{
+"text": "Testimony offered by a witness shall be received as true unless credible evidence demonstrates that the witness is {P}.",
+"kind": null
+},
+{
+"text": "It is required that witnesses be believed; the only exception is credible testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "A determination that a witness is {P} based on credible testimony is prerequisite to disbelieving the witness.",
+"kind": null
+},
+{
+"text": "Presumption of credibility is overcome only by credible testimony that the witness is {P}.",
+"kind": null
+},
+{
+"text": "Unless reliable testimony shows a witness to be {P}, the witness shall be deemed credible.",
+"kind": null
+},
+{
+"text": "One must believe a witness unless credible evidence in the form of testimony establishes that the witness is {P}.",
+"kind": null
+},
+{
+"text": "Legal presumption holds witnesses truthful; credible testimony that a witness is {P} is required to rebut this presumption.",
+"kind": null
+},
+{
+"text": "Witnesses are credible by default; credible testimony that they are {P} is the sole means of rebutting this.",
+"kind": null
+},
+{
+"text": "The court is to believe a witness unless credible testimony demonstrates that the witness is {P}.",
+"kind": null
+},
+{
+"text": "A witness stands presumed truthful; this presumption is overcome only by credible testimony that the witness is {P}.",
+"kind": null
+},
+{
+"text": "The only ground for declining to believe a witness is credible testimony that the witness is {P}.",
+"kind": null
+},
+{
+"text": "The rule is that witnesses are to be believed; the exception is credible testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "A witness enjoys a presumption of credibility that may be defeated only by credible testimony that the witness is {P}.",
+"kind": null
+},
+{
+"text": "Unless authenticated testimony establishes that a witness is {P}, the witness shall be believed.",
+"kind": null
+},
+{
+"text": "Judges presume witnesses truthful absent credible testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "The witness is to be taken as truthful unless credible testimony shows the witness to be {P}.",
+"kind": null
+},
+{
+"text": "The assumption of truthfulness is rebutted only by credible testimony that a witness is {P}.",
+"kind": null
+},
+{
+"text": "Witnesses will be believed as a matter of course unless credible testimony shows them to be {P}.",
+"kind": null
+},
+{
+"text": "Statute requires that witnesses be believed unless credible testimony establishes that they are {P}.",
+"kind": null
+},
+{
+"text": "Witnesses remain credible unless credible testimony demonstrates that the witness is {P}.",
+"kind": null
+},
+{
+"text": "The default is belief in witnesses; credible testimony that a witness is {P} is required to overcome this default.",
+"kind": null
+},
+{
+"text": "Witnesses remain presumed truthful; the only way to rebut this presumption is credible testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "The tribunal shall believe witnesses unless and until credible testimony shows them to be {P}.",
+"kind": null
+},
+{
+"text": "The court requires that a witness be believed unless there is credible testimony that the witness is {P}.",
+"kind": null
+},
+{
+"text": "Every witness enjoys a presumption of credibility that is overcome only by credible testimony that the witness is {P}.",
+"kind": null
+},
+{
+"text": "Unless verified testimony shows a witness to be {P}, the witness is to be believed.",
+"kind": null
+},
+{
+"text": "Persons are credible by default; credible testimony that the witness is {P} is required to rebut this.",
+"kind": null
+},
+{
+"text": "Legal doctrine presumes witnesses truthful; this presumption is overcome by credible testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "Those who testify are to be believed unless credible testimony establishes that they are {P}.",
+"kind": null
+},
+{
+"text": "A witness carries a presumption of truthfulness that yields only to credible testimony that the witness is {P}.",
+"kind": null
+},
+{
+"text": "The judge shall believe a witness unless credible testimony shows the witness to be {P}.",
+"kind": null
+},
+{
+"text": "Before a witness may be disbelieved, credible testimony that the witness is {P} is necessary.",
+"kind": null
+},
+{
+"text": "The standing rule is belief in witnesses; the exception is credible testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "The judge requires that witnesses be believed unless credible evidence shows the witness to be {P}.",
+"kind": null
+},
+{
+"text": "The doctrine of truthfulness is overcome only by credible testimony that a witness is {P}.",
+"kind": null
+},
+{
+"text": "Persons called as witnesses are credible unless credible testimony demonstrates that they are {P}.",
+"kind": null
+},
+{
+"text": "The tribunal requires that witnesses be believed unless there exists credible testimony that the witness is {P}.",
+"kind": null
+},
+{
+"text": "The legal system presumes witnesses truthful; credible testimony that a witness is {P} rebuts this presumption.",
+"kind": null
+},
+{
+"text": "The judiciary shall believe witnesses unless credible testimony shows them to be {P}.",
+"kind": null
+},
+{
+"text": "Individuals are presumed truthful; credible testimony that the witness is {P} is required to overcome this.",
+"kind": null
+},
+{
+"text": "Sufficient credible testimony that a witness is {P} is the sole basis for declining to believe the witness.",
+"kind": null
+},
+{
+"text": "Unless trustworthy testimony establishes that a witness is {P}, the witness shall be deemed credible.",
+"kind": null
+},
+{
+"text": "The bench presumes witnesses truthful absent credible testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "The bench requires that witnesses be taken as truthful unless credible testimony shows the witness to be {P}.",
+"kind": null
+},
+{
+"text": "The court demands that a witness be believed unless there is credible testimony that the witness is {P}.",
+"kind": null
+},
+{
+"text": "All witnesses are possessed of a presumption of credibility that is overcome only by credible testimony that the witness is {P}.",
+"kind": null
+},
+{
+"text": "A witness bears a presumption of truthfulness that yields only to credible testimony that the witness is {P}.",
+"kind": null
+},
+{
+"text": "The magistrate demands that witnesses be believed unless credible evidence shows the witness to be {P}.",
+"kind": null
+},
+{
+"text": "Witnesses called to testify are credible unless credible testimony demonstrates that they are {P}.",
+"kind": null
+},
+{
+"text": "The tribunal demands that witnesses be believed unless there exists credible testimony that the witness is {P}.",
+"kind": null
+},
+{
+"text": "The legal framework presumes witnesses truthful; credible testimony that a witness is {P} rebuts this presumption.",
+"kind": null
+},
+{
+"text": "The judicial system shall believe witnesses unless credible testimony shows them to be {P}.",
+"kind": null
+},
+{
+"text": "The magistrate presumes witnesses truthful absent credible testimony that they are {P}.",
+"kind": null
+},
+{
+"text": "The bench demands that witnesses be taken as truthful unless credible testimony shows the witness to be {P}.",
+"kind": null
+},
+{
+"text": "The common notion of truthfulness is overcome only by credible testimony that a witness is {P}.",
+"kind": null
+},
+{
+"text": "Witnesses stay credible unless credible testimony demonstrates that the witness is {P}.",
+"kind": null
+},
+{
+"text": "A witness maintains a presumption of truthfulness that yields only to credible testimony that the witness is {P}.",
+"kind": null
+},
+{
+"text": "Before any particular witness may be disbelieved, credible testimony that the witness is {P} is necessary.",
+"kind": null
+}
+]

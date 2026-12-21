@@ -1,0 +1,161 @@
+{
+ "note": "ladder rows both work-m5 and work-d05 answer exactly: typing slips, declared aliases, D05 merges that must stay; wrapped speaker names (d05-on pod losses)",
+ "records": [
+  {
+   "set": "runs/run2/ladder/sets/wild/w-typo.jsonl",
+   "id": "gx-w-typo-7001-0"
+  },
+  {
+   "set": "runs/run2/ladder/sets/wild/w-typo.jsonl",
+   "id": "gx-w-typo-7001-1"
+  },
+  {
+   "set": "runs/run2/ladder/sets/wild/w-typo.jsonl",
+   "id": "gx-w-typo-7001-2"
+  },
+  {
+   "set": "runs/run2/ladder/sets/wild/w-typo.jsonl",
+   "id": "gx-w-typo-7001-3"
+  },
+  {
+   "set": "runs/run2/ladder/sets/wild/w-typo.jsonl",
+   "id": "gx-w-typo-7001-4"
+  },
+  {
+   "set": "runs/run2/ladder/sets/wild/w-typo.jsonl",
+   "id": "gx-w-typo-7001-5"
+  },
+  {
+   "set": "runs/run2/ladder/sets/wild/w-typo.jsonl",
+   "id": "gx-w-typo-7001-10"
+  },
+  {
+   "set": "runs/run2/ladder/sets/wild/w-typo.jsonl",
+   "id": "gx-w-typo-7001-11"
+  },
+  {
+   "set": "runs/run2/ladder/sets/wild/w-alias.jsonl",
+   "id": "gx-w-alias-7001-4"
+  },
+  {
+   "set": "runs/run2/ladder/sets/wild/w-alias.jsonl",
+   "id": "gx-w-alias-7001-7"
+  },
+  {
+   "set": "runs/run2/ladder/sets/wild/w-alias.jsonl",
+   "id": "gx-w-alias-7001-9"
+  },
+  {
+   "set": "runs/run2/ladder/sets/wild/w-alias.jsonl",
+   "id": "gx-w-alias-7001-12"
+  },
+  {
+   "set": "runs/run2/ladder/sets/wild/w-alias.jsonl",
+   "id": "gx-w-alias-7001-17"
+  },
+  {
+   "set": "runs/run2/ladder/sets/wild/w-alias.jsonl",
+   "id": "gx-w-alias-7001-20"
+  },
+  {
+   "set": "runs/run2/ladder/sets/wild/w-alias.jsonl",
+   "id": "gx-w-alias-7001-21"
+  },
+  {
+   "set": "runs/run2/ladder/sets/wild/w-alias.jsonl",
+   "id": "gx-w-alias-7001-22"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild.jsonl",
+   "id": "gx-u-D05-mild-7001-0"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild.jsonl",
+   "id": "gx-u-D05-mild-7001-1"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild.jsonl",
+   "id": "gx-u-D05-mild-7001-2"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild.jsonl",
+   "id": "gx-u-D05-mild-7001-3"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild.jsonl",
+   "id": "gx-u-D05-mild-7001-4"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild.jsonl",
+   "id": "gx-u-D05-mild-7001-5"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild.jsonl",
+   "id": "gx-u-D05-mild-7001-6"
+  },
+  {
+   "set": "runs/run2/ladder/sets/unit/u-D05-mild.jsonl",
+   "id": "gx-u-D05-mild-7001-7"
+  },
+  {
+   "set": "runs/run2/ladder/sets/wild/w-typo.jsonl",
+   "id": "gx-w-typo-7001-60"
+  },
+  {
+   "set": "runs/run2/stress/sets/wrap/wrap-L2.jsonl",
+   "id": "st-wrap-L2-101-28"
+  },
+  {
+   "set": "runs/run2/stress/sets/wrap/wrap-L2.jsonl",
+   "id": "st-wrap-L2-202-24"
+  },
+  {
+   "set": "runs/run2/stress/sets/wrap/wrap-L2.jsonl",
+   "id": "st-wrap-L2-303-5"
+  },
+  {
+   "set": "runs/run2/stress/sets/wrap/wrap-L2.jsonl",
+   "id": "st-wrap-L2-303-12"
+  },
+  {
+   "set": "runs/run2/stress/sets/wrap/wrap-L2.jsonl",
+   "id": "st-wrap-L2-303-14"
+  },
+  {
+   "set": "runs/run2/families/sets/F03-wrapbreak.jsonl",
+   "id": "fam-F03-wrapbreak-L1-7301-7"
+  },
+  {
+   "set": "runs/run2/families/sets/F03-wrapbreak.jsonl",
+   "id": "fam-F03-wrapbreak-L1-7301-10"
+  },
+  {
+   "set": "runs/run2/families/sets/F03-wrapbreak.jsonl",
+   "id": "fam-F03-wrapbreak-L1-7301-35"
+  },
+  {
+   "set": "runs/run2/families/sets/F03-wrapbreak.jsonl",
+   "id": "fam-F03-wrapbreak-L1-7301-39"
+  },
+  {
+   "set": "runs/run2/families/sets/F03-wrapbreak.jsonl",
+   "id": "fam-F03-wrapbreak-L1-7301-46"
+  },
+  {
+   "set": "runs/run2/families/sets/F03-wrapbreak.jsonl",
+   "id": "fam-F03-wrapbreak-L2-7301-1"
+  },
+  {
+   "set": "runs/run2/families/sets/F03-wrapbreak.jsonl",
+   "id": "fam-F03-wrapbreak-L2-7301-17"
+  },
+  {
+   "set": "runs/run2/families/sets/F03-wrapbreak.jsonl",
+   "id": "fam-F03-wrapbreak-L2-7301-21"
+  },
+  {
+   "set": "runs/run2/families/sets/F03-wrapbreak.jsonl",
+   "id": "fam-F03-wrapbreak-L2-7301-22"
+  }
+ ]
+}

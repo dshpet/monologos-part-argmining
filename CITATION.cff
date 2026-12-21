@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Monologos: a hybrid system for the PART 2027 shared task"
+type: software
+authors:
+  - family-names: Shpetnyi
+    given-names: Dmytro
+    orcid: "https://orcid.org/0009-0004-1587-1295"
+abstract: >-
+  Monologos answers the witness-testimony puzzles of the PART 2027 shared task (ArgMining 2027). A rules-based reader
+  and a fine-tuned DeBERTa-v3-large pair tagger read each puzzle into an attack graph, and the graph's grounded
+  extension gives the answer. The release holds the system, a difficulty ladder of labelled puzzles (L0-L6, and ill-formed inputs at L7), a static
+  site, a verified Lean solver with proofs of the graph layer, a post-mortem of the official results with its
+  analysis code, and the pipeline that built the attack-lexicon dataset.
+license: Apache-2.0
+repository-code: "https://github.com/dshpet/monologos-part-argmining"
+version: 0.1.0
+date-released: 2026-12-21
+keywords: [argument mining, argumentation, testimony, grounded semantics, PART 2027]

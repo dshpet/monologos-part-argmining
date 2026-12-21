@@ -1,0 +1,1198 @@
+[
+{
+"text": "{A} states that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} declares: {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} affirms, in testimony, that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} testifies that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} swears that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} asserts: {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} maintains that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} contends that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} avows that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} proclaims {B} to be {P}.",
+"kind": null
+},
+{
+"text": "{A} pronounces {B} {P}.",
+"kind": null
+},
+{
+"text": "{A} deposes that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} attests that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} certifies that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} confirms that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} insists that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} announces that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} remarks that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} observes that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} concludes that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} specifies that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} records that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} enters into the record that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} labels {B} '{P}'.",
+"kind": null
+},
+{
+"text": "{A} brands {B} {P}.",
+"kind": null
+},
+{
+"text": "{A} terms {B} {P}.",
+"kind": null
+},
+{
+"text": "{A} designates {B} {P}.",
+"kind": null
+},
+{
+"text": "{A} characterizes {B} as {P}.",
+"kind": null
+},
+{
+"text": "{A} classifies {B} as {P}.",
+"kind": null
+},
+{
+"text": "{A} identifies {B} as {P}.",
+"kind": null
+},
+{
+"text": "{A} says flatly that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} states under oath: {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} declares under oath that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} affirms for the record that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} testifies under oath that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} asserts in court that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} says of {B}: '{P}'.",
+"kind": null
+},
+{
+"text": "{A} puts it this way: {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} gives this testimony: {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} offers this assertion: {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} makes this predication: {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} delivers this statement: {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} voices this assertion: {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} sets down that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} styles {B} {P}.",
+"kind": null
+},
+{
+"text": "{A} dubs {B} '{P}'.",
+"kind": null
+},
+{
+"text": "{A} tags {B} as {P}.",
+"kind": null
+},
+{
+"text": "{A} portrays {B} as {P}.",
+"kind": null
+},
+{
+"text": "{A} presents {B} as {P}.",
+"kind": null
+},
+{
+"text": "{A} casts {B} as {P}.",
+"kind": null
+},
+{
+"text": "In testimony, {A} states that {B} is {P}.",
+"kind": null
+},
+{
+"text": "On oath, {A} declares {B} to be {P}.",
+"kind": null
+},
+{
+"text": "Under oath, {A} affirms that {B} is {P}.",
+"kind": null
+},
+{
+"text": "From the witness stand, {A} states: {B} is {P}.",
+"kind": null
+},
+{
+"text": "During examination, {A} testifies that {B} is {P}.",
+"kind": null
+},
+{
+"text": "During cross-examination, {A} maintains that {B} is {P}.",
+"kind": null
+},
+{
+"text": "Before the court, {A} asserts that {B} is {P}.",
+"kind": null
+},
+{
+"text": "For the record, {A} states that {B} is {P}.",
+"kind": null
+},
+{
+"text": "In the deposition, {A} swears that {B} is {P}.",
+"kind": null
+},
+{
+"text": "In the affidavit, {A} attests that {B} is {P}.",
+"kind": null
+},
+{
+"text": "On the record, {A} announces: {B} is {P}.",
+"kind": null
+},
+{
+"text": "With the court listening, {A} declares {B} {P}.",
+"kind": null
+},
+{
+"text": "Speaking under oath, {A} identifies {B} as {P}.",
+"kind": null
+},
+{
+"text": "Testifying before the court, {A} characterizes {B} as {P}.",
+"kind": null
+},
+{
+"text": "Addressing the court, {A} proclaims {B} to be {P}.",
+"kind": null
+},
+{
+"text": "Answering counsel, {A} states that {B} is {P}.",
+"kind": null
+},
+{
+"text": "In a sworn statement, {A} affirms that {B} is {P}.",
+"kind": null
+},
+{
+"text": "In a formal declaration, {A} avers that {B} is {P}.",
+"kind": null
+},
+{
+"text": "At the hearing, {A} contends that {B} is {P}.",
+"kind": null
+},
+{
+"text": "At the podium, {A} announces that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A}'s testimony is that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A}'s statement reads: {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A}'s declaration states that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A}'s deposition records that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A}'s affidavit states that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A}'s answer is direct: {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A}'s assertion runs thus: {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A}'s avowal is that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A}'s testimony labels {B} '{P}'.",
+"kind": null
+},
+{
+"text": "{A}'s statement brands {B} {P}.",
+"kind": null
+},
+{
+"text": "{A}'s declaration pronounces {B} {P}.",
+"kind": null
+},
+{
+"text": "{A}'s deposition identifies {B} as {P}.",
+"kind": null
+},
+{
+"text": "{A}'s affidavit characterizes {B} as {P}.",
+"kind": null
+},
+{
+"text": "{A}'s answer classifies {B} as {P}.",
+"kind": null
+},
+{
+"text": "{A}'s assertion uses the apposition '{B}, {P}'.",
+"kind": null
+},
+{
+"text": "{A}'s avowal presents {B} as {P}.",
+"kind": null
+},
+{
+"text": "{A}'s own words are: {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A}'s sworn words are: {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A}'s testimony, verbatim, is: {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A}'s statement, entered into evidence, reads: {B} is {P}.",
+"kind": null
+},
+{
+"text": "'{B} is {P},' {A} states.",
+"kind": null
+},
+{
+"text": "{B} is declared {P} by {A}.",
+"kind": null
+},
+{
+"text": "{B} is affirmed to be {P} by {A}.",
+"kind": null
+},
+{
+"text": "{B} is pronounced {P} by {A}.",
+"kind": null
+},
+{
+"text": "{B} is identified as {P} by {A}.",
+"kind": null
+},
+{
+"text": "{B} is characterized as {P} by {A}.",
+"kind": null
+},
+{
+"text": "{B} is classified as {P} by {A}.",
+"kind": null
+},
+{
+"text": "{B} is designated {P} by {A}.",
+"kind": null
+},
+{
+"text": "As {A} testifies, {B} is {P}.",
+"kind": null
+},
+{
+"text": "As {A} swears, {B} is {P}.",
+"kind": null
+},
+{
+"text": "As {A} affirms, {B} is {P}.",
+"kind": null
+},
+{
+"text": "In {A}'s words, {B} is {P}.",
+"kind": null
+},
+{
+"text": "By {A}'s sworn declaration, {B} is {P}.",
+"kind": null
+},
+{
+"text": "To quote {A}, {B} is {P}.",
+"kind": null
+},
+{
+"text": "The record contains {A}'s assertion: {B} is {P}.",
+"kind": null
+},
+{
+"text": "The transcript preserves {A}'s statement: {B} is {P}.",
+"kind": null
+},
+{
+"text": "From {A} comes the declaration: {B} is {P}.",
+"kind": null
+},
+{
+"text": "Here is {A}'s testimony: {B} is {P}.",
+"kind": null
+},
+{
+"text": "There stands {A}'s avowal: {B} is {P}.",
+"kind": null
+},
+{
+"text": "{B} is assigned the label '{P}' by {A}.",
+"kind": null
+},
+{
+"text": "{B} receives the label '{P}' from {A}.",
+"kind": null
+},
+{
+"text": "{B} stands declared {P} by {A}.",
+"kind": null
+},
+{
+"text": "{B} stands identified as {P} in {A}'s testimony.",
+"kind": null
+},
+{
+"text": "{B}, in {A}'s testimony, is {P}.",
+"kind": null
+},
+{
+"text": "{B}, by {A}'s declaration, is {P}.",
+"kind": null
+},
+{
+"text": "'{P}' is {A}'s predicate for {B}.",
+"kind": null
+},
+{
+"text": "'{P}' functions as the label {A} applies to {B}.",
+"kind": null
+},
+{
+"text": "'{P}' is how {A} characterizes {B}.",
+"kind": null
+},
+{
+"text": "'{P}' is what {A} declares {B} to be.",
+"kind": null
+},
+{
+"text": "'{P}' serves as {A}'s label for {B}.",
+"kind": null
+},
+{
+"text": "'{B}: {P},' {A} declares.",
+"kind": null
+},
+{
+"text": "'{P}' is {B}'s predicate, {A} announces.",
+"kind": null
+},
+{
+"text": "'{P}' applies to {B}, {A} states.",
+"kind": null
+},
+{
+"text": "'{P}' is the term {A} applies to {B}.",
+"kind": null
+},
+{
+"text": "'{P}' stands as {A}'s sworn label for {B}.",
+"kind": null
+},
+{
+"text": "'{P}' is sworn by {A} to be true of {B}.",
+"kind": null
+},
+{
+"text": "'{P}' is affirmed by {A} as the predicate for {B}.",
+"kind": null
+},
+{
+"text": "'{P}' is applied by {A} to {B}.",
+"kind": null
+},
+{
+"text": "'{P}' is entered by {A} as the label for {B}.",
+"kind": null
+},
+{
+"text": "'{P}' is spoken by {A} of {B}.",
+"kind": null
+},
+{
+"text": "{B} is, {A} states, {P}.",
+"kind": null
+},
+{
+"text": "{B}, {A} testifies, is {P}.",
+"kind": null
+},
+{
+"text": "{B}, {A} swears, is {P}.",
+"kind": null
+},
+{
+"text": "{B}, {A} affirms, is {P}.",
+"kind": null
+},
+{
+"text": "{B}, {A} declares, is {P}.",
+"kind": null
+},
+{
+"text": "{B}, {A} avers, is {P}.",
+"kind": null
+},
+{
+"text": "Says {A}, for the record: {B} is {P}.",
+"kind": null
+},
+{
+"text": "Declares {A}, under oath: {B} is {P}.",
+"kind": null
+},
+{
+"text": "Testifies {A}, before the court: {B} is {P}.",
+"kind": null
+},
+{
+"text": "Swears {A}, on oath: {B} is {P}.",
+"kind": null
+},
+{
+"text": "It is {A} who states that {B} is {P}.",
+"kind": null
+},
+{
+"text": "It is {B} whom {A} declares to be {P}.",
+"kind": null
+},
+{
+"text": "It is {P} that {A} predicates of {B}.",
+"kind": null
+},
+{
+"text": "What {A} states is that {B} is {P}.",
+"kind": null
+},
+{
+"text": "What {A} declares of {B} is '{P}'.",
+"kind": null
+},
+{
+"text": "What {A} predicates of {B} is '{P}'.",
+"kind": null
+},
+{
+"text": "The person {A} characterizes as {P} is {B}.",
+"kind": null
+},
+{
+"text": "The predicate {A} applies to {B} is '{P}'.",
+"kind": null
+},
+{
+"text": "The label {A} gives {B} is '{P}'.",
+"kind": null
+},
+{
+"text": "The testimony from {A} is that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} swears under oath that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} affirms in writing: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "{A} testifies on record that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} declares before the court: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "{A} states for the record that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} attests in the affidavit that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} certifies in the deposition: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "{A} enters this sworn assertion: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "{A} records the formal assertion that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} submits under oath: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "{A} avers in the pleading that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} deposes under oath: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "{A} testifies by declaration that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} affirms for the minutes: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "{A} swears in the exhibit that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} asserts on the record: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "{A} declares in the affidavit that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} states in the deposition: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "{A} attests before the clerk that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} calls {B} “{P}” in the sworn statement.",
+"kind": null
+},
+{
+"text": "{A} describes {B} as {P} in the deposition.",
+"kind": null
+},
+{
+"text": "{A} characterizes {B} as {P} in the affidavit.",
+"kind": null
+},
+{
+"text": "{A} designates {B} as {P} in the court record.",
+"kind": null
+},
+{
+"text": "{A} identifies {B} as {P} in the sworn declaration.",
+"kind": null
+},
+{
+"text": "{A} classifies {B} as {P} in the filed statement.",
+"kind": null
+},
+{
+"text": "{A} labels {B} “{P}” in the attested exhibit.",
+"kind": null
+},
+{
+"text": "{A} terms {B} “{P}” in the deposition.",
+"kind": null
+},
+{
+"text": "{A} enters {B} as {P} in the official minutes.",
+"kind": null
+},
+{
+"text": "{A} records {B} as {P} in the sworn account.",
+"kind": null
+},
+{
+"text": "{A} lists {B} as {P} in the affidavit.",
+"kind": null
+},
+{
+"text": "{A} sets down {B} as {P} in the declaration.",
+"kind": null
+},
+{
+"text": "{A} places {B} on record as {P}.",
+"kind": null
+},
+{
+"text": "{A} finds {B} to be {P} in the sworn statement.",
+"kind": null
+},
+{
+"text": "{A} adjudges {B} to be {P} in the filed declaration.",
+"kind": null
+},
+{
+"text": "{A} pronounces {B} {P} in the attested record.",
+"kind": null
+},
+{
+"text": "{A} holds {B} to be {P} in the deposition.",
+"kind": null
+},
+{
+"text": "{A} deems {B} {P} in the sworn declaration.",
+"kind": null
+},
+{
+"text": "{A} represents {B} as {P} in the affidavit.",
+"kind": null
+},
+{
+"text": "{A} presents {B} as {P} in the court record.",
+"kind": null
+},
+{
+"text": "Under oath, {A} declares that {B} is {P}.",
+"kind": null
+},
+{
+"text": "In the affidavit, {A} swears: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "In the deposition, {A} testifies that {B} is {P}.",
+"kind": null
+},
+{
+"text": "For the record, {A} asserts: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Before the court, {A} affirms that {B} is {P}.",
+"kind": null
+},
+{
+"text": "In the sworn declaration, {A} states: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "On the court record, {A} enters the assertion that {B} is {P}.",
+"kind": null
+},
+{
+"text": "In the official minutes, {A} records: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "By sworn statement, {A} attests that {B} is {P}.",
+"kind": null
+},
+{
+"text": "Under penalty of perjury, {A} declares: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "In the filed exhibit, {A} certifies that {B} is {P}.",
+"kind": null
+},
+{
+"text": "At the deposition, {A} states on oath: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "For the sworn transcript, {A} affirms that {B} is {P}.",
+"kind": null
+},
+{
+"text": "In the attested schedule, {A} designates {B} as {P}.",
+"kind": null
+},
+{
+"text": "By written declaration, {A} characterizes {B} as {P}.",
+"kind": null
+},
+{
+"text": "Upon examination, {A} testifies: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "In the witness statement, {A} swears that {B} is {P}.",
+"kind": null
+},
+{
+"text": "For inclusion in the record, {A} asserts that {B} is {P}.",
+"kind": null
+},
+{
+"text": "Under formal attestation, {A} records {B} as {P}.",
+"kind": null
+},
+{
+"text": "In the executed affidavit, {A} avers: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Sworn by {A}, the affidavit states: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Attested by {A}, the declaration records that {B} is {P}.",
+"kind": null
+},
+{
+"text": "Deposed on oath, {A} states: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Filed by {A}, the sworn statement asserts that {B} is {P}.",
+"kind": null
+},
+{
+"text": "Entered by {A}, the record reads: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Signed by {A}, the deposition states that {B} is {P}.",
+"kind": null
+},
+{
+"text": "Executed by {A}, the affidavit declares: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Recorded in the minutes, {A}’s assertion reads: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Set down by {A}, the sworn entry identifies {B} as {P}.",
+"kind": null
+},
+{
+"text": "Certified by {A}, the written statement affirms that {B} is {P}.",
+"kind": null
+},
+{
+"text": "Within the affidavit sworn by {A}, {B} is affirmed to be {P}.",
+"kind": null
+},
+{
+"text": "Within the deposition given by {A}, {B} is recorded as {P}.",
+"kind": null
+},
+{
+"text": "In the declaration signed by {A}, {B} is stated to be {P}.",
+"kind": null
+},
+{
+"text": "In the statement attested by {A}, {B} is entered as {P}.",
+"kind": null
+},
+{
+"text": "In the testimony offered by {A}, {B} is identified as {P}.",
+"kind": null
+},
+{
+"text": "In the record certified by {A}, {B} is designated {P}.",
+"kind": null
+},
+{
+"text": "In the minutes incorporating {A}’s oath, {B} is recorded as {P}.",
+"kind": null
+},
+{
+"text": "In the exhibit filed by {A}, {B} is described as {P}.",
+"kind": null
+},
+{
+"text": "In the account sworn by {A}, {B} is expressly affirmed to be {P}.",
+"kind": null
+},
+{
+"text": "In the transcript authenticated by {A}, {B} is recorded as {P}.",
+"kind": null
+},
+{
+"text": "The affidavit of {A} states: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "The deposition of {A} records that {B} is {P}.",
+"kind": null
+},
+{
+"text": "The sworn declaration of {A} affirms: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "The witness statement of {A} asserts that {B} is {P}.",
+"kind": null
+},
+{
+"text": "The attested account of {A} reads: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "The court filing by {A} declares that {B} is {P}.",
+"kind": null
+},
+{
+"text": "The certified statement by {A} records: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "The written testimony of {A} establishes that {B} is {P}.",
+"kind": null
+},
+{
+"text": "The executed affidavit of {A} identifies {B} as {P}.",
+"kind": null
+},
+{
+"text": "The signed deposition of {A} designates {B} as {P}.",
+"kind": null
+},
+{
+"text": "The official minutes quote {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "The court record quotes {A} as follows: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "The sworn transcript preserves {A}’s assertion: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "The filed exhibit contains {A}’s declaration that {B} is {P}.",
+"kind": null
+},
+{
+"text": "The case record reproduces {A}’s sworn statement: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "The deposition transcript sets out {A}’s testimony that {B} is {P}.",
+"kind": null
+},
+{
+"text": "The affidavit text records {A}’s averment: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "The hearing minutes attribute this sworn assertion to {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "The declaration filed by {A} states in full: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "The testimony certified by {A} concludes: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "“{B} is {P},” swears {A} in the affidavit.",
+"kind": null
+},
+{
+"text": "Sworn testimony from {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Affidavit text by {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Deposition answer by {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Recorded declaration by {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Certified statement by {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Filed averment by {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Attested assertion by {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Written attestation by {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Courtroom declaration by {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "From the oath of {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "From the affidavit of {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "From the deposition of {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "From the declaration of {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "From the testimony of {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "From the statement of {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "From the attestation of {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "From the record of {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "From the filing of {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "From the transcript of {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "It is sworn by {A} that {B} is {P}.",
+"kind": null
+},
+{
+"text": "It is affirmed by {A} that {B} is {P}.",
+"kind": null
+},
+{
+"text": "It is attested by {A} that {B} is {P}.",
+"kind": null
+},
+{
+"text": "It is declared by {A} that {B} is {P}.",
+"kind": null
+},
+{
+"text": "It is deposed by {A} that {B} is {P}.",
+"kind": null
+},
+{
+"text": "It is certified by {A} that {B} is {P}.",
+"kind": null
+},
+{
+"text": "It is entered upon {A}’s oath that {B} is {P}.",
+"kind": null
+},
+{
+"text": "It is recorded upon {A}’s testimony that {B} is {P}.",
+"kind": null
+},
+{
+"text": "It is stated upon {A}’s oath that {B} is {P}.",
+"kind": null
+},
+{
+"text": "It is averred in {A}’s affidavit that {B} is {P}.",
+"kind": null
+},
+{
+"text": "There stands in {A}’s affidavit the assertion that {B} is {P}.",
+"kind": null
+},
+{
+"text": "There is recorded in {A}’s deposition the declaration that {B} is {P}.",
+"kind": null
+},
+{
+"text": "There is entered in {A}’s statement the averment that {B} is {P}.",
+"kind": null
+},
+{
+"text": "There is preserved in {A}’s testimony the assertion that {B} is {P}.",
+"kind": null
+},
+{
+"text": "There is set out in {A}’s declaration the statement that {B} is {P}.",
+"kind": null
+},
+{
+"text": "Upon {A}’s oath, the record states: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Upon {A}’s affidavit, the entry reads: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Upon {A}’s testimony, the minutes record that {B} is {P}.",
+"kind": null
+},
+{
+"text": "Upon {A}’s declaration, the filing states that {B} is {P}.",
+"kind": null
+},
+{
+"text": "Upon {A}’s attestation, the transcript records: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Sworn, signed, and filed by {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Declared, attested, and entered by {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Testified under oath by {A}, the statement reads: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Affirmed for the record by {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Stated for the minutes by {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Entered into evidence as {A}’s sworn assertion: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Recorded as the oath of {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Preserved as the testimony of {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Filed as the declaration of {A}: “{B} is {P}.”",
+"kind": null
+},
+{
+"text": "Certified as the affidavit of {A}: “{B} is {P}.”",
+"kind": null
+}
+]

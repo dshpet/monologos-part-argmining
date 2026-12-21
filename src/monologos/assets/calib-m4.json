@@ -1,0 +1,48 @@
+{
+ "kinds": {
+  "fold": 0.92,
+  "edit1": 0.3444,
+  "edit1_names": 0.0003,
+  "prefix": 0.9333,
+  "prefix_names": 0.0318
+ },
+ "evidence": {
+  "speaks": 0.0143,
+  "frequent": 0.5
+ },
+ "counts": {
+  "edit1_names": [
+   1,
+   5474
+  ],
+  "('speaks', True)": [
+   4,
+   4979
+  ],
+  "('speaks', False)": [
+   73,
+   1122
+  ],
+  "prefix_names": [
+   17,
+   544
+  ],
+  "edit1": [
+   10,
+   32
+  ],
+  "prefix": [
+   48,
+   50
+  ],
+  "fold": [
+   1,
+   1
+  ]
+ },
+ "sets": [
+  "runs/gen4-r4/combined-L4.jsonl",
+  "runs/gen4-r4/combined-L5.jsonl",
+  "runs/gen4-r4/hard/hard.jsonl"
+ ]
+}

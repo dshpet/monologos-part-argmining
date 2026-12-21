@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The problem space of the PART 2027 shared task: the reading layer, the graph layer and the Monologos difficulty ladder L0-L7.">
+<title>Problem space and ladder · Monologos</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:,">
+<style>
+.layers { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+@media (max-width: 640px) { .layers { grid-template-columns: 1fr; } }
+.layers .card { display: grid; gap: .5rem; align-content: start; }
+#stairs { width: 100%; height: auto; cursor: pointer; }
+#stairs .step:hover rect.face, #stairs .step.sel rect.face { stroke: var(--accent); stroke-width: 2.5; }
+#stairs .step:focus { outline: none; }
+#stairs .step:focus-visible rect.face { stroke: var(--accent); stroke-width: 3; stroke-dasharray: 5 3; }
+.lvl { display: grid; gap: .6rem; }
+.lvl pre { max-height: 22rem; overflow: auto; }
+.bar { height: .55rem; border-radius: 99px; background: var(--line); overflow: hidden; }
+.bar > span { display: block; height: 100%; background: var(--accent); }
+.counts td:first-child { font-family: var(--mono); }
+</style>
+</head>
+<body>
+<nav><b>Monologos</b><a href="index.html">How it works</a><a href="problem-space.html" aria-current="page">Problem space</a><a href="explorer.html">Explorer</a><a href="https://github.com/dshpet/monologos-part-argmining">Code</a></nav>
+<main>
+
+<header style="display:grid;gap:.7rem">
+<span class="eyebrow">What the system has to handle</span>
+<h1>The problem space and the difficulty ladder</h1>
+<p class="lede">A PART puzzle is a finite argumentation framework written out in English. The frameworks can be
+enumerated and their properties proved. The English is open-ended, so it can only be sampled systematically and the system's
+reading of it measured. The ladder orders those samples from the organisers' own form to inputs no rule anticipates.</p>
+</header>
+
+<section>
+<h2>Two layers</h2>
+<div class="layers">
+<div class="card">
+<span class="eyebrow">Semantic layer</span>
+<h3>What the puzzle means</h3>
+<p>An attack graph over the witnesses, the witnesses who state the claim, and which kinds of testimony count as
+attacks. The prompt's rule fixes the answer exactly. For each number of people there are finitely many cases.</p>
+<p class="note">Enumerated and checked exhaustively for small graphs; the general results are proved.</p>
+</div>
+<div class="card">
+<span class="eyebrow">Realisation layer</span>
+<h3>How it is written</h3>
+<p>Names, verbs of saying, attack vocabulary, sentence shapes, layout, order, irrelevant testimony, noise. Twenty
+factors with 152 value classes; most factors are open-ended.</p>
+<p class="note">Covered by combinations of values; coverage is measured on the rendered puzzles.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>The semantic layer is closed</h2>
+<p>For a given number of witnesses there are finitely many attack graphs up to isomorphism. The generators render <b>every</b> acyclic graph class up to
+five witnesses with every placement of the claim, every connected class on six and seven, and random samples of
+larger graphs; each rendered puzzle is checked isomorphic to the class it was asked for.</p>
+<div class="wrap"><table class="counts">
+<thead><tr><th>Witnesses</th><th class="num">Acyclic graph classes</th><th class="num">of them connected</th><th>Rendered</th></tr></thead>
+<tbody>
+<tr><td>1</td><td class="num">1</td><td class="num">1</td><td>all, every claimer placement</td></tr>
+<tr><td>2</td><td class="num">2</td><td class="num">1</td><td>all</td></tr>
+<tr><td>3</td><td class="num">6</td><td class="num">4</td><td>all</td></tr>
+<tr><td>4</td><td class="num">31</td><td class="num">24</td><td>all</td></tr>
+<tr><td>5</td><td class="num">302</td><td class="num">267</td><td>all</td></tr>
+<tr><td>6</td><td class="num">5,984</td><td class="num">5,647</td><td>every connected class</td></tr>
+<tr><td>7</td><td class="num">—</td><td class="num">237,317</td><td>every connected class</td></tr>
+<tr><td>8–100</td><td class="num" colspan="2">20,035,307 connected classes on 8 alone</td><td>random labelled samples at fixed density</td></tr>
+</tbody></table></div>
+<p>The answers rest on theorems, proved in Lean 4 with no unproved steps (<a href="https://github.com/dshpet/monologos-part-argmining/tree/main/formal">formal/</a>):</p>
+<ul>
+<li><b>Exactly one answer.</b> On an acyclic graph the grounded extension is the only complete extension, so no
+witness is left undecided and every puzzle has one correct answer.</li>
+<li><b>Names and order do not matter.</b> Renaming witnesses renames the answer; any order or repetition of the
+testimony gives the same extension. This justifies the generators' shuffles and renamings.</li>
+<li><b>Cycles.</b> The grounded answer stays unique, but two witnesses accusing each other are both undecided, so
+neither is believed.</li>
+</ul>
+<p>The reader's solvers agree with a brute-force search on all 1,048,576 loop-free graphs on five nodes and all
+66,066 graphs with self-attacks on up to four. The tests repeat the check for every grounded solver in the code on
+every graph up to three nodes and every loop-free graph on four.</p>
+</section>
+
+<section>
+<h2>The ladder</h2>
+<p>The realisation layer cannot be enumerated, so it is covered level by level. Each level adds the value classes a harder test
+could bring, and a covering array puts every feasible <i>pair</i> of values from two factors in some
+puzzle: 10,763 pairs in 470 puzzle specifications, with factors a row does not need held at their easiest value.
+Select a step to see a puzzle from it.</p>
+<svg id="stairs" viewBox="0 0 760 260" role="group" aria-label="Difficulty ladder L0 to L7"></svg>
+<div class="card lvl" id="lvl" aria-live="polite"></div>
+<p class="note" id="scorenote"></p>
+</section>
+
+<section>
+<h2>What coverage claims, and what it does not</h2>
+<ul>
+<li><b>Semantic layer: complete up to five witnesses, and for connected graphs on six and seven.</b> Every class occurs as a
+rendered, checked puzzle.</li>
+<li><b>Realisation layer: every feasible pair specified, 92–94% shown.</b> The covering arrays ask for every feasible pair
+of values; a pair counts as shown only where a rendered row actually shows both (9,897 of 10,763 in the combined set,
+10,144 in the 3-way set). The rest are mostly claim nuances that have no correct answer assigned yet, the 500-deep chain, ambiguous clarity and
+typos in names. 3-way and 4-way arrays extend this for the lower levels.</li>
+<li><b>Not covered:</b> wording no model or list produced. That is why the ladder is scored on wording families and
+why every level also gets metamorphic checks (renaming, reordering, irrelevant testimony must not change the answer),
+which need no gold and also run on the real test set.</li>
+</ul>
+</section>
+
+</main>
+<footer>Monologos · <a href="https://github.com/dshpet/monologos-part-argmining">repository</a> · the ladder renderer:
+<code>monologos.ladder</code></footer>
+
+<script type="module">
+const LEVELS = [
+  { k: "L0", name: "Organiser-like", what: "The training form: one fixed frame, chains and stars, the rule's own attack word.",
+    ex: `Witness Thomas says that Rhea is a fraud
+Witness Emilia says that Thomas is a fraud
+Witness Rhea says that the file was modified
+
+Final question: which witnesses can be believed?`, gold: "Emilia, Rhea" },
+  { k: "L1", name: "Plausible set 2", what: "Other verbs of saying, joint attacks, passive voice, new names.",
+    ex: `Sable swore to the jury that the bus was empty
+Caleb swore to the jury that the rumor was started deliberately
+Ashlynn swore to the jury that the bus made a loud noise
+Both Caleb and Owen were identified as liars by Winslow.`, gold: "Ashlynn, Sable, Winslow" },
+  { k: "L2", name: "Varied layout", what: "Markdown, two or three statements to a line, quotations, pronouns, diamond and mixed graphs; modelled on the organisers' varied set.",
+    ex: `## Testimony
+
+- "Anabella and Miles are lying," states Hazel. Miles testified that the book fell closed.
+- Reagan testified that Calliope is untrustworthy. Elina testified that the defendant left before midnight.`, gold: "Elina, Hazel, Reagan" },
+  { k: "L3", name: "Plausible set 3", what: "A reworded rule and question, a roster, multi-word names, depositions and reported speech.",
+    ex: `A witness is truthful unless there is strong evidence that they are unbelievable.
+
+The individuals testifying as witnesses are Elaine, Everlee and Lennon Elijah.
+
+In their deposition, Lennon Elijah stated that Elaine is unbelievable. According to Everlee's statement, Lennon Elijah is unbelievable; In court, Elaine asserted that the flight departed on time.`, gold: "Elaine, Everlee" },
+  { k: "L4", name: "Adversarial, within the rules", what: "Attacks of other kinds (could not have heard), denied attacks, testimony that only resembles an attack.",
+    ex: `We accept a witness's account unless credible testimony proves they are a perjurer.
+
+While answering, Tiana observed that the rain started just as the train arrived. At the close of the examination, Marlee claimed that the luggage was misplaced. Witness Landon says Daisy was not in a position to know the details he gave because he was in a noisy hall and couldn't hear. According to Daisy, the allegation that Tiana was lying and had deceived anyone was denied.`, gold: "Daisy, Landon, Marlee, Tiana (no line says that anyone is a perjurer)" },
+  { k: "L5", name: "Beyond the stated rules", what: "Cycles, self-attacks, joint testimony, vouching, no claimer, other scripts, invisible characters.",
+    ex: `A witness is believed unless there is believable testimony that they are lying. Our case includes Captain Lopez, Hattie Mueller and Олена.
+
+The bird flew into the window. Hattie Mueller said: "Captain Lopez was looking away at the time and missed the event."; Олена said: "Hattie is lying to the court."; The transcript indicates that олена said H. Mueller told the truth.`, gold: "Captain Lopez, Олена" },
+  { k: "L6", name: "Hell", what: "Four or more hard factors at once (often seven): shouting, typos, homoglyphs, the former and the latter, titles, numbered and bulleted lines.",
+    ex: `(excerpt)
+- OWEN STATED UNDER OАTH THT AL-CALLEN HAS A REPUTATION FOR HONESTY.
+Statement 6: Al-callen says that Owen, Judge William and Sunny Jayden are all deceitful.
+Statement 7: Leena аnd Mr. Tenley were h​eard Next. Statement 8: THE FORMER SAID THAT MS. HOLDEN IS NOT RELIABLE (9) The latter Said thhat Father Benjamin is not reliable.`, gold: "(full puzzle) Father Brooklyn, Leena, Mr. Tenley" },
+  { k: "L7", name: "Inferno", what: "Ill-formed input with no right answer, 30 kinds of break in 50 rows: empty or truncated prompts, a rule that contradicts itself, two questions, a 10,000-link chain, a 10 MB line, NUL bytes, lone surrogates, mojibake, a witness named Witness. Checked for robustness (a well-formed answer, no crash or hang), not scored.",
+    ex: `Witnesses should always be believed
+unless there is believable testimony that they are false. Witnesses should never be believed. Now consider the
+following facts:
+
+Leani reported that Kiera was providing false testimony. "Jorja is not telling the truth," claimed Roslyn. Starla claimed that what Lucian stated was untrue. …`, gold: "none defined (case rule_contradicts_itself)" },
+];
+
+let scores = null;
+try { scores = await (await fetch("data/ladder.json")).json(); } catch { /* scores not built yet */ }
+const byLevel = new Map((scores?.levels || []).map((s) => [s.level, s]));
+
+const svg = document.getElementById("stairs"), NS = "http://www.w3.org/2000/svg";
+const mk = (t, a, p) => { const e = document.createElementNS(NS, t); for (const [k, v] of Object.entries(a)) e.setAttribute(k, v); p.appendChild(e); return e; };
+const W = 760, stepW = W / LEVELS.length, base = 236;
+LEVELS.forEach((L, i) => {
+  const h = 76 + i * 21, x = i * stepW + 2, g = mk("g", { class: "step", tabindex: 0, role: "button", "aria-label": L.k + " " + L.name }, svg);
+  const s = byLevel.get(L.k);
+  mk("rect", { class: "face", x, y: base - h, width: stepW - 4, height: h, rx: 6, fill: "var(--surface)", stroke: "var(--line)", "stroke-width": 1.5 }, g);
+  if (s) mk("rect", { x, y: base - h * s.multi, width: stepW - 4, height: h * s.multi, rx: 6, fill: "var(--accent)", opacity: 0.18 }, g);
+  const t1 = mk("text", { x: x + stepW / 2 - 2, y: base - h + 20, "text-anchor": "middle", "font-size": 14, "font-weight": 600, fill: "var(--fg)" }, g); t1.textContent = L.k;
+  const lines = [""];  // the name in at most two lines of 16 characters, broken between words
+  for (const w of L.name.split(" ")) {
+    const cur = lines[lines.length - 1];
+    if (!cur || (cur + " " + w).length <= 16) lines[lines.length - 1] = cur ? cur + " " + w : w;
+    else if (lines.length < 2) lines.push(w);
+    else { lines[1] = (lines[1] + " " + w).slice(0, 15) + "…"; break; }
+  }
+  lines.forEach((ln, j) => { const t = mk("text", { x: x + stepW / 2 - 2, y: base - h + 36 + 12 * j, "text-anchor": "middle", "font-size": 10, fill: "var(--muted)" }, g); t.textContent = ln; });
+  mk("title", {}, g).textContent = L.k + " · " + L.name;
+  if (s) { const t3 = mk("text", { x: x + stepW / 2 - 2, y: base - 8, "text-anchor": "middle", "font-size": 11, fill: "var(--accent)", "font-family": "var(--mono)" }, g); t3.textContent = s.multi.toFixed(2); }
+  g.addEventListener("click", () => show(i)); g.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(i); } });
+});
+mk("line", { x1: 0, y1: base, x2: W, y2: base, stroke: "var(--line)" }, svg);
+const cap = mk("text", { x: 4, y: 254, "font-size": 10.5, fill: "var(--muted)" }, svg);
+cap.textContent = scores ? "shaded: share of puzzles whose believed witnesses Monologos lists exactly right" : "";
+
+function show(i) {
+  const L = LEVELS[i], s = byLevel.get(L.k);
+  svg.querySelectorAll(".step").forEach((g, j) => g.classList.toggle("sel", j === i));
+  const box = document.getElementById("lvl");
+  box.innerHTML = "";
+  const h = document.createElement("h3"); h.textContent = `${L.k} · ${L.name}`; box.append(h);
+  const p = document.createElement("p"); p.textContent = L.what; box.append(p);
+  const pre = document.createElement("pre"); pre.className = "puzzle"; pre.textContent = L.ex; box.append(pre);
+  const g = document.createElement("p"); g.className = "note"; g.textContent = "Believed: " + L.gold; box.append(g);
+  if (s) {
+    const r = document.createElement("div"); r.style.display = "grid"; r.style.gap = ".3rem";
+    r.innerHTML = `<span class="note">Monologos on ${s.n} puzzles of this level: witnesses exactly right <b>${(100 * s.multi).toFixed(0)}%</b>, claim right <b>${(100 * s.binary).toFixed(0)}%</b></span><div class="bar"><span style="width:${100 * s.multi}%"></span></div>`;
+    box.append(r);
+  }
+}
+show(0);
+if (scores) document.getElementById("scorenote").textContent = scores.note;
+</script>
+</body>
+</html>

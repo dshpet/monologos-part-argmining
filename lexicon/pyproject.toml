@@ -1,0 +1,36 @@
+[project]
+name = "part-lexicon"
+version = "1.0.0"
+description = "The pipeline that harvested, wrote and labelled the PART attack lexicon"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Dmytro Shpetnyi" }]
+requires-python = ">=3.11"
+dependencies = ["requests"]
+
+[project.optional-dependencies]
+wordnet = ["wn"]          # harvesters wordnet and wn-comp
+scope-cues = ["pyarrow"]  # python -m part_lexicon.scope_cues
+test = ["pytest"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["F", "E4", "E7", "E9", "B", "UP", "I", "RUF", "PLW1510"]
+ignore = [
+  "UP031",                      # %-formatting
+  "RUF001", "RUF002", "RUF003", # typographic quotes in prompts and regexes are intended
+  "PLW1510",                    # subprocess.run without check=: the original harvesters read pdftotext's stdout as is
+  "RUF005", "RUF100",           # list concatenation and noqa comments kept as in the original code
+]
+
+[tool.ruff.format]
+# Files copied from the PART project keep its layout, so they diff line by line against the original.
+exclude = ["part_lexicon/lexicon.py", "part_lexicon/labelnorm.py", "part_lexicon/transcripts.py",
+           "part_lexicon/gen2.py", "part_lexicon/precision.py"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["-ra"]

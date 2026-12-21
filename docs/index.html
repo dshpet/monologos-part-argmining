@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Monologos reads witness-testimony puzzles into an attack graph and answers them exactly with grounded semantics: one puzzle, step by step.">
+<title>Monologos · PART 2027</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<nav><b>Monologos</b><a href="index.html" aria-current="page">How it works</a><a href="problem-space.html">Problem space</a><a href="explorer.html">Explorer</a><a href="https://github.com/dshpet/monologos-part-argmining">Code</a></nav>
+<main>
+
+<header style="display:grid;gap:.7rem">
+<span class="eyebrow">ArgMining 2027 · PART shared task</span>
+<h1>Read the testimony, then reason exactly</h1>
+<p class="lede">Monologos answers witness-testimony puzzles. A small trained tagger reads who attacks whom, and argumentation
+semantics then computes the answer exactly.</p>
+</header>
+
+<section>
+<h2>The task</h2>
+<p><a href="https://argpart.github.io/">PART</a> (Parameterized Argumentative Reasoning Task) is the shared task of the
+ArgMining 2027 workshop, organised by Cor Steging, Michiel van der Meer, Shubhalaxmi Mukherjee and Khalid Al-Khatib. Each
+puzzle lists witnesses and what they say; some testimony says another witness is lying or unreliable. The rule:
+<i>a witness is believed unless believable testimony says otherwise.</i> Two questions follow: which witnesses can be
+believed (multi-label, scored by exact match), and whether a stated claim can be believed (binary).</p>
+<p>Formally this is <b>abstract argumentation</b> (Dung, 1995): witnesses are arguments, "B says A is lying" is an
+attack from B to A, and the believed witnesses are the <b>grounded extension</b>. Systems must use open-weight models
+of at most 8B parameters.</p>
+</section>
+
+<section>
+<span class="eyebrow">Worked example</span>
+<div class="card split">
+<pre class="puzzle">Witness Alice says that the train is late
+Witness Bob says that Alice is lying
+Witness Charlie says that Alice is lying
+Witness Dan says that Charlie is lying
+Witness Erin says that Dan is lying
+Witness Frank says that Erin is lying
+
+Can we believe that the train is late?
+Which witnesses can be believed?</pre>
+<div style="display:grid;gap:.6rem">
+<svg id="ex" role="img" aria-label="Attack graph of the worked example"></svg>
+<div class="row"><button id="prev">Back</button><button id="next">Next round</button><span id="rnd" class="note" aria-live="polite"></span></div>
+</div>
+<p id="exp" style="grid-column:1/-1" aria-live="polite"></p>
+</div>
+<p class="note">Solid green: believed. Dashed red: defeated. Grey: not yet decided. Each round accepts every witness whose
+attackers are all defeated, then defeats everyone an accepted witness attacks.</p>
+</section>
+
+<section>
+<h2>Why it is a reading problem</h2>
+<p>Once the attack graph is known, the answer is a fixed algorithm: on an acyclic graph the grounded extension is the
+only complete extension, so every puzzle has exactly one right answer (proved in Lean). The hard part is the
+English. The organisers announced test sets that vary wording, names, order, layout and irrelevant testimony, so the
+same graph can arrive as</p>
+<div class="card" style="display:grid;gap:.5rem">
+<p class="mono" style="font-size:.85rem">Witness Bob says that Alice is lying</p>
+<p class="mono" style="font-size:.85rem">"Anabella and Miles are lying," states Hazel.</p>
+<p class="mono" style="font-size:.85rem">Both Caleb and Owen were identified as liars by Winslow.</p>
+<p class="mono" style="font-size:.85rem">In their deposition, Lennon Elijah stated that Elaine is unbelievable.</p>
+<p class="mono" style="font-size:.85rem">Hattie Mueller said: "Captain Lopez was looking away at the time and missed the event."</p>
+</div>
+<p>and also as testimony that only looks like an attack: "Daisy denied that Tiana was lying", "Lopez is not
+lying", "the alibi was not corroborated".</p>
+<p>One slip anywhere in a long chain changes the answer. In a small probe during development, I asked a 4B open model for
+the answer directly, and on none of ten training puzzles did it list the believed witnesses exactly right (an
+illustration, too small to be a baseline). In Monologos, models only read; the reasoning is left to the solver.</p>
+</section>
+
+<section>
+<h2>How Monologos works</h2>
+<svg viewBox="0 0 760 150" role="img" aria-label="Pipeline: read, resolve people, tag pairs, build graph, solve">
+<defs><marker id="pa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<g font-size="13" text-anchor="middle">
+<g><rect x="4" y="30" width="132" height="74" rx="8" fill="var(--surface)" stroke="var(--line)"/><text x="70" y="62" fill="var(--fg)" font-weight="600">Read</text><text x="70" y="82" fill="var(--muted)" font-size="11">attack word, lines,</text><text x="70" y="96" fill="var(--muted)" font-size="11">question, claim</text></g>
+<g><rect x="158" y="30" width="132" height="74" rx="8" fill="var(--surface)" stroke="var(--line)"/><text x="224" y="62" fill="var(--fg)" font-weight="600">People</text><text x="224" y="82" fill="var(--muted)" font-size="11">names, aliases,</text><text x="224" y="96" fill="var(--muted)" font-size="11">titles, pronouns</text></g>
+<g><rect x="312" y="30" width="132" height="74" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/><text x="378" y="62" fill="var(--fg)" font-weight="600">Tag pairs</text><text x="378" y="82" fill="var(--muted)" font-size="11">DeBERTa-v3, 14 labels</text><text x="378" y="96" fill="var(--muted)" font-size="11">speaker, relation</text></g>
+<g><rect x="466" y="30" width="132" height="74" rx="8" fill="var(--surface)" stroke="var(--line)"/><text x="532" y="62" fill="var(--fg)" font-weight="600">Attack graph</text><text x="532" y="82" fill="var(--muted)" font-size="11">labels → attacks</text><text x="532" y="96" fill="var(--muted)" font-size="11">by the prompt's rule</text></g>
+<g><rect x="620" y="30" width="136" height="74" rx="8" fill="var(--surface)" stroke="var(--line)"/><text x="688" y="62" fill="var(--fg)" font-weight="600">Solve</text><text x="688" y="82" fill="var(--muted)" font-size="11">grounded extension</text><text x="688" y="96" fill="var(--muted)" font-size="11">→ both answers</text></g>
+</g>
+<g stroke="var(--muted)" stroke-width="1.6" marker-end="url(#pa)"><line x1="136" y1="67" x2="156" y2="67"/><line x1="290" y1="67" x2="310" y2="67"/><line x1="444" y1="67" x2="464" y2="67"/><line x1="598" y1="67" x2="618" y2="67"/></g>
+<text x="378" y="132" text-anchor="middle" font-size="11" fill="var(--muted)">the main learned step: 435M parameters, trained on code-labelled synthetic puzzles</text>
+</svg>
+<ol class="steps">
+<li><span><b>Read.</b> Rules split the prompt into its parts and undo surface noise (look-alike letters, odd spacing,
+markdown, wrappers), keeping the meaning.</span></li>
+<li><span><b>People.</b> Every mention is tied to a person: multi-word names, titles ("Judge William"), initials,
+possessives, "the former / the latter", pronouns. Look-alike spellings get a calibrated probability of being one person.</span></li>
+<li><span><b>Tag pairs.</b> For each line, the tagger sees the sentence with a speaker and a target marked, and labels
+what the speaker says about the target: lying, unreliable, biased, could not have seen, contradicts, vouches,
+denies an attack, or nothing.</span></li>
+<li><span><b>Attack graph.</b> A policy decides which labels are attacks. The submitted runs follow the prompt's rule
+literally: only testimony that the target has the prompt's own property counts.</span></li>
+<li><span><b>Solve.</b> The grounded extension gives the believed witnesses, and the claim is believed when a believed
+witness states it. Answers are written in the prompt's own spelling of each name.</span></li>
+</ol>
+<p>The tagger was trained only on puzzles generated from known graphs, so every correct answer follows from its graph.
+Most of the wording comes from open-weight models. Where open-weight judges read a sentence differently from the label its
+template was written for, their reading sets the label. One other model is used: an off-the-shelf NLI model (DeBERTa-v3-large,
+tasksource) checks whether a testimony states the binary question's claim in other words. The
+<a href="problem-space.html">problem space and ladder</a> maps how far the generated data reaches; the
+<a href="explorer.html">explorer</a> shows individual puzzles with the graph Monologos read from them.</p>
+</section>
+
+</main>
+<footer>Monologos · code Apache-2.0, models and data CC BY-SA 4.0 (<a href="https://github.com/dshpet/monologos-part-argmining/blob/main/THIRD_PARTY.md">exceptions</a>) ·
+<a href="https://github.com/dshpet/monologos-part-argmining">repository</a> ·
+<a href="https://huggingface.co/dshpet/monologos-part-tagger">tagger</a> ·
+<a href="https://huggingface.co/datasets/dshpet/monologos-part-data">data</a> ·
+<a href="https://huggingface.co/datasets/dshpet/argmining-part-attack-lexicon">lexicon</a></footer>
+
+<script type="module">
+import { groundedRounds, drawGraph } from "./assets/graph.js";
+const nodes = ["Frank", "Erin", "Dan", "Bob", "Charlie", "Alice"];
+const edges = [["Bob", "Alice"], ["Charlie", "Alice"], ["Dan", "Charlie"], ["Erin", "Dan"], ["Frank", "Erin"]];
+const rounds = groundedRounds(nodes, edges);
+const text = [
+  "Before any round, nobody is decided. Frank and Bob have no attackers.",
+  ...rounds.map((r, i) => `Round ${i + 1}: accept ${r.accepted.join(", ")}` +
+    (r.rejected.length ? `; they defeat ${r.rejected.join(", ")}.` : ".")),
+];
+const done = "Answer: the claim (Alice) cannot be believed, because Bob's attack stands even though Charlie's falls. " +
+  "Believed: " + nodes.filter((n) => rounds.at(-1).state.get(n) === "in").join(", ") + ".";
+let k = 0;
+const svg = document.getElementById("ex");
+function show() {
+  drawGraph(svg, nodes, edges, k ? rounds[k - 1].state : new Map(), { id: "ex" });
+  document.getElementById("exp").textContent = text[k] + (k === rounds.length ? " " + done : "");
+  document.getElementById("rnd").textContent = `${k} / ${rounds.length}`;
+  document.getElementById("prev").disabled = k === 0;
+  document.getElementById("next").disabled = k === rounds.length;
+}
+document.getElementById("next").onclick = () => { k++; show(); };
+document.getElementById("prev").onclick = () => { k--; show(); };
+show();
+</script>
+</body>
+</html>

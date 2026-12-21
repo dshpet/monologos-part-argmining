@@ -1,0 +1,746 @@
+[
+{
+"text": "Can we reasonably believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "Can we accept that {X}?",
+"kind": "binary"
+},
+{
+"text": "Can we treat the proposition that {X} as believable?",
+"kind": "binary"
+},
+{
+"text": "Can the assertion that {X} be believed?",
+"kind": "binary"
+},
+{
+"text": "Can the claim that {X} be accepted as credible?",
+"kind": "binary"
+},
+{
+"text": "Can the proposition that {X} be believed?",
+"kind": "binary"
+},
+{
+"text": "Can the contention that {X} be viewed as believable?",
+"kind": "binary"
+},
+{
+"text": "Could we believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "Could we accept the assertion that {X} as credible?",
+"kind": "binary"
+},
+{
+"text": "Could the assertion that {X} be believed?",
+"kind": "binary"
+},
+{
+"text": "Could the proposition that {X} be believed by us?",
+"kind": "binary"
+},
+{
+"text": "Is it possible to believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "Is it open to us to believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "Is the assertion that {X} believable?",
+"kind": "binary"
+},
+{
+"text": "Is the proposition that {X} one we can believe?",
+"kind": "binary"
+},
+{
+"text": "Is the contention that {X} capable of being believed?",
+"kind": "binary"
+},
+{
+"text": "Is acceptance of the assertion that {X} open to us?",
+"kind": "binary"
+},
+{
+"text": "May we believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "May the proposition that {X} be believed?",
+"kind": "binary"
+},
+{
+"text": "Are we able to believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "Are we justified in believing that {X}?",
+"kind": "binary"
+},
+{
+"text": "Are we warranted in accepting that {X}?",
+"kind": "binary"
+},
+{
+"text": "Are we in a position to believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "Are we to accept as credible the assertion that {X}?",
+"kind": "binary"
+},
+{
+"text": "Should we believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "Would we be able to believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "Would the statement that {X} be believable?",
+"kind": "binary"
+},
+{
+"text": "For final determination, can we believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "For our decision, is the assertion that {X} believable?",
+"kind": "binary"
+},
+{
+"text": "For the concluding inquiry, may we believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "On the present record, can we believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "On the materials before us, may we accept that {X}?",
+"kind": "binary"
+},
+{
+"text": "Upon our final assessment, can the assertion that {X} be believed?",
+"kind": "binary"
+},
+{
+"text": "In deciding the matter, can we accept that {X}?",
+"kind": "binary"
+},
+{
+"text": "Ultimately, can we believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "The final question is this: can we believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "The issue for decision: can the assertion that {X} be believed?",
+"kind": "binary"
+},
+{
+"text": "Before us now: can the claim that {X} be believed?",
+"kind": "binary"
+},
+{
+"text": "As the concluding inquiry, is the proposition that {X} believable?",
+"kind": "binary"
+},
+{
+"text": "As a final matter, may we accept the statement that {X} as credible?",
+"kind": "binary"
+},
+{
+"text": "Our final inquiry: can we accept that {X}?",
+"kind": "binary"
+},
+{
+"text": "Which witnesses can be accepted as credible?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses may be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses qualify as believable?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses should be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses count as believable?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses belong among those who can be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses comprise the believable group?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses make up the set of those who can be believed?",
+"kind": "multi"
+},
+{
+"text": "Which of the witnesses can be believed?",
+"kind": "multi"
+},
+{
+"text": "Which among the witnesses can be believed?",
+"kind": "multi"
+},
+{
+"text": "Which particular witnesses can be believed?",
+"kind": "multi"
+},
+{
+"text": "Which individual witnesses may be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witness names belong on the list of those who can be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses, if any, can be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses, considered individually, can be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses, in our judgment, may be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses, as a matter of credibility, can be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses, taken one by one, are believable?",
+"kind": "multi"
+},
+{
+"text": "Who among the witnesses can be believed?",
+"kind": "multi"
+},
+{
+"text": "Who, speaking as a witness, can be believed?",
+"kind": "multi"
+},
+{
+"text": "Who, in the capacity of witness, may be believed?",
+"kind": "multi"
+},
+{
+"text": "Who can be believed among the witnesses?",
+"kind": "multi"
+},
+{
+"text": "Who qualifies as a believable witness?",
+"kind": "multi"
+},
+{
+"text": "Can we identify which witnesses can be believed?",
+"kind": "multi"
+},
+{
+"text": "Can we name the witnesses who can be believed?",
+"kind": "multi"
+},
+{
+"text": "What witnesses is it possible to identify as believable?",
+"kind": "multi"
+},
+{
+"text": "What witnesses can be believed?",
+"kind": "multi"
+},
+{
+"text": "What set comprises the witnesses who can be believed?",
+"kind": "multi"
+},
+{
+"text": "What group consists of the witnesses who can be believed?",
+"kind": "multi"
+},
+{
+"text": "What list of witnesses would capture all and only those who can be believed?",
+"kind": "multi"
+},
+{
+"text": "What names belong on the list of believable witnesses?",
+"kind": "multi"
+},
+{
+"text": "For our final answer, which witnesses can be believed?",
+"kind": "multi"
+},
+{
+"text": "For the determination of credibility, which witnesses may be believed?",
+"kind": "multi"
+},
+{
+"text": "As our last inquiry, which witnesses can be believed?",
+"kind": "multi"
+},
+{
+"text": "In our final analysis, which witnesses can be believed?",
+"kind": "multi"
+},
+{
+"text": "In deciding credibility, which witnesses may be believed?",
+"kind": "multi"
+},
+{
+"text": "On the credibility question, which witnesses can be believed?",
+"kind": "multi"
+},
+{
+"text": "Upon assessment of credibility, which witnesses may be believed?",
+"kind": "multi"
+},
+{
+"text": "Turning to the witnesses, which of them can be believed?",
+"kind": "multi"
+},
+{
+"text": "Turning to credibility, which witnesses may be believed?",
+"kind": "multi"
+},
+{
+"text": "Addressing the witnesses individually, which can be believed?",
+"kind": "multi"
+},
+{
+"text": "Addressing credibility directly, which witnesses are believable?",
+"kind": "multi"
+},
+{
+"text": "The final inquiry is this: which witnesses can be believed?",
+"kind": "multi"
+},
+{
+"text": "Our concluding question: which witnesses may be believed?",
+"kind": "multi"
+},
+{
+"text": "Final question: may we accept that {X}?",
+"kind": "binary"
+},
+{
+"text": "Ultimately, should we accept that {X}?",
+"kind": "binary"
+},
+{
+"text": "In our judgment, is the claim that {X} believable?",
+"kind": "binary"
+},
+{
+"text": "Is it reasonable to accept that {X}?",
+"kind": "binary"
+},
+{
+"text": "Should the contention that {X} be accepted?",
+"kind": "binary"
+},
+{
+"text": "Would we be justified in accepting that {X}?",
+"kind": "binary"
+},
+{
+"text": "Could we reasonably believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "Is believing that {X} warranted?",
+"kind": "binary"
+},
+{
+"text": "Is acceptance of the assertion that {X} warranted?",
+"kind": "binary"
+},
+{
+"text": "Do we have grounds to believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "Have we sufficient reason to accept that {X}?",
+"kind": "binary"
+},
+{
+"text": "Are there grounds for us to believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "Is there adequate justification for believing that {X}?",
+"kind": "binary"
+},
+{
+"text": "On the evidence, can we believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "In light of the testimony, should we accept that {X}?",
+"kind": "binary"
+},
+{
+"text": "After weighing everything, may we believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "Once the statements are assessed, can we accept that {X}?",
+"kind": "binary"
+},
+{
+"text": "Taking all testimony together, is the claim that {X} believable?",
+"kind": "binary"
+},
+{
+"text": "Given everything said, are we justified in believing that {X}?",
+"kind": "binary"
+},
+{
+"text": "Considering the full record, can the claim that {X} be accepted?",
+"kind": "binary"
+},
+{
+"text": "Following our analysis, is it reasonable to believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "At the conclusion, ought we to accept that {X}?",
+"kind": "binary"
+},
+{
+"text": "That {X}—can we believe it?",
+"kind": "binary"
+},
+{
+"text": "The claim that {X}: is it believable?",
+"kind": "binary"
+},
+{
+"text": "The assertion that {X}—should we accept it?",
+"kind": "binary"
+},
+{
+"text": "The proposition that {X} stands before us; can we believe it?",
+"kind": "binary"
+},
+{
+"text": "As for the claim that {X}, can we believe it?",
+"kind": "binary"
+},
+{
+"text": "Regarding the assertion that {X}, should we accept it?",
+"kind": "binary"
+},
+{
+"text": "With respect to the claim that {X}, are we justified in believing it?",
+"kind": "binary"
+},
+{
+"text": "About the contention that {X}, ought we to accept it?",
+"kind": "binary"
+},
+{
+"text": "One question remains: can we believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "Our final inquiry is this: should we accept that {X}?",
+"kind": "binary"
+},
+{
+"text": "The remaining issue is simple: can we believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "A single point remains: is the assertion that {X} believable?",
+"kind": "binary"
+},
+{
+"text": "The last matter for decision: may we accept that {X}?",
+"kind": "binary"
+},
+{
+"text": "Let us ask finally: can we believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "Put directly, should we accept that {X}?",
+"kind": "binary"
+},
+{
+"text": "In direct terms, is believing that {X} justified?",
+"kind": "binary"
+},
+{
+"text": "Believe that {X}: can we?",
+"kind": "binary"
+},
+{
+"text": "Accept that {X}: should we?",
+"kind": "binary"
+},
+{
+"text": "Can we, after all, believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "Should we, on balance, accept that {X}?",
+"kind": "binary"
+},
+{
+"text": "Is it, in the end, reasonable to believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "Are we, on this record, justified in accepting that {X}?",
+"kind": "binary"
+},
+{
+"text": "May we, after due consideration, believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "Ought we, in our final assessment, to accept that {X}?",
+"kind": "binary"
+},
+{
+"text": "Would it be reasonable for us to believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "Could we, with justification, accept that {X}?",
+"kind": "binary"
+},
+{
+"text": "Can it properly be believed that {X}?",
+"kind": "binary"
+},
+{
+"text": "Should it reasonably be accepted that {X}?",
+"kind": "binary"
+},
+{
+"text": "Are we warranted, on the evidence, in believing that {X}?",
+"kind": "binary"
+},
+{
+"text": "Would acceptance of the proposition that {X} be reasonable?",
+"kind": "binary"
+},
+{
+"text": "Can the evidence support our believing that {X}?",
+"kind": "binary"
+},
+{
+"text": "Does the evidence warrant our acceptance of the claim that {X}?",
+"kind": "binary"
+},
+{
+"text": "Is the evidence sufficient to justify believing that {X}?",
+"kind": "binary"
+},
+{
+"text": "By rigorous reasoning, can we come to believe that {X}?",
+"kind": "binary"
+},
+{
+"text": "For our verdict, is the assertion that {X} one we can believe?",
+"kind": "binary"
+},
+{
+"text": "Which witnesses can we accept as believable?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses do we have grounds to believe?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses ought we to believe?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses would it be reasonable to believe?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses have testimony that can be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses offer believable testimony?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses give accounts we can accept?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses belong among those we can believe?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses form the group we may believe?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses fall within the believable category?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses, finally, can be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses, ultimately, should be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses, on balance, may be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses, based on the evidence, can be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses, given the testimony, should be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses, under scrutiny, are believable?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses, by our reasoning, can be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses, for the final answer, should be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses, as a matter of logic, may be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses, taking everything into account, can be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses, once all statements are weighed, should be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses, when their testimony is assessed, may be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses, using careful reasoning, can be believed?",
+"kind": "multi"
+},
+{
+"text": "Which witnesses, from the evidence, are believable?",
+"kind": "multi"
+},
+{
+"text": "Who of the witnesses may be believed?",
+"kind": "multi"
+},
+{
+"text": "Who exactly, among the witnesses, can be believed?",
+"kind": "multi"
+},
+{
+"text": "Who precisely, among the witnesses, should be believed?",
+"kind": "multi"
+},
+{
+"text": "Who are the believable witnesses?",
+"kind": "multi"
+},
+{
+"text": "Who make up the set of believable witnesses?",
+"kind": "multi"
+},
+{
+"text": "Who comprise the group of witnesses we should believe?",
+"kind": "multi"
+},
+{
+"text": "Who should be believed among the witnesses?",
+"kind": "multi"
+},
+{
+"text": "Who may be believed among the witnesses?",
+"kind": "multi"
+},
+{
+"text": "Who count as witnesses we can believe?",
+"kind": "multi"
+},
+{
+"text": "Of all the witnesses, which can be believed?",
+"kind": "multi"
+},
+{
+"text": "Among those who testified, which witnesses should be believed?",
+"kind": "multi"
+},
+{
+"text": "From the full witness list, which may be believed?",
+"kind": "multi"
+},
+{
+"text": "After all statements are weighed, which witnesses can be believed?",
+"kind": "multi"
+},
+{
+"text": "Once the evidence is assessed, which witnesses should be believed?",
+"kind": "multi"
+},
+{
+"text": "Following a complete review, which witnesses may be believed?",
+"kind": "multi"
+},
+{
+"text": "Considering every statement, which witnesses can be believed?",
+"kind": "multi"
+},
+{
+"text": "Taking testimony into account, which witnesses should be believed?",
+"kind": "multi"
+},
+{
+"text": "With everything now considered, which witnesses may be believed?",
+"kind": "multi"
+},
+{
+"text": "In the final analysis, which witnesses are believable?",
+"kind": "multi"
+},
+{
+"text": "For the concluding question, which witnesses can be believed?",
+"kind": "multi"
+}
+]

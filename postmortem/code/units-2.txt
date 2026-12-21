@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: Apache-2.0
+# heuristic arms on test sets 2-3
+all test23 LIT
+all test23 R1
+nojoin test23 LIT
+nojoin test23 R1
+nogarble test23 LIT
+nogarble test23 R1
+slotnames test23 LIT
+slotnames test23 R1
+rulelist test23 LIT
+rulelist test23 R1

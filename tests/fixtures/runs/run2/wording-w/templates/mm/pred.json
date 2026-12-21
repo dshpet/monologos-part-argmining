@@ -1,0 +1,1142 @@
+[
+{
+"text": "{A} states that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} claims that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} asserts that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} declares that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} maintains that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} contends that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} affirms that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} testifies that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} reports that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} notes that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} observes that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} remarks that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} comments that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} mentions that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} indicates that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} suggests that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} believes that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} holds that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} considers that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} judges that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} calls {B} {P}",
+"kind": null
+},
+{
+"text": "{A} describes {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} labels {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} characterizes {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} portrays {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} depicts {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} presents {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} identifies {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} classifies {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} categorizes {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} brands {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} marks {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} dubs {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} names {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} terms {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} styles {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} tags {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} regards {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} views {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} sees {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} thinks of {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} looks on {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} looks upon {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} looks at {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} speaks of {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} talks of {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} refers to {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} acknowledges {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} accepts {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} admits {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} recognizes {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} knows {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} treats {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} counts {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} ranks {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} rates {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} assesses {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} evaluates {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} appraises {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} values {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} esteems {B} as {P}",
+"kind": null
+},
+{
+"text": "{A} considers {B} to be {P}",
+"kind": null
+},
+{
+"text": "{A} judges {B} to be {P}",
+"kind": null
+},
+{
+"text": "{A} finds {B} to be {P}",
+"kind": null
+},
+{
+"text": "{A} deems {B} to be {P}",
+"kind": null
+},
+{
+"text": "{A} pronounces {B} to be {P}",
+"kind": null
+},
+{
+"text": "{A} declares {B} to be {P}",
+"kind": null
+},
+{
+"text": "{A} announces {B} to be {P}",
+"kind": null
+},
+{
+"text": "{A} proclaims {B} to be {P}",
+"kind": null
+},
+{
+"text": "{A} holds {B} to be {P}",
+"kind": null
+},
+{
+"text": "{A} takes {B} to be {P}",
+"kind": null
+},
+{
+"text": "{A} believes {B} to be {P}",
+"kind": null
+},
+{
+"text": "{A} feels {B} to be {P}",
+"kind": null
+},
+{
+"text": "{A} grants {B} to be {P}",
+"kind": null
+},
+{
+"text": "{A} thinks {B} to be {P}",
+"kind": null
+},
+{
+"text": "{A} assumes {B} to be {P}",
+"kind": null
+},
+{
+"text": "{A} presumes {B} to be {P}",
+"kind": null
+},
+{
+"text": "{A} supposes {B} to be {P}",
+"kind": null
+},
+{
+"text": "{A} expects {B} to be {P}",
+"kind": null
+},
+{
+"text": "{A} intends {B} to be {P}",
+"kind": null
+},
+{
+"text": "{A} says {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} opines {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} posits {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} submits {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} avers {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} avows {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} states, \"{B} is {P}\"",
+"kind": null
+},
+{
+"text": "{A} claims, \"{B} is {P}\"",
+"kind": null
+},
+{
+"text": "{A} declares, \"{B} is {P}\"",
+"kind": null
+},
+{
+"text": "{A} maintains, \"{B} is {P}\"",
+"kind": null
+},
+{
+"text": "{A} contends, \"{B} is {P}\"",
+"kind": null
+},
+{
+"text": "{A} affirms, \"{B} is {P}\"",
+"kind": null
+},
+{
+"text": "{A} testifies, \"{B} is {P}\"",
+"kind": null
+},
+{
+"text": "{A} reports, \"{B} is {P}\"",
+"kind": null
+},
+{
+"text": "{A} notes, \"{B} is {P}\"",
+"kind": null
+},
+{
+"text": "{A} observes, \"{B} is {P}\"",
+"kind": null
+},
+{
+"text": "{A} remarks, \"{B} is {P}\"",
+"kind": null
+},
+{
+"text": "{A} comments, \"{B} is {P}\"",
+"kind": null
+},
+{
+"text": "According to {A}, {B} is {P}",
+"kind": null
+},
+{
+"text": "In {A}'s view, {B} is {P}",
+"kind": null
+},
+{
+"text": "In {A}'s opinion, {B} is {P}",
+"kind": null
+},
+{
+"text": "In {A}'s estimation, {B} is {P}",
+"kind": null
+},
+{
+"text": "In {A}'s judgment, {B} is {P}",
+"kind": null
+},
+{
+"text": "In {A}'s assessment, {B} is {P}",
+"kind": null
+},
+{
+"text": "In {A}'s evaluation, {B} is {P}",
+"kind": null
+},
+{
+"text": "For {A}, {B} is {P}",
+"kind": null
+},
+{
+"text": "To {A}, {B} is {P}",
+"kind": null
+},
+{
+"text": "{B} is called {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is described as {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is regarded as {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is viewed as {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is seen as {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is labeled {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is characterized as {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is portrayed as {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is depicted as {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is presented as {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is identified as {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is classified as {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is categorized as {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is branded as {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is marked as {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is judged to be {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is found to be {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is deemed to be {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is pronounced to be {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is declared to be {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is announced to be {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is proclaimed to be {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is held to be {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is taken to be {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is believed to be {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is felt to be {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is known to be {P} by {A}",
+"kind": null
+},
+{
+"text": "{B} is thought to be {P} by {A}",
+"kind": null
+},
+{
+"text": "{A}'s view is that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A}'s opinion is that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A}'s belief is that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A}'s position is that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A}'s stance is that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A}'s judgment is that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A}'s assessment is that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A}'s evaluation is that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A}'s estimation is that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} is of the view that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} takes the view that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} holds the view that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} puts it that {B} is {P}",
+"kind": null
+},
+{
+"text": "{A} words it this way: {B} is {P}",
+"kind": null
+},
+{
+"text": "In the sworn affidavit, {A} attests that {B} is {P}.",
+"kind": null
+},
+{
+"text": "During the deposition, {A} testified that {B} is {P}.",
+"kind": null
+},
+{
+"text": "According to the court record, {A} states that {B} is {P}.",
+"kind": null
+},
+{
+"text": "Under oath, {A} declares {B} to be {P}.",
+"kind": null
+},
+{
+"text": "The testimony of {A} confirms that {B} is {P}.",
+"kind": null
+},
+{
+"text": "Entered into evidence: {A} identifies {B} as {P}.",
+"kind": null
+},
+{
+"text": "As recorded in the minutes, {A} affirms {B} is {P}.",
+"kind": null
+},
+{
+"text": "Witness {A}, in sworn statement, characterizes {B} as {P}.",
+"kind": null
+},
+{
+"text": "The deposition transcript shows {A} asserting {B} to be {P}.",
+"kind": null
+},
+{
+"text": "Testifying under oath, {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "It is recorded that {A} has stated {B} to be {P}.",
+"kind": null
+},
+{
+"text": "Per the affidavit, {A} affirms that {B} is {P}.",
+"kind": null
+},
+{
+"text": "From the witness stand, {A} declares {B} to be {P}.",
+"kind": null
+},
+{
+"text": "Recorded for the court: {A} identifies {B} as {P}.",
+"kind": null
+},
+{
+"text": "Stated by {A} under oath: {B} is {P}.",
+"kind": null
+},
+{
+"text": "Noted in the transcript, {A} testifies {B} is {P}.",
+"kind": null
+},
+{
+"text": "Filed as evidence, the statement of {A} confirms {B} is {P}.",
+"kind": null
+},
+{
+"text": "Sworn before the court, {A} attests {B} is {P}.",
+"kind": null
+},
+{
+"text": "Examined by counsel, {A} states that {B} is {P}.",
+"kind": null
+},
+{
+"text": "Questioned by the prosecutor, {A} affirms {B} is {P}.",
+"kind": null
+},
+{
+"text": "On the record, {A} states that {B} is {P}.",
+"kind": null
+},
+{
+"text": "For the court, {A} identifies {B} as {P}.",
+"kind": null
+},
+{
+"text": "In testimony given, {A} affirms {B} is {P}.",
+"kind": null
+},
+{
+"text": "During cross-examination, {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "Upon being sworn, {A} declares {B} to be {P}.",
+"kind": null
+},
+{
+"text": "The court notes that {A} identifies {B} as {P}.",
+"kind": null
+},
+{
+"text": "Minutes of the hearing show {A} stating {B} is {P}.",
+"kind": null
+},
+{
+"text": "The official record reflects {A} calling {B} {P}.",
+"kind": null
+},
+{
+"text": "Counsel notes that {A} describes {B} as {P}.",
+"kind": null
+},
+{
+"text": "The statement of {A} reads: \"{B} is {P}.\"",
+"kind": null
+},
+{
+"text": "Affidavit of {A} states: \"{B} is {P}.\"",
+"kind": null
+},
+{
+"text": "Deposition of {A} confirms: \"{B} is {P}.\"",
+"kind": null
+},
+{
+"text": "Sworn testimony: {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "Court record entry: {A} identifies {B} as {P}.",
+"kind": null
+},
+{
+"text": "Hearing transcript shows {A} affirming {B} is {P}.",
+"kind": null
+},
+{
+"text": "Legal record indicates {A} stated {B} is {P}.",
+"kind": null
+},
+{
+"text": "Trial minutes record {A} stating {B} is {P}.",
+"kind": null
+},
+{
+"text": "Evidence log shows {A} identifying {B} as {P}.",
+"kind": null
+},
+{
+"text": "Witness statement by {A}: \"{B} is {P}.\"",
+"kind": null
+},
+{
+"text": "Oath administered, {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "Before the court, {A} attests that {B} is {P}.",
+"kind": null
+},
+{
+"text": "In the proceedings, {A} affirms {B} is {P}.",
+"kind": null
+},
+{
+"text": "The judicial record shows {A} stating {B} is {P}.",
+"kind": null
+},
+{
+"text": "Formal statement of {A}: \"{B} is {P}.\"",
+"kind": null
+},
+{
+"text": "Legal proceedings show {A} identifying {B} as {P}.",
+"kind": null
+},
+{
+"text": "The bench hears {A} state {B} is {P}.",
+"kind": null
+},
+{
+"text": "Court is informed that {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "The docket shows {A} affirming {B} is {P}.",
+"kind": null
+},
+{
+"text": "Proceedings record {A} stating {B} is {P}.",
+"kind": null
+},
+{
+"text": "The file contains {A}'s statement that {B} is {P}.",
+"kind": null
+},
+{
+"text": "{B} is identified by {A} as {P}.",
+"kind": null
+},
+{
+"text": "{B} is characterized by {A} as {P}.",
+"kind": null
+},
+{
+"text": "{B} is described by {A} as {P}.",
+"kind": null
+},
+{
+"text": "{B} is called by {A} {P}.",
+"kind": null
+},
+{
+"text": "{B} is labeled by {A} as {P}.",
+"kind": null
+},
+{
+"text": "{B} is designated by {A} as {P}.",
+"kind": null
+},
+{
+"text": "{B} is classified by {A} as {P}.",
+"kind": null
+},
+{
+"text": "{B} is categorized by {A} as {P}.",
+"kind": null
+},
+{
+"text": "{B} is termed by {A} as {P}.",
+"kind": null
+},
+{
+"text": "{B} is named by {A} as {P}.",
+"kind": null
+},
+{
+"text": "{B} is styled by {A} as {P}.",
+"kind": null
+},
+{
+"text": "{B} is known to {A} as {P}.",
+"kind": null
+},
+{
+"text": "{B} is regarded by {A} as {P}.",
+"kind": null
+},
+{
+"text": "{B} is considered by {A} as {P}.",
+"kind": null
+},
+{
+"text": "{B} is held by {A} to be {P}.",
+"kind": null
+},
+{
+"text": "{B} is found by {A} to be {P}.",
+"kind": null
+},
+{
+"text": "{B} is deemed by {A} to be {P}.",
+"kind": null
+},
+{
+"text": "{B} is judged by {A} to be {P}.",
+"kind": null
+},
+{
+"text": "{B} is reckoned by {A} as {P}.",
+"kind": null
+},
+{
+"text": "{B} is counted by {A} as {P}.",
+"kind": null
+},
+{
+"text": "Per {A}, {B} is {P}.",
+"kind": null
+},
+{
+"text": "By {A}'s account, {B} is {P}.",
+"kind": null
+},
+{
+"text": "On {A}'s testimony, {B} is {P}.",
+"kind": null
+},
+{
+"text": "From {A}'s perspective, {B} is {P}.",
+"kind": null
+},
+{
+"text": "By {A}'s reckoning, {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A}, the witness, identifies {B} as {P}.",
+"kind": null
+},
+{
+"text": "{A}, testifying, states {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A}, under oath, affirms {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A}, in deposition, states {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A}, sworn in, identifies {B} as {P}.",
+"kind": null
+},
+{
+"text": "{A}, the deponent, states {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A}, the affiant, states {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A}, examined, states {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A}, questioned, states {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A}, on the stand, states {B} is {P}.",
+"kind": null
+},
+{
+"text": "{A} attests: \"{B} is {P}.\"",
+"kind": null
+},
+{
+"text": "{A} asserts: \"{B} is {P}.\"",
+"kind": null
+},
+{
+"text": "{A} holds: \"{B} is {P}.\"",
+"kind": null
+},
+{
+"text": "{A} finds: \"{B} is {P}.\"",
+"kind": null
+},
+{
+"text": "The subpoenaed witness {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "The expert witness {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "The character witness {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "The eyewitness {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "The material witness {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "The key witness {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "The primary witness {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "The sole witness {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "The corroborating witness {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "The adverse witness {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "Having been sworn, {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "Being duly sworn, {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "After being sworn, {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "Once sworn, {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "Following the oath, {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "As sworn testimony, {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "By sworn statement, {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "{B} is asserted by {A} to be {P}.",
+"kind": null
+},
+{
+"text": "{B} is affirmed by {A} to be {P}.",
+"kind": null
+},
+{
+"text": "{B} is attested by {A} to be {P}.",
+"kind": null
+},
+{
+"text": "{B} is declared by {A} to be {P}.",
+"kind": null
+},
+{
+"text": "{B} is stated by {A} to be {P}.",
+"kind": null
+},
+{
+"text": "{B} is testified by {A} to be {P}.",
+"kind": null
+},
+{
+"text": "{B} is maintained by {A} to be {P}.",
+"kind": null
+},
+{
+"text": "{B} is claimed by {A} to be {P}.",
+"kind": null
+},
+{
+"text": "{B} is alleged by {A} to be {P}.",
+"kind": null
+},
+{
+"text": "{B} is avowed by {A} to be {P}.",
+"kind": null
+},
+{
+"text": "Upon the record, {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "Of record, {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "In evidence, {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "On oath, {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "By oath, {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "Through testimony, {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "By statement, {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "Via testimony, {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "Through statement, {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "By deposition, {A} states {B} is {P}.",
+"kind": null
+},
+{
+"text": "The court accepts {A}'s statement that {B} is {P}.",
+"kind": null
+},
+{
+"text": "The record includes {A}'s statement that {B} is {P}.",
+"kind": null
+},
+{
+"text": "Evidence includes {A}'s statement that {B} is {P}.",
+"kind": null
+},
+{
+"text": "The dossier contains {A}'s statement that {B} is {P}.",
+"kind": null
+},
+{
+"text": "The transcript includes {A}'s statement that {B} is {P}.",
+"kind": null
+},
+{
+"text": "The proceedings include {A}'s statement that {B} is {P}.",
+"kind": null
+},
+{
+"text": "The minutes record {A}'s statement that {B} is {P}.",
+"kind": null
+},
+{
+"text": "The docket includes {A}'s statement that {B} is {P}.",
+"kind": null
+},
+{
+"text": "The archive contains {A}'s statement that {B} is {P}.",
+"kind": null
+},
+{
+"text": "The registry includes {A}'s statement that {B} is {P}.",
+"kind": null
+}
+]

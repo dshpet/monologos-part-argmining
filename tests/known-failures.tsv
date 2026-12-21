@@ -1,0 +1,25 @@
+# Tests the released system does not pass, each with its reason; exact pytest node ids under tests/.
+# kind: xfail (the shipped code behaves differently; strict, so an unexpected pass fails), xfail-flaky (property test
+# whose examples vary between runs; not strict) or skip (fixture not shipped).
+test_parser_space.py::test_random_puzzles_from_the_safe_grammar	xfail-flaky	property test: finds parser counterexamples outside the shipped grammar (varies between runs)
+test_constructions.py::test_build_graphs_are_acyclic_under_every_policy	skip	needs a 275 MB training pool (cand-all.jsonl) that is not shipped with the tests
+test_constructions.py::test_heldout_words_unseen_and_absent_from_training	skip	needs a 275 MB training pool (cand-all.jsonl) that is not shipped with the tests
+test_constructions.py::test_no_uncommitted_verb_outside_its_class	skip	needs a 275 MB training pool (cand-all.jsonl) that is not shipped with the tests
+test_constructions.py::test_quoted_hearsay_renders	skip	needs a 275 MB training pool (cand-all.jsonl) that is not shipped with the tests
+test_parser_space.py::test_metamorphic_order	xfail-flaky	property test: order invariance does not hold for every generated layout (known limitation)
+test_parser_space.py::test_metamorphic_layout	xfail-flaky	property test: layout invariance does not hold for every generated layout (known limitation)
+test_polarity.py::test_unsure_lines_are_left_to_the_scorer[Witness Dov says that Bram is lying about the car-Bram-lying]	xfail	the polarity rules decide "lying about the car" themselves instead of leaving it to the scorer
+test_claims_format_and_scoring.py::test_runtime_layout_and_phrase_preparation[220]	xfail	two cases pin the reading of an earlier version of the reader; the released reader reads them differently
+test_claims_format_and_scoring.py::test_runtime_layout_and_phrase_preparation[221]	xfail	two cases pin the reading of an earlier version of the reader; the released reader reads them differently
+test_parser_titled_names.py::test_q1_a_wrapped_puzzle_answers_like_the_unwrapped_one[48]	xfail	three wrapped puzzles answer yes where the unwrapped ones answer no (known limitation)
+test_parser_titled_names.py::test_q1_a_wrapped_puzzle_answers_like_the_unwrapped_one[50]	xfail	three wrapped puzzles answer yes where the unwrapped ones answer no (known limitation)
+test_parser_titled_names.py::test_q1_a_wrapped_puzzle_answers_like_the_unwrapped_one[52]	xfail	three wrapped puzzles answer yes where the unwrapped ones answer no (known limitation)
+test_ladder_scale.py::test_whole_statement_items_stay_apart	xfail	item_continues joins one item pair (g3-phi4-L4-53730-193) that an earlier version kept apart
+test_ladder_wild_rows.py::test_homoglyph_ladder[gx-w-homoglyph-7001-47]	xfail	the multi-label answers on near-twin names pinned from an earlier version differ under the released reader
+test_ladder_wild_rows.py::test_homoglyph_variants[gx-w-homoglyph-4242-4]	xfail	the multi-label answers on near-twin names pinned from an earlier version differ under the released reader
+test_ladder_wild_rows.py::test_homoglyph_variants[gx-w-homoglyph-4242-19]	xfail	the multi-label answers on near-twin names pinned from an earlier version differ under the released reader
+test_ladder_wild_rows.py::test_homoglyph_variants[gx-w-homoglyph-5151-2]	xfail	the multi-label answers on near-twin names pinned from an earlier version differ under the released reader
+test_ladder_wild_rows.py::test_homoglyph_variants[gx-w-homoglyph-5151-5]	xfail	the multi-label answers on near-twin names pinned from an earlier version differ under the released reader
+test_ladder_wild_rows.py::test_crossattr_ladder[gx-w-crossattr-7001-75]	xfail	the multi-label answers on near-twin names pinned from an earlier version differ under the released reader
+test_ladder_wild_rows.py::test_rules_reader_variants[collective]	xfail	collective-reference variant: the released rules reader answers differently from the pinned earlier answer
+test_parser_space.py::test_metamorphic_irrelevant_and_repeated_lines	xfail-flaky	property test: some generated puzzles change answer when irrelevant lines are added (e.g. a titled name "Dr. Saoirse" read beside a new one); present in the submitted system, varies between runs

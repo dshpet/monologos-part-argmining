@@ -1,0 +1,14 @@
+# SPDX-License-Identifier: Apache-2.0
+# heuristic arms on the ladder sample
+all ladder LIT
+all ladder R1
+rulewords ladder LIT
+rulewords ladder R1
+nojoin ladder LIT
+nojoin ladder R1
+nogarble ladder LIT
+nogarble ladder R1
+slotnames ladder LIT
+slotnames ladder R1
+rulelist ladder LIT
+rulelist ladder R1

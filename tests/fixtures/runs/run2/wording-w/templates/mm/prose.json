@@ -1,0 +1,602 @@
+[
+{
+"text": "A door opened at the back of the chamber.",
+"kind": null
+},
+{
+"text": "Someone entered carrying a stack of folders.",
+"kind": null
+},
+{
+"text": "The bailiff stepped out for a moment.",
+"kind": null
+},
+{
+"text": "Footsteps echoed down the corridor outside.",
+"kind": null
+},
+{
+"text": "A chair scraped against the floor as someone stood.",
+"kind": null
+},
+{
+"text": "The heavy oak door swung shut behind the last visitor.",
+"kind": null
+},
+{
+"text": "Papers rustled as a figure rose from the gallery.",
+"kind": null
+},
+{
+"text": "A briefcase was set down on the table with a soft thud.",
+"kind": null
+},
+{
+"text": "The anteroom door creaked open.",
+"kind": null
+},
+{
+"text": "A figure departed through the side entrance.",
+"kind": null
+},
+{
+"text": "Rain tapped against the high windows.",
+"kind": null
+},
+{
+"text": "Pale morning light filtered through the frosted glass.",
+"kind": null
+},
+{
+"text": "Thunder rolled in the distance beyond the courthouse.",
+"kind": null
+},
+{
+"text": "A cold draft slipped under the chamber door.",
+"kind": null
+},
+{
+"text": "The sky outside had turned a bruised grey.",
+"kind": null
+},
+{
+"text": "Snow had begun to settle on the courthouse steps.",
+"kind": null
+},
+{
+"text": "Wind whistled through a crack in the window frame.",
+"kind": null
+},
+{
+"text": "The afternoon sun slanted across the empty benches.",
+"kind": null
+},
+{
+"text": "Mist clung to the courthouse lawn.",
+"kind": null
+},
+{
+"text": "A sudden downpour drummed on the roof.",
+"kind": null
+},
+{
+"text": "The gavel rested on the polished bench.",
+"kind": null
+},
+{
+"text": "An empty water glass sat on the witness table.",
+"kind": null
+},
+{
+"text": "The clock on the wall ticked steadily.",
+"kind": null
+},
+{
+"text": "Dust motes drifted in a shaft of light.",
+"kind": null
+},
+{
+"text": "A pen rolled off the edge of the table.",
+"kind": null
+},
+{
+"text": "The flag in the corner hung perfectly still.",
+"kind": null
+},
+{
+"text": "A folder lay open on the clerk's desk.",
+"kind": null
+},
+{
+"text": "The microphone gave a soft pop of feedback.",
+"kind": null
+},
+{
+"text": "Ink blotted the corner of a form.",
+"kind": null
+},
+{
+"text": "The wooden lectern gleamed under the lights.",
+"kind": null
+},
+{
+"text": "A new exhibit was entered into the record.",
+"kind": null
+},
+{
+"text": "The clerk stamped a document with a heavy thud.",
+"kind": null
+},
+{
+"text": "Pages were shuffled into a neat pile.",
+"kind": null
+},
+{
+"text": "A signature was requested on the bottom line.",
+"kind": null
+},
+{
+"text": "The transcript grew longer by another page.",
+"kind": null
+},
+{
+"text": "A form was filled out in careful block letters.",
+"kind": null
+},
+{
+"text": "The ledger was closed and set aside.",
+"kind": null
+},
+{
+"text": "A receipt was issued and folded into an envelope.",
+"kind": null
+},
+{
+"text": "The docket was updated with the latest filing.",
+"kind": null
+},
+{
+"text": "A certificate was produced and placed on the table.",
+"kind": null
+},
+{
+"text": "The morning session began at nine sharp.",
+"kind": null
+},
+{
+"text": "Lunch recess was called at half past noon.",
+"kind": null
+},
+{
+"text": "The afternoon stretched on toward four o'clock.",
+"kind": null
+},
+{
+"text": "Dusk gathered in the windows.",
+"kind": null
+},
+{
+"text": "The first bell of the day rang at eight.",
+"kind": null
+},
+{
+"text": "Evening fell over the empty courtroom.",
+"kind": null
+},
+{
+"text": "The noon hour arrived without ceremony.",
+"kind": null
+},
+{
+"text": "Midnight had long since passed outside.",
+"kind": null
+},
+{
+"text": "The early hours were quiet and still.",
+"kind": null
+},
+{
+"text": "Twilight settled over the courthouse square.",
+"kind": null
+},
+{
+"text": "The hearing was adjourned until the following week.",
+"kind": null
+},
+{
+"text": "A recess was taken for fifteen minutes.",
+"kind": null
+},
+{
+"text": "The next witness was called to the stand.",
+"kind": null
+},
+{
+"text": "Closing arguments were scheduled for tomorrow.",
+"kind": null
+},
+{
+"text": "The jury was dismissed for the day.",
+"kind": null
+},
+{
+"text": "A sidebar conference was requested.",
+"kind": null
+},
+{
+"text": "The court took a brief recess.",
+"kind": null
+},
+{
+"text": "Testimony resumed after the lunch break.",
+"kind": null
+},
+{
+"text": "The proceedings moved to the next item.",
+"kind": null
+},
+{
+"text": "A motion was filed and noted for review.",
+"kind": null
+},
+{
+"text": "The bailiff returned to the chamber.",
+"kind": null
+},
+{
+"text": "A hush fell over the gallery.",
+"kind": null
+},
+{
+"text": "The lights flickered once and steadied.",
+"kind": null
+},
+{
+"text": "A page was torn from a notebook.",
+"kind": null
+},
+{
+"text": "The seal on the envelope was broken.",
+"kind": null
+},
+{
+"text": "A glass of water was poured.",
+"kind": null
+},
+{
+"text": "The stenographer adjusted the machine.",
+"kind": null
+},
+{
+"text": "A cough echoed from the back row.",
+"kind": null
+},
+{
+"text": "The hour hand crept past three.",
+"kind": null
+},
+{
+"text": "A shadow passed across the window.",
+"kind": null
+},
+{
+"text": "The radiator clanked softly in the corner.",
+"kind": null
+},
+{
+"text": "A coat was draped over the back of a chair.",
+"kind": null
+},
+{
+"text": "The blinds were drawn against the afternoon glare.",
+"kind": null
+},
+{
+"text": "A book was set down on the table.",
+"kind": null
+},
+{
+"text": "The carpet muffled every footstep.",
+"kind": null
+},
+{
+"text": "A bell chimed somewhere in the building.",
+"kind": null
+},
+{
+"text": "The ceiling fan turned slowly overhead.",
+"kind": null
+},
+{
+"text": "A photograph was pinned to the corkboard.",
+"kind": null
+},
+{
+"text": "The marble floor gleamed under the lights.",
+"kind": null
+},
+{
+"text": "A vase of flowers sat on the clerk's desk.",
+"kind": null
+},
+{
+"text": "The elevator dinged in the hallway.",
+"kind": null
+},
+{
+"text": "A telephone rang once and went silent.",
+"kind": null
+},
+{
+"text": "The air smelled faintly of old wood and paper.",
+"kind": null
+},
+{
+"text": "A window was opened to let in the breeze.",
+"kind": null
+},
+{
+"text": "The curtains stirred in the draft.",
+"kind": null
+},
+{
+"text": "A nameplate on the desk read in gold letters.",
+"kind": null
+},
+{
+"text": "The witness chair stood empty for a long moment.",
+"kind": null
+},
+{
+"text": "A glass pitcher sweated in the warm room.",
+"kind": null
+},
+{
+"text": "The coat of arms hung above the judge's bench.",
+"kind": null
+},
+{
+"text": "A single tear rolled down a cheek in the gallery.",
+"kind": null
+},
+{
+"text": "The bailiff's keys jingled at his belt.",
+"kind": null
+},
+{
+"text": "A newspaper lay folded on the bench.",
+"kind": null
+},
+{
+"text": "The air conditioning hummed low in the ceiling.",
+"kind": null
+},
+{
+"text": "A security camera blinked its red light.",
+"kind": null
+},
+{
+"text": "The wooden pews creaked as someone shifted.",
+"kind": null
+},
+{
+"text": "A candle flickered on the side table.",
+"kind": null
+},
+{
+"text": "The gavel was lifted and brought down once.",
+"kind": null
+},
+{
+"text": "A glass door closed with a soft click.",
+"kind": null
+},
+{
+"text": "The radiator pipes ticked as they cooled.",
+"kind": null
+},
+{
+"text": "A leather briefcase sat unopened on the floor.",
+"kind": null
+},
+{
+"text": "The morning fog had not yet lifted.",
+"kind": null
+},
+{
+"text": "A storm was brewing on the horizon.",
+"kind": null
+},
+{
+"text": "The first snow of winter fell silently.",
+"kind": null
+},
+{
+"text": "A rainbow appeared briefly after the rain.",
+"kind": null
+},
+{
+"text": "The heat of summer pressed against the windows.",
+"kind": null
+},
+{
+"text": "A cold front moved through overnight.",
+"kind": null
+},
+{
+"text": "The autumn leaves piled against the courthouse door.",
+"kind": null
+},
+{
+"text": "A spring breeze carried the scent of blossoms.",
+"kind": null
+},
+{
+"text": "The winter sun hung low and pale.",
+"kind": null
+},
+{
+"text": "A summer thunderstorm broke suddenly at noon.",
+"kind": null
+},
+{
+"text": "The filing cabinet was locked and the key returned.",
+"kind": null
+},
+{
+"text": "A stack of exhibits was wheeled in on a cart.",
+"kind": null
+},
+{
+"text": "The oath was administered and the book closed.",
+"kind": null
+},
+{
+"text": "A verdict form was prepared and set aside.",
+"kind": null
+},
+{
+"text": "The court reporter flipped to a fresh page.",
+"kind": null
+},
+{
+"text": "A subpoena was served and signed for.",
+"kind": null
+},
+{
+"text": "The evidence bag was opened and its contents listed.",
+"kind": null
+},
+{
+"text": "A photo was marked for identification.",
+"kind": null
+},
+{
+"text": "The deposition transcript was bound and filed.",
+"kind": null
+},
+{
+"text": "A motion to dismiss was denied from the bench.",
+"kind": null
+},
+{
+"text": "The lunch hour passed in quiet conversation.",
+"kind": null
+},
+{
+"text": "A break was declared until two o'clock.",
+"kind": null
+},
+{
+"text": "The afternoon session convened with full attendance.",
+"kind": null
+},
+{
+"text": "A continuance was granted until the following month.",
+"kind": null
+},
+{
+"text": "The hearing concluded at half past four.",
+"kind": null
+},
+{
+"text": "A new case was called and the parties rose.",
+"kind": null
+},
+{
+"text": "The gallery seats filled slowly before the start.",
+"kind": null
+},
+{
+"text": "Silence settled as the judge entered.",
+"kind": null
+},
+{
+"text": "The proceedings were recorded for the official transcript.",
+"kind": null
+},
+{
+"text": "A sidebar was requested and the lawyers approached.",
+"kind": null
+},
+{
+"text": "The bailiff stood at the chamber door.",
+"kind": null
+},
+{
+"text": "A document was handed up to the bench.",
+"kind": null
+},
+{
+"text": "The exhibits were gathered and returned to the clerk.",
+"kind": null
+},
+{
+"text": "A pause was taken while the jury deliberated.",
+"kind": null
+},
+{
+"text": "The verdict was read and the courtroom stirred.",
+"kind": null
+},
+{
+"text": "A sentence was imposed and the defendant was led away.",
+"kind": null
+},
+{
+"text": "The gavel fell and the session ended.",
+"kind": null
+},
+{
+"text": "A new day began with the roll of the drum.",
+"kind": null
+},
+{
+"text": "The court convened at the appointed hour.",
+"kind": null
+},
+{
+"text": "A postponement was announced from the bench.",
+"kind": null
+},
+{
+"text": "The lights in the chamber dimmed for the projector.",
+"kind": null
+},
+{
+"text": "A slide was shown and then the lights returned.",
+"kind": null
+},
+{
+"text": "The overhead projector hummed as it warmed up.",
+"kind": null
+},
+{
+"text": "A laptop was opened and a presentation began.",
+"kind": null
+},
+{
+"text": "The screen displayed a map of the area.",
+"kind": null
+},
+{
+"text": "A timeline was drawn on the whiteboard.",
+"kind": null
+},
+{
+"text": "The easel held a large chart for the jury.",
+"kind": null
+},
+{
+"text": "A diagram was passed among the jurors.",
+"kind": null
+},
+{
+"text": "The model was assembled on the table.",
+"kind": null
+},
+{
+"text": "The demonstrative evidence was entered into the record.",
+"kind": null
+}
+]

@@ -1,0 +1,6 @@
+# LF everywhere: the router's gate files are pinned by SHA-256 and results/ is compared byte for byte, so a CRLF
+# checkout would change both
+* text=auto eol=lf
+src/monologos/assets/routergate/** -text
+*.gz binary
+data/lexicon/*.csv -text

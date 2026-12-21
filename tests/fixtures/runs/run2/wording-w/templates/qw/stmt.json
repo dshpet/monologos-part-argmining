@@ -1,0 +1,1198 @@
+[
+{
+"text": "{A} states that {X}",
+"kind": null
+},
+{
+"text": "{A} claims that {X}",
+"kind": null
+},
+{
+"text": "{A} said that {X}",
+"kind": null
+},
+{
+"text": "{A} testified that {X}",
+"kind": null
+},
+{
+"text": "{A} declared that {X}",
+"kind": null
+},
+{
+"text": "{A} asserts that {X}",
+"kind": null
+},
+{
+"text": "{A} noted that {X}",
+"kind": null
+},
+{
+"text": "{A} mentioned that {X}",
+"kind": null
+},
+{
+"text": "{A} reported that {X}",
+"kind": null
+},
+{
+"text": "{A} affirmed that {X}",
+"kind": null
+},
+{
+"text": "{A} swore that {X}",
+"kind": null
+},
+{
+"text": "{A} vowed that {X}",
+"kind": null
+},
+{
+"text": "{A} promised that {X}",
+"kind": null
+},
+{
+"text": "{A} admitted that {X}",
+"kind": null
+},
+{
+"text": "{A} confessed that {X}",
+"kind": null
+},
+{
+"text": "{A} acknowledged that {X}",
+"kind": null
+},
+{
+"text": "{A} conceded that {X}",
+"kind": null
+},
+{
+"text": "{A} maintained that {X}",
+"kind": null
+},
+{
+"text": "{A} insisted that {X}",
+"kind": null
+},
+{
+"text": "{A} argued that {X}",
+"kind": null
+},
+{
+"text": "{A} contended that {X}",
+"kind": null
+},
+{
+"text": "{A} alleged that {X}",
+"kind": null
+},
+{
+"text": "{A} proposed that {X}",
+"kind": null
+},
+{
+"text": "{A} suggested that {X}",
+"kind": null
+},
+{
+"text": "{A} indicated that {X}",
+"kind": null
+},
+{
+"text": "{A} implied that {X}",
+"kind": null
+},
+{
+"text": "{A} expressed that {X}",
+"kind": null
+},
+{
+"text": "{A} voiced that {X}",
+"kind": null
+},
+{
+"text": "{A} uttered that {X}",
+"kind": null
+},
+{
+"text": "{A} states this: {X}",
+"kind": null
+},
+{
+"text": "{A} states, \"{X}\"",
+"kind": null
+},
+{
+"text": "{A} claims, \"{X}\"",
+"kind": null
+},
+{
+"text": "{A} said, \"{X}\"",
+"kind": null
+},
+{
+"text": "{A} writes in {X}",
+"kind": null
+},
+{
+"text": "{A} signs off {X}",
+"kind": null
+},
+{
+"text": "{A} goes on {X}",
+"kind": null
+},
+{
+"text": "{A} continues with {X}",
+"kind": null
+},
+{
+"text": "{A} adds also {X}",
+"kind": null
+},
+{
+"text": "{A} further states {X}",
+"kind": null
+},
+{
+"text": "{A} later added {X}",
+"kind": null
+},
+{
+"text": "{A} previously stated {X}",
+"kind": null
+},
+{
+"text": "{A} initially claimed {X}",
+"kind": null
+},
+{
+"text": "{A} finally admitted {X}",
+"kind": null
+},
+{
+"text": "{A} openly declared {X}",
+"kind": null
+},
+{
+"text": "{A} publicly stated {X}",
+"kind": null
+},
+{
+"text": "{A} privately noted {X}",
+"kind": null
+},
+{
+"text": "{A} secretly mentioned {X}",
+"kind": null
+},
+{
+"text": "{A} quietly whispered {X}",
+"kind": null
+},
+{
+"text": "{A} loudly proclaimed {X}",
+"kind": null
+},
+{
+"text": "{A} clearly stated {X}",
+"kind": null
+},
+{
+"text": "According to {A}, {X}",
+"kind": null
+},
+{
+"text": "Pursuant to {A}, {X}",
+"kind": null
+},
+{
+"text": "Per {A}'s statement, {X}",
+"kind": null
+},
+{
+"text": "Per {A}'s words, {X}",
+"kind": null
+},
+{
+"text": "Per {A}'s account, {X}",
+"kind": null
+},
+{
+"text": "As {A} stated, {X}",
+"kind": null
+},
+{
+"text": "As {A} said, {X}",
+"kind": null
+},
+{
+"text": "As {A} noted, {X}",
+"kind": null
+},
+{
+"text": "As {A} claimed, {X}",
+"kind": null
+},
+{
+"text": "As {A} wrote, {X}",
+"kind": null
+},
+{
+"text": "As {A} signed, {X}",
+"kind": null
+},
+{
+"text": "As {A} swore, {X}",
+"kind": null
+},
+{
+"text": "As {A} testified, {X}",
+"kind": null
+},
+{
+"text": "As {A} declared, {X}",
+"kind": null
+},
+{
+"text": "As {A} affirmed, {X}",
+"kind": null
+},
+{
+"text": "In {A}'s view, {X}",
+"kind": null
+},
+{
+"text": "In {A}'s opinion, {X}",
+"kind": null
+},
+{
+"text": "In {A}'s words, {X}",
+"kind": null
+},
+{
+"text": "In {A}'s statement, {X}",
+"kind": null
+},
+{
+"text": "In {A}'s testimony, {X}",
+"kind": null
+},
+{
+"text": "From {A}'s perspective, {X}",
+"kind": null
+},
+{
+"text": "From {A}'s standpoint, {X}",
+"kind": null
+},
+{
+"text": "From {A}'s mouth, {X}",
+"kind": null
+},
+{
+"text": "Via {A}'s statement, {X}",
+"kind": null
+},
+{
+"text": "Via {A}'s letter, {X}",
+"kind": null
+},
+{
+"text": "Through {A}'s lawyer, {X}",
+"kind": null
+},
+{
+"text": "Through {A}'s counsel, {X}",
+"kind": null
+},
+{
+"text": "By {A}'s account, {X}",
+"kind": null
+},
+{
+"text": "By {A}'s admission, {X}",
+"kind": null
+},
+{
+"text": "By {A}'s declaration, {X}",
+"kind": null
+},
+{
+"text": "It was {A}'s {X}",
+"kind": null
+},
+{
+"text": "It is {A}'s {X}",
+"kind": null
+},
+{
+"text": "It remains {A}'s {X}",
+"kind": null
+},
+{
+"text": "Statement by {A} reads {X}",
+"kind": null
+},
+{
+"text": "Statement from {A} says {X}",
+"kind": null
+},
+{
+"text": "Testimony by {A} states {X}",
+"kind": null
+},
+{
+"text": "Testimony from {A} claims {X}",
+"kind": null
+},
+{
+"text": "Deposition of {A} shows {X}",
+"kind": null
+},
+{
+"text": "Affidavit by {A} says {X}",
+"kind": null
+},
+{
+"text": "Affidavit from {A} reads {X}",
+"kind": null
+},
+{
+"text": "Sworn statement {A} declares {X}",
+"kind": null
+},
+{
+"text": "Written word {A} states {X}",
+"kind": null
+},
+{
+"text": "Oral statement {A} claims {X}",
+"kind": null
+},
+{
+"text": "Formal declaration {A} says {X}",
+"kind": null
+},
+{
+"text": "Official record {A} shows {X}",
+"kind": null
+},
+{
+"text": "Court transcript {A} reads {X}",
+"kind": null
+},
+{
+"text": "Legal filing {A} states {X}",
+"kind": null
+},
+{
+"text": "Motion by {A} claims {X}",
+"kind": null
+},
+{
+"text": "Brief from {A} argues {X}",
+"kind": null
+},
+{
+"text": "Letter from {A} says {X}",
+"kind": null
+},
+{
+"text": "{A} and {C} state {X}",
+"kind": null
+},
+{
+"text": "{A} plus {C} state {X}",
+"kind": null
+},
+{
+"text": "{A} with {C} state {X}",
+"kind": null
+},
+{
+"text": "Both {A} and {C} {X}",
+"kind": null
+},
+{
+"text": "Jointly, {A} and {C} {X}",
+"kind": null
+},
+{
+"text": "{A}, alongside {C}, {X}",
+"kind": null
+},
+{
+"text": "{A} joined by {C} {X}",
+"kind": null
+},
+{
+"text": "{A} supported by {C} {X}",
+"kind": null
+},
+{
+"text": "{A} backed by {C} {X}",
+"kind": null
+},
+{
+"text": "{A} assisted by {C} {X}",
+"kind": null
+},
+{
+"text": "{A} accompanied by {C} {X}",
+"kind": null
+},
+{
+"text": "{A} followed by {C} {X}",
+"kind": null
+},
+{
+"text": "{A} preceded by {C} {X}",
+"kind": null
+},
+{
+"text": "{A} including {C} {X}",
+"kind": null
+},
+{
+"text": "{A} excluding {C} {X}",
+"kind": null
+},
+{
+"text": "{A} near {C} {X}",
+"kind": null
+},
+{
+"text": "{A} by {C} {X}",
+"kind": null
+},
+{
+"text": "{A} for {C} {X}",
+"kind": null
+},
+{
+"text": "{A} vs {C} {X}",
+"kind": null
+},
+{
+"text": "{A} per {C} {X}",
+"kind": null
+},
+{
+"text": "\"{X},\" states {A}",
+"kind": null
+},
+{
+"text": "\"{X},\" claims {A}",
+"kind": null
+},
+{
+"text": "\"{X},\" said {A}",
+"kind": null
+},
+{
+"text": "\"{X},\" wrote {A}",
+"kind": null
+},
+{
+"text": "\"{X},\" swore {A}",
+"kind": null
+},
+{
+"text": "\"{X},\" declared {A}",
+"kind": null
+},
+{
+"text": "\"{X},\" affirmed {A}",
+"kind": null
+},
+{
+"text": "\"{X},\" noted {A}",
+"kind": null
+},
+{
+"text": "\"{X},\" mentioned {A}",
+"kind": null
+},
+{
+"text": "\"{X},\" reported {A}",
+"kind": null
+},
+{
+"text": "{X} according to {A}",
+"kind": null
+},
+{
+"text": "{X} per {A}",
+"kind": null
+},
+{
+"text": "{X} via {A}",
+"kind": null
+},
+{
+"text": "{X} from {A}",
+"kind": null
+},
+{
+"text": "{X} by {A}",
+"kind": null
+},
+{
+"text": "{X} adds {A}",
+"kind": null
+},
+{
+"text": "{X} notes {A}",
+"kind": null
+},
+{
+"text": "{X} mentions {A}",
+"kind": null
+},
+{
+"text": "{X} reports {A}",
+"kind": null
+},
+{
+"text": "{X} indicates {A}",
+"kind": null
+},
+{
+"text": "Under oath, {A} {X}",
+"kind": null
+},
+{
+"text": "Under penalty, {A} {X}",
+"kind": null
+},
+{
+"text": "In court, {A} {X}",
+"kind": null
+},
+{
+"text": "In testimony, {A} {X}",
+"kind": null
+},
+{
+"text": "During cross, {A} {X}",
+"kind": null
+},
+{
+"text": "During direct, {A} {X}",
+"kind": null
+},
+{
+"text": "This witness {A} {X}",
+"kind": null
+},
+{
+"text": "The defendant {A} {X}",
+"kind": null
+},
+{
+"text": "The plaintiff {A} {X}",
+"kind": null
+},
+{
+"text": "The affiant {A} {X}",
+"kind": null
+},
+{
+"text": "Under oath {A} states {X}",
+"kind": null
+},
+{
+"text": "The affidavit of {A} declares {X}",
+"kind": null
+},
+{
+"text": "In testimony {A} affirms {X}",
+"kind": null
+},
+{
+"text": "{A} submits that {X}",
+"kind": null
+},
+{
+"text": "{A} asserts the following {X}",
+"kind": null
+},
+{
+"text": "Per {A}, the fact is {X}",
+"kind": null
+},
+{
+"text": "Sworn statement by {A} reads {X}",
+"kind": null
+},
+{
+"text": "{A} maintains throughout that {X}",
+"kind": null
+},
+{
+"text": "Document signed by {A} states {X}",
+"kind": null
+},
+{
+"text": "{A} and {C} jointly assert {X}",
+"kind": null
+},
+{
+"text": "Deposition transcript shows {A} saying {X}",
+"kind": null
+},
+{
+"text": "Record shows {A} going on {X}",
+"kind": null
+},
+{
+"text": "Court records indicate {A} claimed {X}",
+"kind": null
+},
+{
+"text": "Formal declaration by {A} states {X}",
+"kind": null
+},
+{
+"text": "Written submission from {A} contains {X}",
+"kind": null
+},
+{
+"text": "{A} testifies positively that {X}",
+"kind": null
+},
+{
+"text": "As noted by {A}, {X}",
+"kind": null
+},
+{
+"text": "On record {A} places {X}",
+"kind": null
+},
+{
+"text": "Exhibit A features {A} stating {X}",
+"kind": null
+},
+{
+"text": "{A} swears to the truth {X}",
+"kind": null
+},
+{
+"text": "Minutes reflect {A} speaking thus {X}",
+"kind": null
+},
+{
+"text": "Statement entered by {A} says {X}",
+"kind": null
+},
+{
+"text": "By declaration {A} confirms {X}",
+"kind": null
+},
+{
+"text": "{A} offers evidence that {X}",
+"kind": null
+},
+{
+"text": "Transcript page five shows {A} {X}",
+"kind": null
+},
+{
+"text": "{A} certifies the accuracy of {X}",
+"kind": null
+},
+{
+"text": "Legal filing by {A} argues {X}",
+"kind": null
+},
+{
+"text": "{A} puts forth the claim {X}",
+"kind": null
+},
+{
+"text": "Notarized document lists {A} saying {X}",
+"kind": null
+},
+{
+"text": "{A} voices the opinion that {X}",
+"kind": null
+},
+{
+"text": "Record of proceedings has {A} {X}",
+"kind": null
+},
+{
+"text": "{A} makes a sworn statement {X}",
+"kind": null
+},
+{
+"text": "Following testimony, {A} reiterated {X}",
+"kind": null
+},
+{
+"text": "{A} provides a written account {X}",
+"kind": null
+},
+{
+"text": "Case file includes {A} stating {X}",
+"kind": null
+},
+{
+"text": "{A} acknowledges in writing that {X}",
+"kind": null
+},
+{
+"text": "Oral argument by {A} posits {X}",
+"kind": null
+},
+{
+"text": "{A} details the events as {X}",
+"kind": null
+},
+{
+"text": "Signed declaration attests {A} believes {X}",
+"kind": null
+},
+{
+"text": "{A} relates the incident as {X}",
+"kind": null
+},
+{
+"text": "Brief submitted by {A} contends {X}",
+"kind": null
+},
+{
+"text": "{A} outlines the situation being {X}",
+"kind": null
+},
+{
+"text": "Witness stand testimony from {A} {X}",
+"kind": null
+},
+{
+"text": "{A} confirms the details are {X}",
+"kind": null
+},
+{
+"text": "Motion filed by {A} suggests {X}",
+"kind": null
+},
+{
+"text": "{A} describes the occurrence as {X}",
+"kind": null
+},
+{
+"text": "Official report cites {A} saying {X}",
+"kind": null
+},
+{
+"text": "{A} enumerates the points that {X}",
+"kind": null
+},
+{
+"text": "Plea entered by {A} admits {X}",
+"kind": null
+},
+{
+"text": "{A} specifies the conditions being {X}",
+"kind": null
+},
+{
+"text": "Log entry records {A} stating {X}",
+"kind": null
+},
+{
+"text": "{A} articulates the position that {X}",
+"kind": null
+},
+{
+"text": "Memo from {A} indicates {X}",
+"kind": null
+},
+{
+"text": "{A} expresses the view that {X}",
+"kind": null
+},
+{
+"text": "Docket entry shows {A} claiming {X}",
+"kind": null
+},
+{
+"text": "{A} communicates the message that {X}",
+"kind": null
+},
+{
+"text": "Statement taken from {A} reads {X}",
+"kind": null
+},
+{
+"text": "{A} conveys the information that {X}",
+"kind": null
+},
+{
+"text": "Recordings capture {A} saying {X}",
+"kind": null
+},
+{
+"text": "{A} discloses the facts as {X}",
+"kind": null
+},
+{
+"text": "Correspondence from {A} states {X}",
+"kind": null
+},
+{
+"text": "{A} reveals the knowledge that {X}",
+"kind": null
+},
+{
+"text": "Notes taken by {A} show {X}",
+"kind": null
+},
+{
+"text": "{A} presents the argument that {X}",
+"kind": null
+},
+{
+"text": "Summary prepared by {A} says {X}",
+"kind": null
+},
+{
+"text": "{A} advances the theory that {X}",
+"kind": null
+},
+{
+"text": "Report generated by {A} claims {X}",
+"kind": null
+},
+{
+"text": "{A} supports the conclusion that {X}",
+"kind": null
+},
+{
+"text": "Evidence provided by {A} proves {X}",
+"kind": null
+},
+{
+"text": "{A} backs the assertion that {X}",
+"kind": null
+},
+{
+"text": "Testimony given by {A} holds {X}",
+"kind": null
+},
+{
+"text": "Statement by {A} upholds {X}",
+"kind": null
+},
+{
+"text": "Declaration made by {A} reads {X}",
+"kind": null
+},
+{
+"text": "Endorsement by {A} finds {X}",
+"kind": null
+},
+{
+"text": "Affidavit executed by {A} states {X}",
+"kind": null
+},
+{
+"text": "Validation by {A} reports {X}",
+"kind": null
+},
+{
+"text": "Submission lodged by {A} argues {X}",
+"kind": null
+},
+{
+"text": "Verification by {A} shows {X}",
+"kind": null
+},
+{
+"text": "Filing recorded by {A} shows {X}",
+"kind": null
+},
+{
+"text": "Authentication by {A} says {X}",
+"kind": null
+},
+{
+"text": "Entry written by {A} notes {X}",
+"kind": null
+},
+{
+"text": "Ratification by {A} agrees {X}",
+"kind": null
+},
+{
+"text": "Letter sent by {A} says {X}",
+"kind": null
+},
+{
+"text": "Approval by {A} motions {X}",
+"kind": null
+},
+{
+"text": "Form completed by {A} indicates {X}",
+"kind": null
+},
+{
+"text": "Acceptance by {A} premised {X}",
+"kind": null
+},
+{
+"text": "Record kept by {A} lists {X}",
+"kind": null
+},
+{
+"text": "Adoption by {A} stances {X}",
+"kind": null
+},
+{
+"text": "Paper filed by {A} claims {X}",
+"kind": null
+},
+{
+"text": "Embrace by {A} notions {X}",
+"kind": null
+},
+{
+"text": "Text authored by {A} states {X}",
+"kind": null
+},
+{
+"text": "Subscription by {A} views {X}",
+"kind": null
+},
+{
+"text": "Draft written by {A} proposes {X}",
+"kind": null
+},
+{
+"text": "Agreement by {A} statements {X}",
+"kind": null
+},
+{
+"text": "Version issued by {A} contains {X}",
+"kind": null
+},
+{
+"text": "Alignment by {A} claims {X}",
+"kind": null
+},
+{
+"text": "Copy signed by {A} reads {X}",
+"kind": null
+},
+{
+"text": "Concurrence by {A} opinions {X}",
+"kind": null
+},
+{
+"text": "Original drafted by {A} says {X}",
+"kind": null
+},
+{
+"text": "Echo by {A} sentiments {X}",
+"kind": null
+},
+{
+"text": "Final version by {A} states {X}",
+"kind": null
+},
+{
+"text": "Mirror by {A} assertions {X}",
+"kind": null
+},
+{
+"text": "Initial report by {A} claims {X}",
+"kind": null
+},
+{
+"text": "Reflection by {A} beliefs {X}",
+"kind": null
+},
+{
+"text": "Updated file by {A} shows {X}",
+"kind": null
+},
+{
+"text": "Embodiment by {A} principles {X}",
+"kind": null
+},
+{
+"text": "Revised draft by {A} says {X}",
+"kind": null
+},
+{
+"text": "Representation by {A} positions {X}",
+"kind": null
+},
+{
+"text": "Amended pleading by {A} states {X}",
+"kind": null
+},
+{
+"text": "Signification by {A} intents {X}",
+"kind": null
+},
+{
+"text": "Corrected record by {A} shows {X}",
+"kind": null
+},
+{
+"text": "Denotation by {A} meanings {X}",
+"kind": null
+},
+{
+"text": "Supplemented file by {A} adds {X}",
+"kind": null
+},
+{
+"text": "Implication by {A} conclusions {X}",
+"kind": null
+},
+{
+"text": "Attached exhibit by {A} says {X}",
+"kind": null
+},
+{
+"text": "Suggestion by {A} possibilities {X}",
+"kind": null
+},
+{
+"text": "Enclosed document by {A} states {X}",
+"kind": null
+},
+{
+"text": "Hint by {A} facts {X}",
+"kind": null
+},
+{
+"text": "Included paper by {A} claims {X}",
+"kind": null
+},
+{
+"text": "Allusion by {A} ideas {X}",
+"kind": null
+},
+{
+"text": "Appended note by {A} says {X}",
+"kind": null
+},
+{
+"text": "Point by {A} evidence {X}",
+"kind": null
+},
+{
+"text": "Added section by {A} states {X}",
+"kind": null
+},
+{
+"text": "Reference by {A} statements {X}",
+"kind": null
+},
+{
+"text": "Extra page by {A} shows {X}",
+"kind": null
+},
+{
+"text": "Citation by {A} authorities {X}",
+"kind": null
+},
+{
+"text": "New filing by {A} argues {X}",
+"kind": null
+},
+{
+"text": "Quote by {A} sources {X}",
+"kind": null
+},
+{
+"text": "Recent memo by {A} states {X}",
+"kind": null
+},
+{
+"text": "Referencing by {A} documents {X}",
+"kind": null
+},
+{
+"text": "Prior statement by {A} claims {X}",
+"kind": null
+},
+{
+"text": "Mention by {A} details {X}",
+"kind": null
+},
+{
+"text": "Past record by {A} shows {X}",
+"kind": null
+},
+{
+"text": "Note by {A} observations {X}",
+"kind": null
+},
+{
+"text": "Previous testimony by {A} says {X}",
+"kind": null
+},
+{
+"text": "Remark by {A} issues {X}",
+"kind": null
+},
+{
+"text": "Earlier draft by {A} states {X}",
+"kind": null
+},
+{
+"text": "Comment by {A} matters {X}",
+"kind": null
+},
+{
+"text": "Former report by {A} claims {X}",
+"kind": null
+},
+{
+"text": "Observation by {A} phenomena {X}",
+"kind": null
+},
+{
+"text": "Initial filing by {A} states {X}",
+"kind": null
+},
+{
+"text": "Perception by {A} situations {X}",
+"kind": null
+},
+{
+"text": "Subsequent letter by {A} says {X}",
+"kind": null
+},
+{
+"text": "Sense by {A} implications {X}",
+"kind": null
+},
+{
+"text": "Later version by {A} shows {X}",
+"kind": null
+},
+{
+"text": "Feeling by {A} needs {X}",
+"kind": null
+},
+{
+"text": "Current record by {A} states {X}",
+"kind": null
+},
+{
+"text": "Thought by {A} outcomes {X}",
+"kind": null
+},
+{
+"text": "Final document by {A} claims {X}",
+"kind": null
+}
+]
