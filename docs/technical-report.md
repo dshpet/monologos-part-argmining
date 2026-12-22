@@ -445,7 +445,7 @@ and 0.58 multi-label exact. A trained pair tagger replaced it.
 **An LLM rereading the tagger's doubtful pairs.** Letting the 4B reader rerank the disagreements of the first system
 lowered its score on the varied example set from 0.88 binary and 0.48 multi-label exact (the NLI reader alone) to 0.80
 and 0.46. A later cascade, in which the 4B reader reread every pair whose attack probability lay between 0.2 and 0.8,
-flipped 45–68% of the pairs it was asked about. It lowered multi-label exact accuracy on eight of nine sets (development
+flipped 42–68% of the pairs it was asked about. It lowered multi-label exact accuracy on eight of nine sets (development
 0.94 → 0.887, tier 2 0.767 → 0.72, an earlier ladder's L2 0.66 → 0.51; tier 3 rose, 0.607 → 0.620) and binary accuracy
 on eight of nine. In this configuration, a small LLM second-guessing a trained encoder on the encoder's own doubtful
 cases did worse than the encoder.
