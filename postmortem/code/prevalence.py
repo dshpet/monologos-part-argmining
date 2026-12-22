@@ -14,6 +14,7 @@ import solve
 R1_OTHER = {"WORD", "SINC", "CRED", "BIAS", "INCONS", "COMP"}
 
 DET = {"a", "an", "the", "is", "my", "his", "her", "its", "our", "their", "your", "this", "that"}
+LISTED = "dishonest, unreliable or not to be believed"  # the ladder's one rule wording that lists several phrases
 # fmt: off
 FW = {
     "is", "you", "a", "an", "even", "in", "on", "ah", "ok", "okay", "e", "oh", "one", "the", "this", "that", "so",
@@ -46,7 +47,7 @@ def feats(prompt, names, cross):
         "line ends in a determiner-like word (join trigger)": any(tail(l) in DET for l in facts[:-1]),
         "function-word name": any(n.casefold() in FW for n in names),
         "name one edit from 'said'/'this'": any(near(n.casefold(), w) for n in names for w in ("said", "this")),
-        "comma list in the rule": "," in rule,
+        "comma list in the rule": "," in rule or LISTED in prompt,
         "attack phrase not the rule's own": cross,
         "quote frame line": any(solve.QUOTE_RE.match(l) for l in facts),
         "capitalised word in the rule phrase": bool(re.search(r"\b[A-Z][a-z]", rule)),
@@ -59,7 +60,7 @@ UNI = solve.universe_phrases([*paths.test_files(), paths.TRAIN])
 groups = collections.defaultdict(list)
 for d in paths.load_test().values():
     own, st, q = solve.parse_prompt(d["multi_label_prompt"])
-    names = {s for s, *_ in st} | {t for _, k, t, *_ in st if t}
+    names = {s for s, *_ in st} | {t for _, k, t, p, _ in st if k == "attack?" and p in UNI}  # "Y is ..." may be a plain fact
     cross = any(k == "attack?" and p not in own and p in UNI for _, k, _, p, _ in st)
     g = d["id"].split("-")[1]
     groups[g.replace("test", "set ")].append(feats(d["multi_label_prompt"], names, cross))

@@ -324,7 +324,7 @@ LIT after my AI assistants read the README line on strict rule-following as a de
 adds two readers on one shared Qwen3-4B base. The context reader rereads lines whose sense depends on the rest of the
 puzzle ("B gave a false statement": a lie or a mistake; hedged, reported or retracted claims); the reviewer rereads at
 most two doubtful pairs per puzzle (attack probability between 0.1 and 0.9). Their probabilities are pooled with the
-tagger's by fitted weights. Total size 4.99B. Their LoRA weights are not released, so run 1 cannot be rerun from the
+tagger's by fitted weights. Total size 4.96B. Their LoRA weights are not released, so run 1 cannot be rerun from the
 release.
 
 **Run 2** is the main run: the improved parser, normaliser and people pass, the certified router, the strict name
@@ -609,9 +609,9 @@ varied the template: documents and aliases, typos, titles, hearsay, verbal predi
 stayed close to one template (three line forms) and mostly varied what went into its slots. A ladder level meant "harder
 text", not "an odd token in a fixed slot", so no level tested whether a heuristic fires on clean input.
 
-Four of the set-3 failure constructions never occur in the ladder sample: the `", says witness X` frame, the "says they
-trust" line, the comma list and the capitalised rule phrase; witnesses named by function words are 11 times rarer
-there. The comma list did occur in other sets of mine, and the bug fired there unseen. The
+Three of the set-3 failure constructions never occur in the ladder sample: the `", says witness X` frame, the "says they
+trust" line and the capitalised rule phrase; witnesses named by function words are 8 times rarer there. Rules that list
+several phrases did occur, there and in other sets of mine, and the bug fired unseen. The
 covering arrays have a cell for a rule with several attack phrases, which the generator renders as "a, b or c", and
 the shipped parser cuts those rules at the first comma too ("a fabulist, not to be trusted or not believable" gives
 P = "a fabulist"). Two things hid it. Every listed phrase was a known attack word, and those sets were scored under the
@@ -682,7 +682,7 @@ ranked all three runs.
 
 ## 11. Compliance and the use of AI
 
-- **Models in the runs** are open weights: 4.99B in run 1, 5.08B in runs 2 and 3 (§3.10), under the 8B limit.
+- **Models in the runs** are open weights: 4.96B in run 1, 5.08B in runs 2 and 3 (§3.10), under the 8B limit.
 - **Training data and labels** come from code and from open-weight models only; larger open models (up to
   Qwen3.5-397B, DeepSeek-V4-Pro, Mistral-Large-3) appear only in these intermediate steps, which the rules allow.
 - **No closed model** wrote training text, labels, paraphrases or judge verdicts, touched the weights, or answered a

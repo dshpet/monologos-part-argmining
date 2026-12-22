@@ -154,15 +154,15 @@ The independent regex reader that produced the reconstructed key answers all 3,0
 |---|---|---|---|---|
 | quote frame line (`"…", says witness W`) | 0% | 0% | 20% (block 1–200: 100%) | 0% |
 | `says they trust` line | 0% | 0% | 20% (block 801–1000: 100%) | 0% |
-| comma list in the rule | 0% | 0% | 15% (block 201–400: 76%) | 0% |
+| several phrases listed in the rule | 0% | 0% | 15% (block 201–400: 76%) | 5% (L4–L6) |
 | capitalised word in the rule phrase | 0% | 2% | 3% | 0% |
-| witness named by a function word | 0% | 8% | 27% (block 401–600: 63%) | 2.5% |
+| witness named by a function word | 0% | 8% | 19% (24% of each block with real names) | 2.5% |
 | line ending in a determiner-like word | 0% | 0% | 8% (block 1–200: 31%) | 6% |
 | name one edit from "said"/"this" | 7% | 6% | 10% | 4% |
 | attack phrase other than the rule's own | 0% | 0% | 19% (block 201–400: 94%) | 84% |
 | over 100 fact lines | 0% | 65% | 100% | 15% |
 
-Four set-3 constructions never occur in the ladder sample, and function-word names are 11 times rarer there.
+Three set-3 constructions never occur in the ladder sample, and function-word names are 8 times rarer there. Its rules that list several phrases have one wording ("dishonest, unreliable or not to be believed", 61 puzzles).
 
 `code/frameshare.py`. The template itself was rare on the ladder. All 440,007 testimony lines of test sets 2–3 are in the organisers' two frames (`Witness W says that …` or `… says they trust …`, and `"…", says witness W`). In the ladder sample the share is 100% at L0, 6.5% at L1, 0% at L2, and 0.3% to 3.4% at L3–L6: 4.9% of all testimony lines. The test's cell is the frame filled with an unseen name: 436,983 of the 440,007 lines name a witness outside the 474 training names. The ladder's L0, its only level in the frame, kept the training names, and the levels that changed names left the frame: 756 of the ladder's 111,649 lines (0.7%) are in that cell. The gated sample was scored by level, and levels added changes cumulatively, so this cell had no score of its own.
 
