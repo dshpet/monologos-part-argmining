@@ -60,7 +60,8 @@ UNI = solve.universe_phrases([*paths.test_files(), paths.TRAIN])
 groups = collections.defaultdict(list)
 for d in paths.load_test().values():
     own, st, q = solve.parse_prompt(d["multi_label_prompt"])
-    names = {s for s, *_ in st} | {t for _, k, t, p, _ in st if k == "attack?" and p in UNI}  # "Y is ..." may be a plain fact
+    # a target counts only when an attack phrase follows: "Y is ..." may be a plain fact
+    names = {s for s, *_ in st} | {t for _, k, t, p, _ in st if k == "attack?" and p in UNI}
     cross = any(k == "attack?" and p not in own and p in UNI for _, k, _, p, _ in st)
     g = d["id"].split("-")[1]
     groups[g.replace("test", "set ")].append(feats(d["multi_label_prompt"], names, cross))
